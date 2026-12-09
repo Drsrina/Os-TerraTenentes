@@ -391,24 +391,26 @@
 <div class="sheet-card-wrapper"><pre class="sheet-pre"><code>╔═══════════════════════════════════════════════════════════════════════════════════════╗
 ║                             🏹 FICHA DO TERRATENENTE                                  ║
 ╠═══════════════════════════════════════════════════════════════════════════════════════╣
-║ Nome do Herói: ________________________________  Nível: [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ] ║
-║ Arquétipo: ____________________________________  Povo / Origem: _____________________ ║
-║ Assentamento de Origem: _______________________  Papel no Domínio: __________________ ║
+║ Nome do Herói: ___________________________  Nível: [ ___ ] (1–20+) | Maestria: +___ ║
+║ Arquétipo: _______________________________  Povo / Origem: ________________________ ║
+║ Assentamento de Origem: __________________  Vocação: [ ] Marcial  [ ] Conjurador    ║
 ╠═══════════════════════════════════════════════════════════════════════════════════════╣
-║ 🎲 OS QUATRO ATRIBUTOS ESSENCIAIS (Modificadores de -1 a +4)                          ║
+║ 🎲 OS QUATRO ATRIBUTOS ESSENCIAIS (Modificadores de +0 a +5)                          ║
 ║                                                                                       ║
-║   [ VIGOR ]               [ AGILIDADE ]          [ ASTÚCIA ]           [ PRESENÇA ]   ║
+║   [ VIGOR ]              [ AGILIDADE ]       [ ENGENHOSIDADE ]       [ PRESENÇA ]     ║
 ║   Modificador: [ +__ ]    Modificador: [ +__ ]   Modificador: [ +__ ]  Modificador: [ +__ ]
 ║   Força bruta, saúde,     Disparo, furtividade,  Ervas, engenharia,    Liderança, fé, ║
 ║   luta corpo a corpo.     reflexos, emboscadas.  ofícios e tática.     moral e trato. ║
 ╠═══════════════════════════════════════════════════════════════════════════════════════╣
 ║ 💖 VITALIDADE &amp; COMBATE                                                               ║
 ║                                                                                       ║
-║   PONTOS DE VIDA (PV):   [ _____ / _____ ]       DEFESA PASSIVA: [ 10 + Agil + Arm: __ ]
-║   (Se zerar: Caído / Teste contra a Morte)       PROTEÇÃO / ARMADURA: ________________
-║                                                                                       ║
-║   FÔLEGO &amp; BRAVURA:     [ ][ ][ ][ ] (Dados d6)  DESLOCAMENTO: 9 metros (6 quadrados) ║
-║   (Gaste 1 dado de Fôlego para somar +1d6 em um teste crucial ou reduzir dano físico) ║
+║   PONTOS DE VIDA (PV):   [ _____ / _____ ]       DEFESA: [ 10 + AGI + Arm + Tier: __ ]   ║
+║   (Se zerar: Caído / Teste contra a Morte)       PROTEÇÃO / ARMADURA: ________________   ║
+║                                                  (+1 Defesa nos níveis 5, 11 e 17)       ║
+║   FÔLEGO HEROICO: [ ][ ][ ][ ][ ][ ][ ][ ] (4d6 a 8d6 — Esforço, Aparar &amp; Façanhas)   ║
+║   PONTOS MÁGICOS (PM): [ ____ / ____ ] | EXAUSTÃO: [ ][ ][ ][ ][ ] (-1/ponto)         ║
+║   MAGIAS CONHECIDAS: ______________________________________________________________  ║
+║   DESLOCAMENTO: 9 metros (6 quadrados) | CD DE PODERES: [ 10 + Atrib + Maestria: __ ] ║
 ╠═══════════════════════════════════════════════════════════════════════════════════════╣
 ║ ⚔️ ARMAS, TÁTICAS &amp; ATAQUES                                                           ║
 ║                                                                                       ║
@@ -452,28 +454,27 @@
 <hr>
 <h2>⚡ GUIA RÁPIDO DE CRIAÇÃO DO HERÓI (EM 3 MINUTOS)</h2>
 <ol>
-<li><strong>Escolha seu Povo e Arquétipo:</strong><ul>
-<li><strong>Capitão de Armas:</strong> Treinado na infantaria, escudo e tiro de precisão. Foco em <em>Vigor</em> e <em>Agilidade</em>.</li>
-<li><strong>Mateiro / Caçador:</strong> Rastreador das brenhas, conhece os rios e emboscadas. Foco em <em>Agilidade</em> e <em>Astúcia</em>.</li>
-<li><strong>Pajé / Curandeiro:</strong> Voz dos espíritos, conhecedor de ervas e rezas curativas. Foco em <em>Presença</em> e <em>Astúcia</em>.</li>
-<li><strong>Mestre de Obras / Engenho:</strong> Arquiteto de paliçadas, ferreiro e construtor. Foco em <em>Astúcia</em> e <em>Vigor</em>.</li>
-<li><strong>Emissário / Orador:</strong> Diplomata, líder popular e negociador destemido. Foco em <em>Presença</em> e <em>Agilidade</em>.</li>
+<li><strong>Escolha seu Povo, Arquétipo e Atributo Principal:</strong><ul>
+<li><strong>Capitão de Armas (<code>VIG + PRE</code> · Marcial):</strong> Líder de vanguarda. Multiplicador de PV: <code>VIG ×3</code> (+4 bônus nv. 1).</li>
+<li><strong>Mestre de Obras (<code>VIG + ENG</code> · Marcial):</strong> Arquiteto e ferreiro. Multiplicador de PV: <code>VIG ×3</code> (+4 bônus nv. 1).</li>
+<li><strong>Mateiro / Caçador (<code>AGI + ENG</code> · Marcial):</strong> Rastreador e arqueiro. Multiplicador de PV: <code>AGI ×2</code> (+2 bônus nv. 1).</li>
+<li><strong>Emissário / Orador (<code>PRE + ENG</code> · Conjurador):</strong> Diplomata e negociador. Multiplicador de PV: <code>PRE ×1</code> (+2 bônus nv. 1).</li>
+<li><strong>Pajé / Benzedeiro (<code>ENG + PRE</code> · Conjurador):</strong> Curandeiro e xamã. Multiplicador de PV: <code>ENG ×1</code> (+0 bônus nv. 1).</li>
 </ul>
 </li>
 <li><strong>Distribua seus Atributos:</strong><ul>
-<li>Escolha um conjunto de valores para colocar em <em>Vigor</em>, <em>Agilidade</em>, <em>Astúcia</em> e <em>Presença</em>: <strong>+3, +2, +1, +0</strong> (herói equilibrado) ou <strong>+3, +3, +0, -1</strong> (especialista arrojado).</li>
+<li>Aloque <strong>+3, +2, +1, +0</strong> entre <em>Vigor</em>, <em>Agilidade</em>, <em>Engenhosidade</em> e <em>Presença</em> (<code>+1</code> nos níveis 4, 8, 12, 16, 20; teto <code>+5</code>).</li>
 </ul>
 </li>
-<li><strong>Calcule sua Vida e Defesa:</strong><ul>
-<li><strong>Pontos de Vida (PV):</strong> $10 + \text{Vigor}$ (Capitão e Mestre de Obras somam $+4$ extras).</li>
-<li><strong>Defesa:</strong> $10 + \text{Agilidade}$ ($+2$ se usar gibão de couro reforçado; $+4$ com cota de anéis ou peitoral; $+2$ com escudo).</li>
-<li><strong>Fôlego:</strong> Comece sempre com <strong>4 dados d6</strong>.</li>
+<li><strong>Calcule Vida, Defesa, Fôlego e PM:</strong><ul>
+<li><strong>PV Nível 1:</strong> <code>10 + (Atrib. Principal × Multiplicador) + Bônus de Arquétipo</code> (<code>+4 × Mult.</code> por nível).</li>
+<li><strong>Defesa:</strong> <code>10 + Agilidade</code> (Gibão de Couro: <code>12 + AGI [máx +2]</code>; Colete de Chapas: <code>14 + AGI [máx +1]</code>; Escudo: <code>+2</code>).</li>
+<li><strong>Fôlego Heroico:</strong> <code>4d6</code> (Humanos: <code>5d6</code>) · <strong>PM:</strong> <code>[(ENG+PRE)×Nv]÷2</code> (Conjurador) ou <code>[(Atr1+Atr2)×Nv]÷4</code> piso 2 (Marcial).</li>
 </ul>
 </li>
 <li><strong>Pegue seu Equipamento Inicial:</strong><ul>
-<li>1 Arma principal (Lança, Machado, Espada ou Bacamarte/Arco).</li>
-<li>1 Arma leve reserva (Faca de mato, foice ou porrete).</li>
-<li>Mochila com pederneira, corda, cantil, 4 rações secas e 10 moedas de prata.</li>
+<li>1 Arma principal (Facão, Lança, Machado, Bordão, Arco ou Garrucha) e 1 Arma leve reserva.</li>
+<li>Mochila com pederneira, corda, cantil, 4 rações secas e <code>10 pp</code> (Peças de Prata).</li>
 </ul>
 </li>
 </ol>
@@ -490,22 +491,17 @@
 ║                                                                                       ║
 ║  [ ] ALDEIA ANCESTRAL:    Harmonia com a mata, caça farta (+2 Víveres por estação) e  ║
 ║                           cura tradicional. Rituais de proteção contra pragas.        ║
-║  [ ] QUILOMBO SOBERANO:   Mata fechada, caminhos secretos (+2 Moral) e táticas de     ║
+║  [ ] QUILOMBO SOBERANO:   Mata fechada, caminhos secretos (Moral inicial 85) e    ║
 ║                           guerrilha. Invasores sofrem emboscadas nas brenhas.         ║
 ║  [ ] FORTE DE FRONTEIRA:  Paliçada reforçada, ferraria (+2 Minério) e disciplina de   ║
 ║                           armas. Milícia treinada com armas de fogo e lanças.         ║
 ╠═══════════════════════════════════════════════════════════════════════════════════════╣
-║ 🎲 ATRIBUTOS DO DOMÍNIO (Calculados pela força do povo e dos líderes)                ║
+║ 🎲 OS QUATRO ATRIBUTOS DO DOMÍNIO (Mesmos 4 Atributos dos Heróis)                    ║
 ║                                                                                       ║
-║   [ FORÇA ]           [ DESTREZA ]        [ CONSTITUIÇÃO ]                            ║
-║   Valor: ___ (+___)   Valor: ___ (+___)   Valor: ___ (+___)                           ║
-║   Obras, corte de     Caminhos secretos,  Solidez de muralhas,                        ║
-║   madeira e guerra.   patrulhas e caça.   saúde e celeiros.                           ║
-║                                                                                       ║
-║   [ INTELIGÊNCIA ]    [ SABEDORIA ]       [ CARISMA ]                                 ║
-║   Valor: ___ (+___)   Valor: ___ (+___)   Valor: ___ (+___)                           ║
-║   Engenharia, forja   Ervas sagradas,     Fé comunitária,                             ║
-║   e ofícios técnicos. rituais e colheita. diplomacia e moral.                         ║
+║   [ VIGOR (VIG) ]       [ AGILIDADE (AGI) ]   [ ENGENHOSIDADE (ENG) ] [ PRESENÇA (PRE)]
+║   Valor: +____          Valor: +____          Valor: +____            Valor: +____    ║
+║   Obras, guerra, saúde  Patrulhas, rotas,     Engenharia, forja,      Fé, moral,      ║
+║   e solidez de muralha. batedores e caça.     ofícios e saber.        diplomacia.     ║
 ╠═══════════════════════════════════════════════════════════════════════════════════════╣
 ║ 💖 VITALIDADE COLETIVA                                                                ║
 ║                                                                                       ║
@@ -541,8 +537,8 @@
 ╠═══════════════════════════════════════════════════════════════════════════════════════╣
 ║ 🛡️ FORTIFICAÇÃO, TROPAS &amp; EMBOSCADAS DE SELVA                                         ║
 ║                                                                                       ║
-║  Defesa das Muralhas / Trincheiras: [ ] Nenhuma  [ ] Paliçada (+2)  [ ] Pedra (+5)   ║
-║  Pontos de Estrutura da Fortificação: [ ______ / ______ ]                             ║
+║  Defesa das Muralhas: [ ] Sem (30 PV)  [ ] Paliçada (+2 / 80 PV)  [ ] Pedra (+5 / 180 PV)║
+║  Pontos de Estrutura da Fortificação: [ ______ / ______ ] (+50% se Forte de Fronteira)║
 ║  Armadilhas de Trilha / Estacas: [ ] Presentes (Causam dano prévio a invasores)       ║
 ║                                                                                       ║
 ║  Guarnição Militar &amp; Batedores da Mata:                                               ║
@@ -564,17 +560,17 @@
 ╚═══════════════════════════════════════════════════════════════════════════════════════╝
 </code></pre></div>
 <hr>
-<h2>⚡ RESUMO DO TURNO DE DOWNTIME (10 MINUTOS NA MESA)</h2>
-<p>A cada Estação do ano ou Mês de campanha, execute os 4 passos com os jogadores:</p>
+<h2>⚡ RESUMO DO TURNO DE DOWNTIME (CICLO PRINCIPAL DE 6 DIAS)</h2>
+<p>A cada <strong>Ciclo Principal (6 dias)</strong>, execute os 4 passos com os jogadores:</p>
 <ol>
-<li><strong>PRODUÇÃO:</strong> Some a colheita das roças, madeira das matas e o ferro das forjas.</li>
-<li><strong>CONSUMO:</strong> Pague <strong>1 Víveres</strong> e <strong>1 Ouro</strong> por cada 100 habitantes (ou por Escala). <em>Se faltar comida: perda de 1d10 Moral e 5% da população.</em></li>
+<li><strong>PRODUÇÃO:</strong> Some a colheita das roças, madeira das matas, empreendimentos, rotas comerciais e o ferro das forjas.</li>
+<li><strong>CONSUMO:</strong> Pague <strong>1 Víveres</strong> e <strong>1 Ouro</strong> por cada 100 habitantes (ou <code>2 pp/morador/dia</code> na <em>Regra de Velocidade</em>). <em>Se faltar comida: perda de 1d10 Moral e 5% da população.</em></li>
 <li><strong>ORDENS DOS TERRATENENTES (2 Ordens por Herói):</strong><ul>
 <li><em>Construir:</em> Deduz materiais e avança a obra de uma instalação.</li>
 <li><em>Treinar Guarda / Batedores:</em> Dá bônus de combate e emboscada para a próxima batalha.</li>
 <li><em>Curandeirismo &amp; Rituais:</em> Cura feridos da vila e ganha poções e unguentos grátis.</li>
 <li><em>Forjar Armas &amp; Ferramentas:</em> Fabrica armas de qualidade ou armadilhas de trincheira.</li>
-<li><em>Festejar &amp; Dança Tradicional:</em> Gasta 20 moedas e 2 comida para restaurar <strong>2d10 Moral</strong>.</li>
+<li><em>Festejar &amp; Dança Tradicional:</em> Gasta <strong>20 pp</strong> (ou 1 Víveres) e faz teste de Presença CD 12 para restaurar <strong>2d10 Moral</strong>.</li>
 <li><em>Expedição de Reconhecimento:</em> Busca novos veios de minério, ervas raras ou faz acordos com vizinhos.</li>
 </ul>
 </li>

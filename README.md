@@ -47,53 +47,55 @@ graph TD
 
 ---
 
-## 📚 A Trilogia Completa de Livros
+## 📚 A Coleção Completa de Livros (4 Volumes)
 
-O repositório é composto por três livros essenciais e independentes:
+O repositório é composto por quatro livros essenciais e independentes:
 
 ```
 Os TerraTenentes/
-├── 📖 Livro_1_do_Jogador.md            # 15 Capítulos: Criação de Heróis, 6 Povos, 5 Arquétipos, Arsenal & Downtime
-├── 👑 Livro_2_do_Mestre.md             # 23 Capítulos: Filosofia 80/20, Gestão Remota em Ciclos, Cercos & Intrigas
-├── 🐆 Livro_3_de_Monstros_e_Encontros.md# 11 Capítulos: Bestiário Folclórico, Chefes em 3 Fases & Saques d100
+├── 📖 Livro_1_do_Jogador.md                                 # Criação de Heróis, 6 Povos, 5 Arquétipos, Progressão 1–20 & Downtime
+├── 👑 Livro_2_do_Mestre.md                                  # Filosofia 80/20, Prazos/Preços em pp, Gestão em Ciclos, Cercos & Intrigas
+├── 🐆 Livro_3_de_Monstros_e_Encontros.md                    # Bestiário Folclórico, Chefes Lendários (NA 10–18+), Patronos & Saques d100
+├── ✨ Livro_4_Compendio_de_Magias_Habilidades_e_Equipamentos.md # Magias (Simples/Média/Avançada), 42 Façanhas, Arsenal, Garrafadas & Relíquias
 ├── 🌄 Cenário Principal/
-│   └── Fragmentos do Pindorama.md      # Guia do Mundo, Geografia, Minas Infidáveis & Catálogo das 6 Raças
+│   └── Fragmentos do Pindorama.md                           # Guia do Mundo, Biomas, Minas Infidáveis & Catálogo das 6 Raças
 │
-├── 📁 aventuras/
-│   └── 📁 o_cerco_da_garganta_do_boitata/
-│       ├── Aventura_O_Cerco_da_Garganta_do_Boitata.md # Módulo de Aventura Pronto para Jogar (Nível 1)
-│       └── 📁 fichas_pre_geradas/        # 5 Heróis das Linhagens + 1 Assentamento
-│           ├── Tiao_Batedor_Guayana.md          # Humano Originário (Batedor das Matas & Arco de Tucum)
-│           ├── Dandara_Guerreira_do_Quilombo.md # Humana da Resistência (Guerreira de Lança & Axé)
-│           ├── Nha_Benta_Rezadeira_Curandeira.md# Povo Virrégio (Curandeira de Seivas & Vitória-Régia)
-│           ├── Bento_Vaqueiro_do_Sertao.md      # Povo Boitá (Vaqueiro do Cerrado, Escamas & Sangue de Brasa)
-│           ├── Jaciara_Barqueira_Iariense.md    # Povo Iariênse (Navegadora das Águas & Arpão de Pirarucu)
-│           └── Ficha_Povoado_Mata_do_Remanso.md # Assentamento inicial preenchido (Quilombo Mestiço)
+├── 📁 Modelo de Fichas/                                     # Fichas de Jogo Oficiais (Modelos em Branco)
+│   ├── Ficha_do_TerraTenente.md                             # Ficha de Personagem (Fôlego 4d6 + PM + Façanhas)
+│   └── Ficha_de_Assentamento.md                             # Ficha Coletiva de Aldeias, Quilombos e Fortes
+├── 📁 PDFs/                                                 # 📄 Coleção Completa Exportada em PDF A4
+│   ├── 00_Os_TerraTenentes_Trilogia_Completa.pdf            # Tomo Mestre Unificado (Livros 1–4 + Fichas)
+│   ├── 01_Livro_1_do_Jogador.pdf                            # Regras, 6 Raças, Arquétipos & Combate
+│   ├── 02_Livro_2_do_Mestre.pdf                             # Gestão de Feudos, Bastiões & Cercos
+│   ├── 03_Livro_3_de_Monstros_e_Encontros.pdf               # Bestiário Folclórico & Saques d100
+│   ├── 04_Starter_Kit_O_Cerco_da_Garganta_do_Boitata.pdf    # Aventura Pronta + 5 Heróis de Pindorama
+│   ├── 05_Fichas_Oficiais_em_Branco.pdf                     # Fichas em Branco de Herói e Domínio
+│   ├── 06_Fragmentos_do_Pindorama_Guia_de_Cenario.pdf       # Guia do Mundo, Biomas & 6 Povos
+│   └── 07_Livro_4_Compendio_de_Magias_e_Equipamentos.pdf    # Compêndio de Magias, Façanhas & Arsenal
 │
-├── 📁 fichas/                           # Fichas de Jogo Oficiais (Modelos em Branco)
-│   ├── Ficha_do_TerraTenente.md         # Ficha de Personagem de 1 página (Fôlego 4d6)
-│   └── Ficha_de_Assentamento.md         # Ficha Coletiva de Aldeias, Quilombos e Fortes
-├── 📁 pdfs/                             # 📄 Coleção Completa Exportada em PDF A4 (Pronta para Download)
-│   ├── 00_Os_TerraTenentes_Trilogia_Completa.pdf         # Tomo Mestre Unificado da Trilogia (5.9 MB)
-│   ├── 01_Livro_1_do_Jogador.pdf                         # Regras, 6 Raças, Arquétipos & Combate (2.5 MB)
-│   ├── 02_Livro_2_do_Mestre.pdf                          # Gestão de Feudos, Bastiões & Cercos (2.8 MB)
-│   ├── 03_Livro_3_de_Monstros_e_Encontros.pdf            # Bestiário Folclórico & Saques d100 (1.2 MB)
-│   ├── 04_Starter_Kit_O_Cerco_da_Garganta_do_Boitata.pdf # Aventura Pronta + 5 Heróis de Pindorama (1.0 MB)
-│   ├── 05_Fichas_Oficiais_em_Branco.pdf                  # Fichas em Branco de Herói e Domínio (1.5 MB)
-│   └── 06_Fragmentos_do_Pindorama_Guia_de_Cenario.pdf    # Guia do Mundo, Biomas & 6 Povos (935 KB)
+├── 📁 Modelos de Impressão/                                 # 🌐 Fontes HTML A4 com Barra Interativa de Impressão
+│   ├── terratenentes_trilogia_impressao.html                # Tomo Completo Unificado
+│   ├── livro_1_jogador_impressao.html
+│   ├── livro_2_mestre_impressao.html
+│   ├── livro_3_monstros_impressao.html
+│   ├── livro_4_compendio_impressao.html
+│   ├── starter_kit_impressao.html
+│   ├── fichas_oficiais_impressao.html
+│   └── cenario_pindorama_impressao.html
 │
-└── 📁 html_impressao/                   # 🌐 Fontes HTML A4 com Barra Interativa de Impressão
-    ├── terratenentes_trilogia_impressao.html # Trilogia Completa Unificada
-    └── starter_kit_impressao.html       # Starter Kit Oficial A4 (Aventura + 5 Fichas)
+└── 📁 Construção/                                           # 🛠️ Scripts de Exportação, Auditoria & Rascunhos
+    ├── AUDITORIA_E_CONSOLIDADO_V1.md
+    ├── PLANO_AJUSTES_V1_2.md
+    └── scripts/export_all_pdfs.py
 ```
 
 ---
 
 ## 🖨️ Como Imprimir / Salvar em PDF
 
-Os documentos na pasta `html_impressao/` foram diagramados com **CSS A4 em duas colunas**, tipografia compacta calibrada e barra de ferramentas interativa invisível na impressão.
+Os documentos na pasta `Modelos de Impressão/` foram diagramados com **CSS A4 em duas colunas**, tipografia compacta calibrada e barra de ferramentas interativa invisível na impressão.
 
-1. Abra qualquer arquivo da pasta `html_impressao/` em qualquer navegador (Chrome, Edge, Firefox, Brave).
+1. Abra qualquer arquivo da pasta `Modelos de Impressão/` em qualquer navegador (Chrome, Edge, Firefox, Brave).
 2. Clique no botão **🖨️ Imprimir / Salvar em PDF** na barra superior.
 3. Configure a impressão:
    * **Destino:** Salvar como PDF

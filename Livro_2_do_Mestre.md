@@ -14,9 +14,11 @@ Se os jogadores erguem uma paliçada alta e uma forja de ferro, as redondezas se
 * Caçadores de recompensa e capitães-do-mato começam a planejar um ataque antes que o forte fique inexpugnável;
 * Tribos nativas enviam emissários para saber se os heróis trazem paz ou machados de desmatamento.
 
-### 2. A Regra de Ouro do Ritmo (80 / 20)
+### 2. A Regra de Ouro do Ritmo (80 / 20) & Moeda Unificada
 * **20% da Sessão (10 a 15 minutos):** O Turno de Domínio (*Downtime*). Acontece no início ou no final da sessão. O grupo recolhe a produção, alimenta os aldeões, declara 2 ações por herói e você rola 1d20 na tabela de eventos.
 * **80% da Sessão:** Aventura viva! As ações de gerenciamento devem alimentar as missões. Se os heróis querem forjar uma couraça de placas ou canhões para a muralha, a missão de hoje é encontrar minério de ferro nas serras proibidas.
+* **Conversão Econômica (`pp` ↔ Unidades de Domínio):** `10 Cobres = 1 Prata (pp)` e **`100 pp = 1 Unidade de Ouro`**. Em assentamentos iniciais (Escala I / *Regra de Velocidade*), o grupo pode pagar obras e serviços diretamente em `pp`; a partir da Escala II+, recomenda-se contabilizar grandes receitas em **Unidades**.
+* **Relógio Econômico Unificado:** Toda receita e consumo regular (produção de oficinas, rotas comerciais, empreendimentos e tributos) roda no **Ciclo Principal de 6 Dias**. O ciclo de **3 dias** é para rondas e reparos rápidos; o de **30 dias** fecha grandes obras e habilita 1 habilidade simples; e a **Estação (6 meses)** marca apenas as viradas climáticas (*Águas ↔ Seca*).
 
 ### 3. A Lei de Ouro: "Telegrafe o Perigo!"
 Nunca destrua o assentamento dos jogadores em uma rolagem surpresa. Nada é mais frustrante do que o Mestre dizer: *"Vocês acordam e o celeiro pegou fogo, percam 5 víveres."*
@@ -29,10 +31,10 @@ Dê aos heróis o prazer de usar as armadilhas, batedores e paliçadas que const
 Uma campanha flui por três engrenagens bem calibradas que nunca travam a exploração:
 1. **Aventuras Narradas (80% do tempo):** Histórias centradas nos personagens, expedições na mata, caça a predadores ferozes e socorro a comunidades vizinhas.
 2. **Entre-Aventuras (Downtime Traduzido):** O momento em que os heróis cuidam de si: recuperação de Fôlego, forja de armas de mestre, destilação de garrafadas, treino e comunhão com a comunidade.
-3. **Turno do Bastião (Presencial ou À Distância):** A comunidade não congela enquanto os heróis viajam! Ordens podem ser emitidas **de dentro da vila** ou **à distância** (usando pombos-correio, falcões, estafetas a cavalo, fogueiras de sinal ou rezas espirituais) em três ritmos:
-   * **Ciclo Curto (3 Dias):** Ações de manutenção leve, pequenas rondas de batedores e boatos de rancho.
-   * **Ciclo Médio (6 Dias / 1 Semana de Fronteira):** Produção em lote de oficinas, envio de comboios mercantis e avanço de batedores inimigos (+1 fatia de relógio).
-   * **Ciclo Longo (30 Dias / 1 Mês de Fronteira):** Conclusão de Grandes Instalações, receita de dividendos e tributos, viradas climáticas de estação e cercos militares.
+3. **Turno do Bastião (Presencial ou À Distância):** A comunidade não congela enquanto os heróis viajam! Ordens podem ser emitidas **de dentro da vila** ou **à distância** (usando pombos-correio, falcões, estafetas a cavalo, fogueiras de sinal ou rezas espirituais), operando em torno de um **Ciclo Principal** e duas marcações secundárias:
+   * **Ciclo Principal (6 Dias / 1 Semana de Fronteira):** O motor econômico do Bastião. É nele que ocorrem a **receita de dividendos, o recebimento de tributos e impostos, a produção das oficinas e os lucros e recursos das rotas comerciais**, além do avanço de batedores inimigos (+1 fatia de relógio).
+   * **Ciclo Secundário Curto (3 Dias):** Marcações menores de impacto rápido (manutenção leve, pequenas rondas de batedores e boatos de rancho).
+   * **Ciclo Secundário Longo (30 Dias / 1 Mês de Fronteira):** Marcações maiores de impacto (conclusão de Grandes Instalações, viradas climáticas de estação, cercos militares e **aprendizado de 1 habilidade simples** pelos heróis).
 
 ---
 
@@ -59,8 +61,8 @@ Cada tipo de domínio possui uma alma, benefícios mecânicos e desafios própri
 * **Liderança Típica:** Conselho de Anciãos, Caciques de Guerra e Pajés/xamãs.
 * **Estilo Arquitetônico:** Ocas comunitárias de taquara e palha de palmeira, hortas consorciadas de mandioca, milho e cará, caminhos fluviais protegidos por canoas rápidas.
 * **Bônus Mecânicos Exclusivos:**
-  * **Mata Farta:** Produz $+2$ Unidades de Víveres extras em toda estação de primavera e verão.
-  * **Conexão Espiritual:** +2 em todos os testes de Sabedoria do domínio para resistir a pragas e febres.
+  * **Mata Farta:** Produz $+2$ Unidades de Víveres extras em toda estação (**Estação das Águas** e **Estação da Seca**).
+  * **Conexão Espiritual:** +2 em todos os testes de Presença do domínio para resistir a pragas e febres.
   * **Rituais Sagrados:** Seus guerreiros recebem bênçãos com urucum e jenipapo que concedem $+2$ de vida temporária na primeira rodada de combate.
 * **Vulnerabilidades:** Estruturas de madeira e palha são vulneráveis a flechas incendiárias e artilharia pesada.
 
@@ -82,7 +84,7 @@ Cada tipo de domínio possui uma alma, benefícios mecânicos e desafios própri
 ## 3. O FORTE DE FRONTEIRA
 *Construções militares imponentes erguidas em encruzilhadas estratégicas, confluência de rios navegáveis ou passos de montanha. Erguidos por soldados rebeldes, bandeirantes dissidentes ou pioneiros destemidos.*
 
-* **Liderança Típica:** Capitão-Governador, Conselho de Oficiais e Mestres de Engenho.
+* **Liderança Típica:** Capitão-Governador, Conselho de Oficiais e Mestres de Obras.
 * **Estilo Arquitetônico:** Paliçadas duplas de toras de lei com terrapleno interno, fossos secos com pontes levadiças, plataformas de tiro para arcabuzes e canhões e paióis de pólvora protegidos por alvenaria.
 * **Bônus Mecânicos Exclusivos:**
   * **Paredão Militar:** +2 natural na Defesa das muralhas contra qualquer ataque físico.
@@ -158,7 +160,7 @@ Quando uma expedição inimiga marchar para arrasar o assentamento, você **não
 │ FASE 1: EMBOSCADAS NAS BRENHAS & ARTILHARIA DE APROXIMAÇÃO             │
 │ Os invasores precisam atravessar a mata e os atoleiros.               │
 │ • Batedores e arqueiros do grupo atacam das copas das árvores.         │
-│ • Teste de Destreza / Astúcia do Domínio vs Marcha do Inimigo.         │
+│ • Teste de Agilidade / Engenhosidade do Domínio vs Marcha do Inimigo. │
 │ • Se o grupo preparou estrepes/trincheiras: Inimigo perde 25% da tropa!│
 ├────────────────────────────────────────────────────────────────────────┤
 │ FASE 2: O ASSALTO ÀS PALIÇADAS E PORTÕES                              │
@@ -174,6 +176,18 @@ Quando uma expedição inimiga marchar para arrasar o assentamento, você **não
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
+### Pontos de Estrutura das Fortificações (PV de Cerco)
+Cada nível de defesa possui **Pontos de Estrutura (PE)** próprios para absorver aríetes, canhões e monstros com *Dano de Cerco*:
+
+| Fortificação | Defesa Passiva | PV de Estrutura Base | Forte de Fronteira (+50%) |
+| :--- | :---: | :---: | :---: |
+| **Sem Muralha / Barricada Improvisada** | `+0` | `30 PV` | `45 PV` |
+| **Paliçada de Madeira (Escala I)** | `+2` | `80 PV` | `120 PV` |
+| **Muralha de Pedra Entalhada (Escala II)** | `+5` | `180 PV` | `270 PV` |
+| **Cidadela / Fortaleza Amuralhada (Escala III–IV)** | `+6` a `+8` | `300 PV` | `450 PV` |
+
+*(No Nível 19 do Domínio, **Fortaleza Inexpugnável** soma `+100 PV` adicionais ao valor acima.)*
+
 ### Resultados da Batalha:
 * **Vitória Brilhante:** O inimigo foge em pânico abandonando carroças de armas e munição. O domínio ganha $+20$ Moral e $+3$ Metal recuperado dos invasores.
 * **Vitória com Cicatrizes:** O ataque foi repelido, mas as paliçadas sofreram danos graves e houve luto entre os aldeões (perda de 1d4 de População útil e necessidade de reparos).
@@ -185,26 +199,58 @@ Quando uma expedição inimiga marchar para arrasar o assentamento, você **não
 
 Sempre que rodar o **Passo 4 do Turno de Downtime**, role **1d100** (ou 1d20 para eventos rápidos):
 
-| d100 | Evento | Consequência Mecânica | Gancho de Aventura |
-| :---: | :--- | :--- | :--- |
-| **01–05** | **Peste / Febre das Águas** | Teste de Constituição CD 14. Falha: -15 Moral e 10% da população acamada. | O curandeiro precisa buscar a flor da cura no pântano proibido. |
-| **06–10** | **Incursão Noturna de Jagunços** | Tentativa de queimar os silos de comida. Sentinelas fazem teste de Percepção. | Bando capturado revela que foram pagos pelo Barão vizinho. |
-| **11–15** | **Seca Inclemente / Sol de Fogo** | Produção de lavouras cai pela metade nesta estação. | Poços secam; o grupo precisa desviar o riacho de uma serra perigosa. |
-| **16–20** | **Tromba d’Água / Enchente de Rio** | Pontes e trapiches sofrem avarias (-1 Madeira para reparos). | As águas trazem o cadáver de um nobre com um mapa misterioso. |
-| **21–25** | **Motim de Povoadores** | Moral em baixa gera protestos contra a liderança. | Um agitador nas tavernas acusa os heróis de reterem ouro. |
-| **26–30** | **Cobrador da Coroa com Escolta** | Exige 15% de todo o ouro em taxas atrasadas. | Pagar o dízimo da coroa ou expulsar as tropas do rei a tiros? |
-| **31–35** | **Ataque de Feras Territoriais** | Bando de jacarés gigantes ou lobos-guarás cerca as roças. | O caçador lidera uma expedição para exterminar o ninho. |
-| **36–40** | **Espião Entre Nós** | Plantas das defesas da vila foram furtadas da Oca Maior. | O ladino do grupo investiga os forasteiros recém-chegados. |
-| **41–50** | **Estação Serena de Paz** | Vida calma; colheitas rotineiras (+5 Moral). | Aldeões celebram casamentos e festejam com música sertaneja. |
-| **51–60** | **Caravana de Mascates & Ciganos** | Venda de tecidos, sal, pederneiras e itens mágicos raros. | O líder da caravana oferece comprar produtos do feudo com 30% de lucro. |
-| **61–70** | **Comboio de Retirantes Famintos** | $+150$ almas chegam pedindo abrigo e dispostas a trabalhar. | Se acolhidos, o domínio ganha mão de obra, mas consome +2 comida. |
-| **71–80** | **Descoberta de Veio de Ferro/Ouro** | Mineiros acham uma caverna rica em minério nos morros (+4 Metal). | A caverna conecta-se a galerias antigas habitadas por trogloditas. |
-| **81–85** | **Artesão Mestre Pede Cidadania** | Um lendário armeiro ou mestre cervejeiro quer morar na vila. | Reduz permanentemente o custo de forja de armas em 1 Metal. |
-| **86–90** | **Pacto com Tribo das Águas** | Canoeiros nativos oferecem rota segura pelo rio em troca de ferro. | O domínio passa a receber $+2$ Víveres em pescado por estação. |
-| **91–95** | **Aliança Militar com Quilombo Vizinho** | Pacto de socorro mútuo: caso atacados, reforços chegam em 2 dias. | Os heróis são convidados para o conselho dos grandes chefes livres. |
-| **96–00** | **Ano da Abundância & Glória!** | As colheitas quebram recordes! Ganhe **+1 Reserva de Emergência**, **+20 Moral** e renome em toda a fronteira! | Nobres e governadores reconhecem a soberania do domínio! |
+|   d100    | Evento                                   | Consequência Mecânica                                                                                          | Gancho de Aventura                                                      |
+| :-------: | :--------------------------------------- | :------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------- |
+| **01–05** | **Peste / Febre das Águas**              | Teste de Vigor do Domínio CD 14. Falha: -15 Moral e 10% da população acamada.                                | O curandeiro precisa buscar a flor da cura no pântano proibido.         |
+| **06–10** | **Incursão Noturna de Jagunços**         | Tentativa de queimar os silos de comida. Sentinelas fazem teste de Engenhosidade.                              | Bando capturado revela que foram pagos pelo Barão vizinho.              |
+| **11–15** | **Seca Inclemente / Sol de Fogo**        | Produção de lavouras cai pela metade nesta estação.                                                            | Poços secam; o grupo precisa desviar o riacho de uma serra perigosa.    |
+| **16–20** | **Tromba d’Água / Enchente de Rio**      | Pontes e trapiches sofrem avarias (-1 Madeira para reparos).                                                   | As águas trazem o cadáver de um nobre com um mapa misterioso.           |
+| **21–25** | **Motim de Povoadores**                  | Moral em baixa gera protestos contra a liderança.                                                              | Um agitador nas tavernas acusa os heróis de reterem ouro.               |
+| **26–30** | **Cobrador da Coroa com Escolta**        | Exige 15% de todo o ouro em taxas atrasadas.                                                                   | Pagar o dízimo da coroa ou expulsar as tropas do rei a tiros?           |
+| **31–35** | **Ataque de Feras Territoriais**         | Bando de jacarés gigantes ou lobos-guarás cerca as roças.                                                      | O caçador lidera uma expedição para exterminar o ninho.                 |
+| **36–40** | **Espião Entre Nós**                     | Plantas das defesas da vila foram furtadas da Oca Maior.                                                       | O batedor ou emissário do grupo investiga os forasteiros recém-chegados.|
+| **41–50** | **Estação Serena de Paz**                | Vida calma; colheitas rotineiras (+5 Moral).                                                                   | Aldeões celebram casamentos e festejam com música sertaneja.            |
+| **51–60** | **Caravana de Mascates & Ciganos**       | Venda de tecidos, sal, pederneiras e itens mágicos raros.                                                      | O líder da caravana oferece comprar produtos do feudo com 30% de lucro. |
+| **61–70** | **Comboio de Retirantes Famintos**       | $+150$ almas chegam pedindo abrigo e dispostas a trabalhar.                                                    | Se acolhidos, o domínio ganha mão de obra, mas consome +2 comida.       |
+| **71–80** | **Descoberta de Veio de Ferro/Ouro**     | Mineiros acham uma caverna rica em minério nos morros (+4 Metal).                                              | A caverna conecta-se a galerias antigas habitadas por trogloditas.      |
+| **81–85** | **Artesão Mestre Pede Cidadania**        | Um lendário armeiro ou mestre cervejeiro quer morar na vila.                                                   | Reduz permanentemente o custo de forja de armas em 1 Metal.             |
+| **86–90** | **Pacto com Tribo das Águas**            | Canoeiros nativos oferecem rota segura pelo rio em troca de ferro.                                             | O domínio passa a receber $+2$ Víveres em pescado por estação.          |
+| **91–95** | **Aliança Militar com Quilombo Vizinho** | Pacto de socorro mútuo: caso atacados, reforços chegam em 2 dias.                                              | Os heróis são convidados para o conselho dos grandes chefes livres.     |
+| **96–00** | **Ano da Abundância & Glória!**          | As colheitas quebram recordes! Ganhe **+1 Reserva de Emergência**, **+20 Moral** e renome em toda a fronteira! | Nobres e governadores reconhecem a soberania do domínio!                |
 
 ---
+
+---
+
+# ⚖️ CAPÍTULO 7: REFERÊNCIA DE PRAZOS E PREÇOS DE NPCs
+
+## 1. Escala de Prazos (Dias / Horas / Semanas)
+
+Para tornar os prazos mais consistentes e evitar resultados extremos, aumente a quantidade de dados conforme a escala de tempo aumenta.
+
+| Nível de Complexidade | Escala Curta (Horas) | Escala Média (Dias) | Escala Longa (Semanas) | Exemplos de Objetivos |
+| :--- | :---: | :---: | :---: | :--- |
+| **Trivial / Imediato** | `1d4` (1–4h) | `1d4` (1–4d) | `1d4` (1–4 sem) | Entregar uma mensagem, investigar um rumor local, comprar suprimentos. |
+| **Simples** | `1d6` (1–6h) | `2d4` (2–8d) | `2d6` (2–12 sem) | Limpar um covil pequeno, escoltar um mercador, forjar um item comum. |
+| **Moderado** | `1d8` (1–8h) | `2d6` (2–12d) | `3d6` (3–18 sem) | Infiltrar-se em uma guilda, decifrar um tomo antigo, defender uma vila. |
+| **Complexo** | `2d6` (2–12h) | `3d6` (3–18d) | `3d8` (3–24 sem) | Reunir aliados para uma guerra, pesquisar uma magia nova, quebrar uma maldição. |
+| **Épico / Extenso** | `2d8` (2–16h) | `3d8` (3–24d) | `4d10` (4–40 sem) | Reconstruir uma fortaleza, erradicar um culto continental, viajar entre planos. |
+
+## 2. Tabela de Preços Gerais de NPCs (em `pp`)
+
+| Complexidade / Especialização | Serviço Rápido (Horas) | Serviço Curto (Dias) | Serviço Extenso (Semanas) | Exemplos de Serviços de NPCs |
+| :--- | :---: | :---: | :---: | :--- |
+| **Trivial / Comum** | `1d4 pp` (1–4 pp) | `2d4 pp` (2–8 pp) | `3d6 pp` (3–18 pp) | Guia local, carregador, mensageiro, ferreiro comum, taverna. |
+| **Simples / Qualificado** | `2d4 pp` (2–8 pp) | `2d6 × 5 pp` (10–60 pp) | `3d6 × 10 pp` (30–180 pp) | Guarda-costas mercenário, escriba, alquimista básico, transporte de barco. |
+| **Moderado / Especialista** | `2d6 × 5 pp` (10–60 pp) | `3d6 × 10 pp` (30–180 pp) | `3d8 × 25 pp` (75–600 pp) | Falsificador, detetive, conjuração de 1º–2º círculo, armeiro mestre. |
+| **Complexo / Raro** | `3d6 × 10 pp` (30–180 pp) | `3d8 × 25 pp` (75–600 pp) | `4d10 × 50 pp` (200–2.000 pp) | Sábio arcano, assassino de guilda, conjuração de 3º–5º círculo, contrabandista. |
+| **Épico / Exclusivo** | `3d8 × 50 pp` (150–1.200 pp) | `4d10 × 100 pp` (400–4.000 pp) | `5d10 × 250 pp` (1.250–12.500 pp) | Arquimago (6º+ círculo), capitão de navio planar, mestre forjador mítico. |
+
+## 3. Modificadores de Preço na Negociação
+* **Urgência (Taxa de Pressa):** Dobra o resultado da rolagem.
+* **Risco Mortal:** `+50%` no valor e parte do tesouro.
+* **Barganha (Presença / Negociação):** Sucesso (`CD 15` comum/simples, `CD 20` especialista/raro) remove 1 dado; falha crítica adiciona `+1` dado.
+* **Componentes Materiais:** Pagos à parte pelos jogadores.
 
 ---
 
@@ -345,12 +391,12 @@ Em vez de "guildas mercenárias", o assentamento mantém um **Quadro de Tarefas 
 
 | 1d20 | Demanda / Contrato Comunitário | Recompensa para os Heróis & Benefício à Base |
 | :---: | :--- | :--- |
-| **01** | **Resgatar a Comitiva de Sal Atolada:** Carreta de sal presa na lama cercada por queixadas. | Sal farto para o inverno (+2 Víveres) e 15 moedas de prata. |
+| **01** | **Resgatar a Comitiva de Sal Atolada:** Carreta de sal presa na lama cercada por queixadas. | Sal farto para a seca (+2 Víveres) e 15 moedas de prata (`15 pp`). |
 | **02** | **Desmatar a Clareira das Cabras:** Eliminar ninho de jararacas gigantes na colina oeste. | Nova área de pasto aberta (+50 capacidade de população). |
 | **03** | **Encontrar Madeira de Angico:** Derrubar e transportar 4 toras de lei para a paliçada. | +2 Madeira de Lei e a gratidão dos carpinteiros (+5 Moral). |
 | **04** | **Caçar o Predador dos Currais:** Rastrear a onça que matou três bezerros da vila. | Couro blindado para o capitão e carne salgada (+1 Víveres). |
 | **05** | **Fazer a Rota das Ervas Medicinais:** Coletar raízes de timbó e ipecacuanha no brejo. | O boticário entrega **3 Poções de Cura** gratuitas ao grupo. |
-| **06** | **Desobstruir a Corredeira do Rio:** Dinamitar ou quebrar tronco colossal que impede canoas. | Restaura a rota de comércio (+2 Ouro líquido por estação). |
+| **06** | **Desobstruir a Corredeira do Rio:** Explodir com barril de pólvora negra ou quebrar tronco colossal que impede canoas. | Restaura a rota de comércio (+2 Ouro líquido por estação). |
 | **07** | **Escolta da Farinha da Roça:** Proteger comboio de 20 aldeões trazendo colheita de mandioca. | +4 Víveres garantidos nos celeiros da comunidade. |
 | **08** | **Investigar Fumaça Misteriosa:** Averiguar fogueira estranha a 1 légua das trincheiras. | Descoberta antecipada de acampamento de invasores (sem surpresa). |
 | **09** | **Capturar o Ladrão de Ferramentas:** Descobrir quem furtou enxadas e foices da forja. | Recupera 1 Unidade de Metal e expõe um espião infiltrado. |
@@ -390,7 +436,7 @@ Role **1d20** sempre que os heróis conversarem com viajantes no terreiro da vil
 | **14** | *"Dizem que quem pisar no rastro da onça preta fica com as vistas turvas por sete dias."* | **Superstição:** Mas a fera é real, silenciosa e já devorou dois sentinelas desprevenidos. |
 | **15** | *"O governador colonial prometeu 100 moedas de ouro pela cabeça do líder do nosso quilombo."* | **Verdadeiro:** Caçadores de recompensa armados até os dentes estão se reunindo na taberna do porto. |
 | **16** | *"Há um barco de contrabandistas encalhado no banco de areia com caixotes de machados e ferro."* | **Verdadeiro:** Quem chegar primeiro leva os caixotes (+3 Metal para a forja da vila)! |
-| **17** | *"Dizem que a mina dos anões da serra não secou: os mineiros apenas fugiram de algo que acordou lá embaixo."* | **Verdadeiro:** As galerias estão intactas, mas habitadas por trogloditas carniceiros! |
+| **17** | *"Dizem que a mina soterrada da serra não secou: os mineiros apenas fugiram de algo que acordou lá embaixo."* | **Verdadeiro:** As galerias estão intactas, mas habitadas por feras cegas da caverna! |
 | **18** | *"Se você plantar mandioca na lua minguante, a raiz nasce amarga como fel e dá cólica de morte."* | **Verdade Agrícola:** Seguir o calendário lunar da sabedoria tradicional evita perda de víveres. |
 | **19** | *"Uma caravana de ciganos trouxe uma garrucha de dois canos entalhada com runas de proteção."* | **Verdadeiro:** Um item raro à venda por 40 pratas que nunca emperra com pólvora molhada. |
 | **20** | *"Os grandes chefes de todas as aldeias da serra vão se reunir no solstício para declarar guerra à Coroa."* | **O Grande Chamado:** O grupo é convidado para liderar a aliança e fundar uma Confederação Soberana! |
@@ -405,11 +451,11 @@ Nenhuma aldeia ou quilombo prospera isolado. Estabelecer rotas comerciais com vi
 Para criar uma rota comercial, o assentamento precisa:
 1. Ter uma via desobstruída (trilha terrestre ou rio navegável);
 2. Investir **2 Unidades de Ouro** e **2 Mulas ou Canoas de Carga**;
-3. Declarar uma ação de *Downtime* de Diplomacia (Teste de Carisma do Domínio CD 12).
+3. Declarar uma ação de *Downtime* de Diplomacia (Teste de Presença do Domínio CD 12).
 
-### 2. Tipos de Rota & Rendimentos por Estação
+### 2. Tipos de Rota & Rendimentos por Ciclo Principal (6 Dias)
 
-| Tipo de Rota | Meio Principal | Renda por Estação | Benefício Estratégico |
+| Tipo de Rota | Meio Principal | Renda por Ciclo (6d) | Benefício Estratégico |
 | :--- | :---: | :---: | :--- |
 | **Trilha de Tropeiros (Sertão / Picadas)** | Tropa de Mulas | **+2 Ouro & +1 Sal** | Traz ferramentas de ferro forjado e fumo de corda. |
 | **Caminho das Águas (Fluvial / Igarapés)** | Canoas & Balsas | **+2 Víveres & +1 Ouro** | Transporta peixe seco, farinha e toras de madeira em grande escala. |
@@ -418,14 +464,14 @@ Para criar uma rota comercial, o assentamento precisa:
 
 ---
 
-### 3. Tabela de Riscos da Rota (1d10 por Estação)
+### 3. Tabela de Riscos da Rota (1d10 por Ciclo de 6 Dias)
 No início do Turno de Domínio, role 1d10 para cada rota ativa:
 
-* **01:** **Emboscada de Salteadores:** A tropa foi atacada por jagunços. Perde a renda da estação a menos que os heróis enviem uma escolta armada para vingar o comboio.
+* **01:** **Emboscada de Salteadores:** A tropa foi atacada por jagunços. Perde a renda do ciclo a menos que os heróis enviem uma escolta armada para vingar o comboio.
 * **02:** **Enchente de Rio / Queda de Ponte:** As chuvas destruíram a travessia. Exige gasto de 1 Madeira para reparos imediatos.
-* **03:** **Febre dos Tropeiros:** Os tropeiros adoeceram; a rota fica suspensa por 1 mês (cura exige intervenção do boticário da vila).
+* **03:** **Febre dos Tropeiros:** Os tropeiros adoeceram; a rota fica suspensa por 1 ciclo (cura exige intervenção do boticário da vila).
 * **04–08:** **Marcha Firme & Lucro Pleno:** Os comboios chegaram no prazo com carretas cheias (+Renda garantida!).
-* **09:** **Oportunidade de Ouro:** O preço da farinha subiu na cidade vizinha; o assentamento lucra o **DOBRO de Ouro** nesta estação!
+* **09:** **Oportunidade de Ouro:** O preço da farinha subiu na cidade vizinha; o assentamento lucra o **DOBRO de Ouro** neste ciclo!
 * **10:** **Caravana Aliada:** Mercadores de terras distantes decidem fixar residência na sua vila, trazendo **+30 habitantes especializados**!
 
 ---
@@ -453,14 +499,13 @@ Os heróis acumulam riquezas nas masmorras e covis de monstros. Em **Os TerraTen
 ```
 
 ### 1. Investimento em Infraestrutura
-* **Açude / Poço Profundo (Custo: 3 Pedra, 2 Ouro):** Garante água pura permanente. O domínio fica imune à seca severa e colhe $+2$ Víveres extras no verão.
+* **Açude / Poço Profundo (Custo: 3 Pedra, 2 Ouro):** Garante água pura permanente. O domínio fica imune à seca severa e colhe $+2$ Víveres extras na **Estação da Seca**.
 * **Silo Elevado de Alvenaria (Custo: 4 Pedra, 2 Madeira, 2 Ouro):** Armazena grãos por até 2 anos. Evita qualquer perda de comida por praga ou chuva torrencial.
 * **Moinho de Roda d’Água (Custo: 4 Madeira, 2 Metal, 3 Ouro):** Dobra a velocidade de produção de farinha da vila.
 
 ### 2. Investimento Mercantil
-* **Praça da Feira de Domingo (Custo: 3 Madeira, 2 Ouro):** Atrai mascates e agricultores vizinhos. Aumenta a Moral em $+5$ e arrecada $+1$ Ouro por estação.
-* **Olaria de Telhas & Tijolos de Barro (Custo: 2 Madeira, 2 Pedra, 1 Ouro):** Substitui tetos de palha por telhas cerâmicas. O assentamento ganha **+1 Ponto de Reserva** contra incêndios.
-* **Alambique Comunitário de Aguardente (Custo: 2 Metal, 2 Madeira, 3 Ouro):** Produz cachaça fina para comércio (+2 Ouro) e desinfecção de feridas cirúrgicas.
+* **Praça da Feira de Domingo (Custo: 3 Madeira, 2 Ouro):** Atrai mascates e agricultores vizinhos. Aumenta a Moral em $+5$ e arrecada $+1$ Ouro por ciclo.
+* **Armazém Alfandegário & Balança (Custo: 3 Madeira, 2 Pedra, 2 Ouro):** Organiza impostos e trocas de caravanas sem desvios; rende **+1 Ponto de Reserva** comercial. *(Nota: Olaria e Alambique pertencem ao catálogo de Empreendimentos no Cap. 17).*
 
 ### 3. Investimento Bélico
 * **Bastiões Angulares de Madeira Maciça (Custo: 6 Madeira, 3 Ouro):** Plataformas salientes que eliminam pontos cegos nas muralhas. Concede $+2$ na Defesa de cerco.
@@ -472,6 +517,8 @@ Os heróis acumulam riquezas nas masmorras e covis de monstros. Em **Os TerraTen
 # 📊 CAPÍTULO 14: PROGRESSÃO NÍVEL A NÍVEL DO DOMÍNIO (1 AO 20)
 
 Assim como um herói evolui de soldado novato a lenda viva, o **Assentamento tem 20 Níveis de Poder**. Cada nível traz novas defesas, capacidade de obras e características comunitárias:
+
+> **Fórmula de Teste do Domínio:** Em qualquer teste coletivo da comunidade (produção, defesa, diplomacia ou resistência a pragas), role **`1d20 + Modificador do Atributo Cívico + Bônus Cívico (+2 a +6)`**.
 
 | Nível | Bônus Cívico | Reserva Emerg. | Instalações | Característica Desbloqueada |
 | :---: | :---: | :---: | :---: | :--- |
@@ -512,7 +559,7 @@ A natureza da fronteira não é um cenário de fundo estático: é um adversári
 | **06** | **Enxame de Marimbondos / Vespas-Caboclas** | Enxame ataca em área de 6m. Causa **2d4 de ferroadas** e põe cavalos em pânico. | Mergulhar na água de rio ou acender tochas de fumo em folha de bananeira. |
 | **07** | **Arenito Escorregadio de Serra** | Lajes de pedra soltam-se sob os passos dos heróis na subida da ravina. | Teste de Agilidade (CD 13) ou queda de 6 metros (**2d6 de dano de impacto**). |
 | **08** | **Chuva de Granizo / Temporal de Vento** | Galhos grossos despencam das árvores; tendas de acampamento são rasgadas. | Buscar abrigo em fendas de pedra ou ocos de árvores milenares. |
-| **09** | **Areia Movediça de Foz de Rio** | O chão cede sob os pés. O herói afunda até a cintura e não consegue mover-se. | Não se debater; aliados usam galho ou laço de couro com teste de Força CD 12. |
+| **09** | **Areia Movediça de Foz de Rio** | O chão cede sob os pés. O herói afunda até a cintura e não consegue mover-se. | Não se debater; aliados usam galho ou laço de couro com teste de Vigor CD 12. |
 | **10** | **Terraço de Bromélias & Espinhos de Jupatí** | Espinhos afiados como agulhas furam botas e rasgam calças (1d4 dano a cada 10m). | Abrir picada paciente com facão de mato pesado (reduz velocidade da marcha). |
 
 ---
@@ -548,15 +595,15 @@ Durante o Passo 3 do Turno de Downtime, o grupo pode destacar um esquadrão para
 
 # 💰 CAPÍTULO 17: EMPREENDIMENTOS & RENDA PASSIVA PERIÓDICA
 
-Além da produção básica de subsistência, os líderes do assentamento podem investir ouro e materiais para fundar **Empreendimentos Comerciais Autônomos**. Esses negócios operam sob a gestão de artesãos e geram **dividendos líquidos automáticos** no Passo 1 (Produção) de cada estação:
+Além da produção básica de subsistência, os líderes do assentamento podem investir ouro e materiais para fundar **Empreendimentos Comerciais Autônomos**. Esses negócios operam sob a gestão de artesãos e geram **dividendos líquidos automáticos** no Passo 1 (Produção) de cada **Ciclo Principal (6 Dias)**:
 
-| Empreendimento | Custo de Fundação | Renda Líquida por Estação | Benefício Estratégico Adicional |
+| Empreendimento | Custo de Fundação | Renda Líquida por Ciclo (6d) | Benefício Estratégico Adicional |
 | :--- | :--- | :---: | :--- |
 | **🌾 Engenho de Cana & Trapiche** | 6 Madeira, 4 Pedra, 5 Ouro | **+3 Ouro Líquido** | O melaço atrai mascates e reduz o custo de rações de viagem em 20%. |
 | **🥃 Alambique de Cachaça Envelhecida** | 2 Madeira, 2 Metal, 3 Ouro | **+2 Ouro Líquido** | A aguardente é moeda de troca universal na fronteira; +5 Moral na vila. |
 | **🧱 Olaria de Telhas & Tijolos** | 3 Madeira, 2 Pedra, 2 Ouro | **+1 Ouro & +1 Reserva** | Substitui palha por telhas de barro nas casas, prevenindo incêndios. |
 | **⛏️ Lavra de Ferro & Mineração** | 4 Madeira, 4 Metal, 4 Ouro | **+3 Metal & +1 Ouro** | Fornece matéria-prima pura contínua para a forja e armas da milícia. |
-| **🐟 Curral de Peixes & Salina** | 3 Madeira, 2 Pedra, 2 Ouro | **+3 Víveres & +1 Ouro** | Garante peixe seco e sal marinho perpétuo para conservar alimentos no inverno. |
+| **🐟 Curral de Peixes & Salina** | 3 Madeira, 2 Pedra, 2 Ouro | **+3 Víveres & +1 Ouro** | Garante peixe seco e sal marinho perpétuo para conservar alimentos na seca. |
 | **🪵 Serraria & Lavra de Madeira de Lei** | 4 Madeira, 2 Metal, 3 Ouro | **+2 Madeira de Lei** | Toras maciças de peroba e ipê para obras de fortificação contínuas. |
 | **⚖️ Alfândega & Pedágio Fluvial** | 3 Madeira, 2 Pedra, 2 Ouro | **+2 Ouro Líquido** | Taxa cobrada de barcos e balsas forasteiras que cruzam o trecho do rio. |
 
@@ -628,7 +675,7 @@ Um feudo consolidado não acumula apenas moedas de cobre, mas **Reserva de Poder
 * **Pagar Dízimo Colonial:** Se os heróis optarem por manter a paz com o Governo Geral ou um Barão poderoso, devem enviar **3 Ouro ou 4 Víveres** na colheita anual para evitar a marcha dos regimentos imperiais.
 
 ### 2. O Grande Cofre Forte:
-Uma instalação especial de segurança máxima construída em rocha viva com fechaduras anãs ou travas místicas. Protege até 50 Unidades de Ouro contra roubos, incêndios e devastações de cerco. Se a cidade cair, o cofre permanece selado até que os heróis retornem para resgatá-lo.
+Uma instalação especial de segurança máxima construída em rocha viva com fechaduras de aço temperado ou travas místicas. Protege até 50 Unidades de Ouro contra roubos, incêndios e devastações de cerco. Se a cidade cair, o cofre permanece selado até que os heróis retornem para resgatá-lo.
 
 ### 3. Relíquias Territoriais de Poder (Exemplos de Artefatos de Domínio):
 * **O Estandarte da Terra Livre:** Uma bandeira bordada com fios de ouro e cinzas de mártires. Enquanto hasteada na muralha, nenhum defensor cede ao medo ou pânico em combate.
@@ -712,7 +759,7 @@ Na fronteira tropical, o clima não segue as quatro estações amenas europeias.
 ### 1. A Estação das Águas (Invernada):
 * **Atoleiros Incessantes:** Trilhas terrestres viram lamaçal espesso. Viagens com carro de boi ou mulas levam o **dobro do tempo**. O transporte de carga é transferido obrigatoriamente para canoas e balsas fluviais.
 * **Malária & Maleita:** Se o assentamento não tiver *Ervanário* ou *Curandeira*, a vila sofre **-1d10 População ativa** por febre intermitente.
-* **Risco de Mofo nos Celeiros:** Faça um teste de Constituição do Assentamento (CD 12). Em caso de falha, perde-se **2 Unidades de Víveres** em farinha fermentada pela umidade.
+* **Risco de Mofo nos Celeiros:** Faça um teste de Vigor do Assentamento (CD 12). Em caso de falha, perde-se **2 Unidades de Víveres** em farinha fermentada pela umidade.
 
 ### 2. A Estação da Seca (Canícula Sertaneja):
 * **Perigo das Queimadas:** No início de cada mês de seca, role **1d6**. Em um resultado **1**, uma queimada espontânea de pasto avança contra as paliçadas! Exige teste coletivo de Vigor para apagar os focos com terra e abafadores antes que atinja as moradias.

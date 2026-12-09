@@ -6,9 +6,9 @@ import os
 sys.stdout.reconfigure(encoding='utf-8')
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-REPO_ROOT = os.path.dirname(SCRIPT_DIR)
-HTML_DIR = os.path.join(REPO_ROOT, 'html_impressao')
-PDF_DIR = os.path.join(REPO_ROOT, 'pdfs')
+REPO_ROOT = os.path.dirname(os.path.dirname(SCRIPT_DIR))
+HTML_DIR = os.path.join(REPO_ROOT, 'Modelos de Impressão')
+PDF_DIR = os.path.join(REPO_ROOT, 'PDFs')
 
 os.makedirs(HTML_DIR, exist_ok=True)
 os.makedirs(PDF_DIR, exist_ok=True)
@@ -539,8 +539,9 @@ def main():
                 os.path.join(REPO_ROOT, 'Livro_1_do_Jogador.md'),
                 os.path.join(REPO_ROOT, 'Livro_2_do_Mestre.md'),
                 os.path.join(REPO_ROOT, 'Livro_3_de_Monstros_e_Encontros.md'),
-                os.path.join(REPO_ROOT, 'fichas', 'Ficha_do_TerraTenente.md'),
-                os.path.join(REPO_ROOT, 'fichas', 'Ficha_de_Assentamento.md')
+                os.path.join(REPO_ROOT, 'Livro_4_Compendio_de_Magias_Habilidades_e_Equipamentos.md'),
+                os.path.join(REPO_ROOT, 'Modelo de Fichas', 'Ficha_do_TerraTenente.md'),
+                os.path.join(REPO_ROOT, 'Modelo de Fichas', 'Ficha_de_Assentamento.md')
             ]
         },
         {
@@ -596,8 +597,8 @@ def main():
             "pdf_name": "05_Fichas_Oficiais_em_Branco.pdf",
             "one_column": True,
             "sources": [
-                os.path.join(REPO_ROOT, 'fichas', 'Ficha_do_TerraTenente.md'),
-                os.path.join(REPO_ROOT, 'fichas', 'Ficha_de_Assentamento.md')
+                os.path.join(REPO_ROOT, 'Modelo de Fichas', 'Ficha_do_TerraTenente.md'),
+                os.path.join(REPO_ROOT, 'Modelo de Fichas', 'Ficha_de_Assentamento.md')
             ]
         },
         {
@@ -608,6 +609,16 @@ def main():
             "one_column": False,
             "sources": [
                 os.path.join(REPO_ROOT, 'Cenário Principal', 'Fragmentos do Pindorama.md')
+            ]
+        },
+        {
+            "id": "07_livro4",
+            "title": "Os TerraTenentes: Livro 4 — Compêndio de Magias, Façanhas & Arsenal",
+            "html_name": "livro_4_compendio_impressao.html",
+            "pdf_name": "07_Livro_4_Compendio_de_Magias_e_Equipamentos.pdf",
+            "one_column": False,
+            "sources": [
+                os.path.join(REPO_ROOT, 'Livro_4_Compendio_de_Magias_Habilidades_e_Equipamentos.md')
             ]
         }
     ]
@@ -623,16 +634,22 @@ def main():
                 continue
             with open(src, 'r', encoding='utf-8') as f:
                 contents.append(f.read())
-        
-        combined_md = pb.join(contents)
-        raw_body = compile_markdown_to_body(combined_md, SCRIPT_DIR)
-        final_body = process_body(raw_body)
-        full_html = create_html(mod['title'], final_body, is_one_column=mod.get('one_column', False))
 
         html_path = os.path.join(HTML_DIR, mod['html_name'])
-        with open(html_path, 'w', encoding='utf-8') as f:
-            f.write(full_html)
-        print(f"  [HTML OK] -> {html_path}")
+        if contents:
+            combined_md = pb.join(contents)
+            raw_body = compile_markdown_to_body(combined_md, SCRIPT_DIR)
+            final_body = process_body(raw_body)
+            full_html = create_html(mod['title'], final_body, is_one_column=mod.get('one_column', False))
+
+            with open(html_path, 'w', encoding='utf-8') as f:
+                f.write(full_html)
+            print(f"  [HTML OK] -> {html_path}")
+        elif os.path.exists(html_path):
+            print(f"  [HTML MANTIDO] -> {html_path}")
+        else:
+            print(f"  [PULADO] -> Sem fontes para {mod['html_name']}")
+            continue
 
         pdf_path = os.path.join(PDF_DIR, mod['pdf_name'])
         ok = convert_html_to_pdf(browser, html_path, pdf_path)

@@ -13,22 +13,17 @@
 ║                                                                                       ║
 ║  [ ] ALDEIA ANCESTRAL:    Harmonia com a mata, caça farta (+2 Víveres por estação) e  ║
 ║                           cura tradicional. Rituais de proteção contra pragas.        ║
-║  [ ] QUILOMBO SOBERANO:   Mata fechada, caminhos secretos (+2 Moral) e táticas de     ║
+║  [ ] QUILOMBO SOBERANO:   Mata fechada, caminhos secretos (Moral inicial 85) e    ║
 ║                           guerrilha. Invasores sofrem emboscadas nas brenhas.         ║
 ║  [ ] FORTE DE FRONTEIRA:  Paliçada reforçada, ferraria (+2 Minério) e disciplina de   ║
 ║                           armas. Milícia treinada com armas de fogo e lanças.         ║
 ╠═══════════════════════════════════════════════════════════════════════════════════════╣
-║ 🎲 ATRIBUTOS DO DOMÍNIO (Calculados pela força do povo e dos líderes)                ║
+║ 🎲 OS QUATRO ATRIBUTOS DO DOMÍNIO (Mesmos 4 Atributos dos Heróis)                    ║
 ║                                                                                       ║
-║   [ FORÇA ]           [ DESTREZA ]        [ CONSTITUIÇÃO ]                            ║
-║   Valor: ___ (+___)   Valor: ___ (+___)   Valor: ___ (+___)                           ║
-║   Obras, corte de     Caminhos secretos,  Solidez de muralhas,                        ║
-║   madeira e guerra.   patrulhas e caça.   saúde e celeiros.                           ║
-║                                                                                       ║
-║   [ INTELIGÊNCIA ]    [ SABEDORIA ]       [ CARISMA ]                                 ║
-║   Valor: ___ (+___)   Valor: ___ (+___)   Valor: ___ (+___)                           ║
-║   Engenharia, forja   Ervas sagradas,     Fé comunitária,                             ║
-║   e ofícios técnicos. rituais e colheita. diplomacia e moral.                         ║
+║   [ VIGOR (VIG) ]       [ AGILIDADE (AGI) ]   [ ENGENHOSIDADE (ENG) ] [ PRESENÇA (PRE)]
+║   Valor: +____          Valor: +____          Valor: +____            Valor: +____    ║
+║   Obras, guerra, saúde  Patrulhas, rotas,     Engenharia, forja,      Fé, moral,      ║
+║   e solidez de muralha. batedores e caça.     ofícios e saber.        diplomacia.     ║
 ╠═══════════════════════════════════════════════════════════════════════════════════════╣
 ║ 💖 VITALIDADE COLETIVA                                                                ║
 ║                                                                                       ║
@@ -64,8 +59,8 @@
 ╠═══════════════════════════════════════════════════════════════════════════════════════╣
 ║ 🛡️ FORTIFICAÇÃO, TROPAS & EMBOSCADAS DE SELVA                                         ║
 ║                                                                                       ║
-║  Defesa das Muralhas / Trincheiras: [ ] Nenhuma  [ ] Paliçada (+2)  [ ] Pedra (+5)   ║
-║  Pontos de Estrutura da Fortificação: [ ______ / ______ ]                             ║
+║  Defesa das Muralhas: [ ] Sem (30 PV)  [ ] Paliçada (+2 / 80 PV)  [ ] Pedra (+5 / 180 PV)║
+║  Pontos de Estrutura da Fortificação: [ ______ / ______ ] (+50% se Forte de Fronteira)║
 ║  Armadilhas de Trilha / Estacas: [ ] Presentes (Causam dano prévio a invasores)       ║
 ║                                                                                       ║
 ║  Guarnição Militar & Batedores da Mata:                                               ║
@@ -89,17 +84,17 @@
 
 ---
 
-## ⚡ RESUMO DO TURNO DE DOWNTIME (10 MINUTOS NA MESA)
+## ⚡ RESUMO DO TURNO DE DOWNTIME (CICLO PRINCIPAL DE 6 DIAS)
 
-A cada Estação do ano ou Mês de campanha, execute os 4 passos com os jogadores:
+A cada **Ciclo Principal (6 dias)**, execute os 4 passos com os jogadores:
 
-1. **PRODUÇÃO:** Some a colheita das roças, madeira das matas e o ferro das forjas.
-2. **CONSUMO:** Pague **1 Víveres** e **1 Ouro** por cada 100 habitantes (ou por Escala). *Se faltar comida: perda de 1d10 Moral e 5% da população.*
+1. **PRODUÇÃO:** Some a colheita das roças, madeira das matas, empreendimentos, rotas comerciais e o ferro das forjas.
+2. **CONSUMO:** Pague **1 Víveres** e **1 Ouro** por cada 100 habitantes (ou `2 pp/morador/dia` na *Regra de Velocidade*). *Se faltar comida: perda de 1d10 Moral e 5% da população.*
 3. **ORDENS DOS TERRATENENTES (2 Ordens por Herói):**
    * *Construir:* Deduz materiais e avança a obra de uma instalação.
    * *Treinar Guarda / Batedores:* Dá bônus de combate e emboscada para a próxima batalha.
    * *Curandeirismo & Rituais:* Cura feridos da vila e ganha poções e unguentos grátis.
    * *Forjar Armas & Ferramentas:* Fabrica armas de qualidade ou armadilhas de trincheira.
-   * *Festejar & Dança Tradicional:* Gasta 20 moedas e 2 comida para restaurar **2d10 Moral**.
+   * *Festejar & Dança Tradicional:* Gasta **20 pp** (ou 1 Víveres) e faz teste de Presença CD 12 para restaurar **2d10 Moral**.
    * *Expedição de Reconhecimento:* Busca novos veios de minério, ervas raras ou faz acordos com vizinhos.
 4. **EVENTO DO MUNDO:** O Mestre rola **1d20** na Tabela Regional de Eventos do livro.

@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Os TerraTenentes: Livro 4 — Compêndio de Magias, Façanhas & Arsenal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 10mm 10mm 11mm 10mm;
+      @bottom-center {
+        content: counter(page);
+        font-family: 'Cinzel', 'Georgia', serif;
+        font-size: 7.5pt;
+        color: #666;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    :root {
+      --primary-color: #2b4728;
+      --secondary-color: #8c6d3b;
+      --accent-color: #a73228;
+      --dark-bg: #1c261b;
+      --light-bg: #f9f8f5;
+      --border-color: #d1c7b7;
+      --text-color: #222220;
+      --font-base: 8.5pt;
+      --line-height-base: 1.28;
+    }
+
+    body {
+      font-family: 'Crimson Pro', 'Georgia', serif;
+      font-size: var(--font-base);
+      line-height: var(--line-height-base);
+      color: var(--text-color);
+      background-color: #d5d1c8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 9999;
+      background: #1e1e1e;
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+    }
+    .toolbar button, .toolbar select {
+      background: #2b4728;
+      color: #fff;
+      border: 1px solid #4a7545;
+      padding: 6px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 11px;
+    }
+    .toolbar button:hover { background: #3a5f36; }
+    .toolbar .btn-print { background: #a73228; border-color: #c94035; }
+    .toolbar .btn-print:hover { background: #bd3a2f; }
+
+    @media print {
+      .toolbar { display: none !important; }
+      body { background-color: #fff; }
+      .sheet {
+        margin: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        width: 100% !important;
+        background: transparent !important;
+      }
+    }
+
+    .sheet {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 15mm auto;
+      background: var(--light-bg);
+      padding: 10mm 12mm;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+    }
+
+    .content-columns {
+      column-count: 2;
+      column-gap: 6.5mm;
+      column-fill: auto;
+      text-align: justify;
+    }
+
+    .one-column-mode .content-columns {
+      column-count: 1 !important;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Cinzel', 'Georgia', serif;
+      font-weight: 700;
+      line-height: 1.18;
+      margin-top: 1.1em;
+      margin-bottom: 0.35em;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    .main-doc-header {
+      column-span: all;
+      break-before: page;
+      page-break-before: always;
+      text-align: center;
+      padding: 10mm 0 6mm 0;
+      margin-bottom: 6mm;
+      border-bottom: 2px solid var(--secondary-color);
+    }
+    .main-doc-header:first-child,
+    .content-columns > .main-doc-header:first-child {
+      break-before: avoid !important;
+      page-break-before: avoid !important;
+      padding-top: 2mm !important;
+    }
+    .main-title {
+      font-size: 18pt;
+      color: var(--primary-color);
+      margin: 0;
+      letter-spacing: 0.5px;
+    }
+
+    /* Chapter / Part headers: stay INSIDE the column to avoid multi-column blank block bugs! */
+    .part-header {
+      background: var(--dark-bg);
+      color: #f4eee1;
+      padding: 3mm 5mm;
+      margin: 5mm 0 3mm 0;
+      border-left: 4px solid var(--accent-color);
+      border-radius: 2px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .part-title {
+      margin: 0;
+      font-size: 10pt;
+      color: #f4eee1;
+      letter-spacing: 0.4px;
+      line-height: 1.22;
+    }
+
+    .section-title {
+      font-size: 10.5pt;
+      color: var(--primary-color);
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5px;
+      margin-top: 1em;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    h2 { font-size: 10pt; color: var(--primary-color); }
+    h3 { font-size: 9pt; color: #443e33; }
+    h4 { font-size: 8.5pt; color: #555; }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 0.55em;
+      text-indent: 1.1em;
+      orphans: 3;
+      widows: 3;
+      text-align: justify;
+      hyphens: auto;
+      word-break: normal;
+    }
+    p:first-of-type, .part-header + p, h1 + p, h2 + p, h3 + p, .sheet-card-wrapper + p {
+      text-indent: 0;
+    }
+
+    blockquote {
+      margin: 0.6em 0;
+      padding: 4px 8px;
+      background: #f0ebe1;
+      border-left: 3px solid var(--secondary-color);
+      font-style: italic;
+      font-size: 0.95em;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    blockquote p { text-indent: 0; margin-bottom: 0; }
+
+    ul, ol {
+      margin: 0.3em 0 0.6em 0;
+      padding-left: 14px;
+    }
+    li { margin-bottom: 0.2em; }
+
+    .table-wrapper {
+      margin: 0.6em 0;
+      break-inside: avoid;
+      page-break-inside: avoid;
+      max-width: 100%;
+      overflow: hidden;
+    }
+    .table-wide-wrapper {
+      column-span: all;
+      margin: 0.8em 0;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.2pt;
+      line-height: 1.15;
+      background: #fff;
+      border: 1px solid var(--border-color);
+      table-layout: fixed;
+      word-break: break-word;
+      hyphens: auto;
+    }
+    th, td {
+      padding: 3px 4px;
+      border: 1px solid #ddd6c9;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #2b4728;
+      color: #fff;
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      font-size: 7.2pt;
+    }
+    tr:nth-child(even) td { background: #f7f5f0; }
+
+    hr {
+      border: 0;
+      height: 1px;
+      background: var(--border-color);
+      margin: 0.8em 0;
+    }
+
+    .page-break-before {
+      break-before: page;
+      page-break-before: always;
+    }
+
+    code {
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 0.88em;
+      background: #eee9df;
+      padding: 1px 3px;
+      border-radius: 2px;
+    }
+
+    /* Standard In-Column Preformatted Blocks */
+    pre {
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 5.7pt;
+      line-height: 1.16;
+      letter-spacing: -0.28px;
+      background: #f7f5f0;
+      border: 1px solid var(--border-color);
+      border-radius: 3px;
+      padding: 2.5mm 3.5mm;
+      margin: 0.6em 0;
+      overflow: hidden;
+      white-space: pre;
+      max-width: 100%;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    pre code {
+      background: transparent;
+      padding: 0;
+      font-size: 1em;
+      color: inherit;
+    }
+
+    .pre-wrapper {
+      max-width: 100%;
+      overflow: hidden;
+      break-inside: avoid;
+      page-break-inside: avoid;
+      margin: 0.6em 0;
+    }
+    .column-pre {
+      margin: 0 !important;
+      max-width: 100% !important;
+    }
+
+    /* Diagrams that span across both columns */
+    .diagram-wide-wrapper {
+      column-span: all;
+      margin: 0.7em 0;
+      break-inside: avoid;
+      page-break-inside: avoid;
+      text-align: center;
+      width: 100%;
+    }
+    .diagram-wide-pre {
+      display: inline-block;
+      font-family: 'Consolas', 'Courier New', monospace !important;
+      font-size: 7.0pt !important;
+      line-height: 1.18 !important;
+      letter-spacing: -0.15px !important;
+      background: #fdfcf9 !important;
+      border: 1px solid var(--secondary-color) !important;
+      padding: 3mm 5mm !important;
+      margin: 0 auto !important;
+      overflow: hidden !important;
+      white-space: pre !important;
+      max-width: 100% !important;
+      text-align: left !important;
+    }
+
+    /* Full-Page Character Sheets & Village Sheets */
+    .sheet-card-wrapper {
+      column-span: all;
+      break-before: page;
+      page-break-before: always;
+      break-inside: avoid;
+      page-break-inside: avoid;
+      width: 100%;
+      margin: 0 0 4mm 0;
+      display: flex;
+      justify-content: center;
+    }
+    .sheet-card-wrapper:first-child,
+    .content-columns > .sheet-card-wrapper:first-child {
+      break-before: avoid !important;
+      page-break-before: avoid !important;
+    }
+    .sheet-pre {
+      display: inline-block !important;
+      font-family: 'Consolas', 'Courier New', monospace !important;
+      font-size: 6.7pt !important;
+      line-height: 1.13 !important;
+      letter-spacing: -0.18px !important;
+      background: #fdfcf9 !important;
+      border: 1.5px solid var(--primary-color) !important;
+      border-radius: 4px;
+      padding: 4mm 6mm !important;
+      margin: 0 auto !important;
+      overflow: hidden !important;
+      white-space: pre !important;
+      max-width: 100% !important;
+      text-align: left !important;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    }
+
+    .one-column-mode .sheet-card-wrapper {
+      margin: 2mm auto 6mm auto;
+    }
+    .one-column-mode .sheet-pre {
+      font-size: 7.0pt !important;
+      line-height: 1.15 !important;
+      letter-spacing: -0.15px !important;
+    }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <span><strong>Os TerraTenentes: Livro 4 — Compêndio de Magias, Façanhas & Arsenal</strong></span>
+    <button onclick="toggleColumns()" id="colBtn">Modo: 2 Colunas (Clique p/ 1)</button>
+    <select onchange="setFontSize(this.value)">
+      <option value="8pt">Densidade: Compacta (8pt)</option>
+      <option value="8.5pt" selected>Densidade: Normal (8.5pt)</option>
+      <option value="9pt">Densidade: Confortável (9pt)</option>
+    </select>
+    <button class="btn-print" onclick="window.print()">🖨️ Imprimir / Salvar em PDF</button>
+  </div>
+  <div class="sheet " id="bookContainer">
+    <div class="content-columns">
+      <header class="main-doc-header"><h1 class="main-title">📖 OS TERRATENENTES — LIVRO IV: COMPÊNDIO DE MAGIAS, FAÇANHAS &amp; ARSENAL</h1></header>
+<h2>O Guia de Consulta de Poderes, Garrafadas, Forja &amp; Itens Mágicos</h2>
+<h3>Aldeias, Quilombos e Fortes</h3>
+<hr>
+<blockquote>
+<p><em>&quot;O Livro I ensina o caminho do pioneiro; este tomo guarda os segredos da pólvora, da seiva, da reza forte e do aço encantado.&quot;</em></p>
+</blockquote>
+<p>Este volume reúne todos os catálogos de consulta rápida para os jogadores — <strong>Magias</strong>, <strong>Façanhas</strong>, <strong>Armas &amp; Armaduras</strong>, <strong>Garrafadas</strong>, <strong>Patuás</strong>, <strong>Preces</strong>, <strong>Itens Mágicos</strong> e <strong>Gastronomia</strong> — mantendo o <strong>Livro I</strong> enxuto e ágil na mesa.</p>
+<hr>
+<header class="part-header"><h2 class="part-title">✨ CAPÍTULO 1: SISTEMA DE MAGIA, PONTOS MÁGICOS (PM) &amp; RITUAIS</h2></header>
+<p>Em <strong>Os TerraTenentes</strong>, a magia nasce da <strong>Bruma do Cataclismo</strong>, das rezas ancestrais e das alianças com os espíritos da terra. Todo herói possui acesso a ela em algum grau, mas com papéis bem distintos:</p>
+<blockquote>
+<p><strong>Fôlego Heroico (<code>4d6</code>) vs. Pontos Mágicos (<code>PM</code>):</strong> São <strong>dois recursos separados</strong>. O <strong>Fôlego Heroico (<code>4d6</code>)</strong> alimenta <em>Esforço Heroico (+1d6)</em>, <em>Aparar Golpe</em> e <em>Façanhas</em>; os <strong>Pontos Mágicos (<code>PM</code>)</strong> alimentam <strong>exclusivamente magias e rituais</strong>.</p>
+</blockquote>
+<h2>1. Vocação Mágica &amp; Fórmulas</h2>
+<ul>
+<li><strong>Conjurador (<code>ENG + PRE</code> — Pajé e Emissário):</strong>
+$$\text{Magias Conhecidas} = \frac{(\text{ENG} + \text{PRE}) \times \text{Nível}}{2} \qquad \text{PM Máximos} = \text{mesmo valor}$$</li>
+<li><strong>Marcial (qualquer par com <code>VIG</code> ou <code>AGI</code> — Capitão, Mestre de Obras, Mateiro):</strong>
+$$\text{Magias Conhecidas} = \frac{(\text{Atr}_1 + \text{Atr}_2) \times \text{Nível}}{4}\ (\text{mínimo } 2) \qquad \text{PM Máximos} = \text{mesmo valor}$$</li>
+<li><strong>Sem preparo obrigatório:</strong> Magia conhecida é magia conjurável a qualquer momento (arredonde frações <strong>para cima</strong>). Ao subir de nível, aprende-se a diferença entre o novo total e o anterior.</li>
+</ul>
+<h2>2. Regeneração, Tiers &amp; Compensação Mágica</h2>
+<ul>
+<li><strong>Descanso Curto (1h / 1 cena):</strong> Recupera <code>1d4 + Nível</code> PM (máximo 2 descansos curtos entre longos).</li>
+<li><strong>Descanso Longo (8h / 1 ciclo de Bastião):</strong> Recupera <strong>todo o PM</strong> (exige alimento e sono).</li>
+<li><strong>Regra de Velocidade:</strong> Gastar <code>10 pp</code> no Bastião recupera <code>1 PM</code> extra (máx. 1×/ciclo).</li>
+</ul>
+<div class="table-wide-wrapper"><table class="table-wide" data-cols="5">
+<thead>
+<tr>
+<th align="left">Tier</th>
+<th align="center">Custo</th>
+<th align="center">Gate de Nível</th>
+<th align="left">Alcance / Duração</th>
+<th align="left">Teste de Conjuração</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Simples</strong></td>
+<td align="center"><code>1–5 PM</code></td>
+<td align="center"><strong>Nível 1+</strong></td>
+<td align="left">Segundos a minutos; curto</td>
+<td align="left">Nenhum (automática)</td>
+</tr>
+<tr>
+<td align="left"><strong>Média</strong></td>
+<td align="center"><code>6–10 PM</code></td>
+<td align="center"><strong>Nível 3+</strong></td>
+<td align="left">Horas; metros; concentração</td>
+<td align="left"><code>1d20 + maior atributo</code> vs. <code>CD 10 + custo PM</code></td>
+</tr>
+<tr>
+<td align="left"><strong>Avançada</strong></td>
+<td align="center"><code>11–20 PM</code></td>
+<td align="center"><strong>Nível 7+</strong></td>
+<td align="left">Dias/permanente; km; ritual (1h)</td>
+<td align="left"><code>1d20 + soma dos 2 atributos</code> vs. <code>CD 15 + custo PM</code></td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Falha em Média/Avançada:</strong> Gasta metade do PM sem efeito; falha por <code>5+</code> gera efeito colateral narrativo. Rituais longos exigem 1 hora e concentração; interrupção causa falha automática e perda do PM gasto.</li>
+<li><strong>Compensação Mágica (Conjurar sem PM):</strong> Você pode conjurar pagando <strong><code>(5 + Nível) PV = 1 PM</code></strong> (ex.: <code>6 PV</code> no Nv. 1, <code>15 PV</code> no Nv. 10, <code>25 PV</code> no Nv. 20; não pode reduzir PV a <code>0</code>) ou sofrendo <strong>Exaustão</strong> (<code>1 Exaustão = 2 PM</code>, impondo <code>−1</code> em todos os testes por ponto, máx. <code>−5</code>; remove 1 por descanso longo ou <code>10 pp</code> em cuidados).</li>
+<li><strong>Truques (Opcional):</strong> Efeitos mínimos (faísca, luz fraca, som) custam <code>0 PM</code>, 1×/cena.</li>
+</ul>
+<hr>
+<h2>3. Grimório — Tier Simples (Nível 1+ · 1–5 PM)</h2>
+<p><em>Sem teste de conjuração · Sem concentração · Alcance curto · Segundos a minutos.</em></p>
+<div class="table-wide-wrapper"><table class="table-wide" data-cols="5">
+<thead>
+<tr>
+<th align="center">#</th>
+<th align="left">Magia</th>
+<th align="center">PM</th>
+<th align="left">Tipo</th>
+<th align="left">Efeito</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">1</td>
+<td align="left"><strong>Faísca de Boitatá</strong></td>
+<td align="center">1</td>
+<td align="left">Ataque</td>
+<td align="left"><code>1d6</code> fogo, 9m</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="left"><strong>Luz de Vaga-lume</strong></td>
+<td align="center">1</td>
+<td align="left">Utilidade</td>
+<td align="left">Luz 6m, 1 min</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="left"><strong>Mão de Curumim</strong></td>
+<td align="center">1</td>
+<td align="left">Utilidade</td>
+<td align="left">Move 5 kg a 9m</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="left"><strong>Sussurro da Mata</strong></td>
+<td align="center">1</td>
+<td align="left">Utilidade</td>
+<td align="left">Mensagem a 30m</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="left"><strong>Purificar Água</strong></td>
+<td align="center">1</td>
+<td align="left">Utilidade</td>
+<td align="left">Limpa 1 litro</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="left"><strong>Cheiro de Chuva</strong></td>
+<td align="center">1</td>
+<td align="left">Utilidade</td>
+<td align="left">Detecta água/tempo a 1 km</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="left"><strong>Chama-fria</strong></td>
+<td align="center">1</td>
+<td align="left">Utilidade</td>
+<td align="left">Afugenta animais em 3m</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="left"><strong>Flecha de Mandacaru</strong></td>
+<td align="center">2</td>
+<td align="left">Ataque</td>
+<td align="left"><code>1d8</code> perfurante, 18m</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="left"><strong>Passo de Sucuri</strong></td>
+<td align="center">2</td>
+<td align="left">Utilidade</td>
+<td align="left">Vantagem em Agilidade (furtividade), 1 min</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="left"><strong>Olho de Coruja</strong></td>
+<td align="center">2</td>
+<td align="left">Utilidade</td>
+<td align="left">Visão no escuro 18m, 10 min</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="left"><strong>Costura Rápida</strong></td>
+<td align="center">2</td>
+<td align="left">Utilidade</td>
+<td align="left">Repara objeto pequeno</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="left"><strong>Bênção da Benzedeira</strong></td>
+<td align="center">2</td>
+<td align="left">Cura</td>
+<td align="left"><code>1d4</code> PV (toque)</td>
+</tr>
+<tr>
+<td align="center">13</td>
+<td align="left"><strong>Pele de Cascavel</strong></td>
+<td align="center">2</td>
+<td align="left">Defesa</td>
+<td align="left">Vantagem vs. veneno, 1 min</td>
+</tr>
+<tr>
+<td align="center">14</td>
+<td align="left"><strong>Cipó Vivo</strong></td>
+<td align="center">3</td>
+<td align="left">Controle</td>
+<td align="left">Imobiliza 1 alvo (<code>VIG CD 12</code>)</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="left"><strong>Bafo do Mapinguari</strong></td>
+<td align="center">3</td>
+<td align="left">Controle</td>
+<td align="left">Medo (<code>PRE CD 12</code>)</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="left"><strong>Escudo de Carapaça</strong></td>
+<td align="center">3</td>
+<td align="left">Defesa</td>
+<td align="left"><code>+5</code> PV temp., 1 min</td>
+</tr>
+<tr>
+<td align="center">17</td>
+<td align="left"><strong>Rastro Fantasma</strong></td>
+<td align="center">3</td>
+<td align="left">Utilidade</td>
+<td align="left">Apaga rastros, 1 hora</td>
+</tr>
+<tr>
+<td align="center">18</td>
+<td align="left"><strong>Cura de Erva</strong></td>
+<td align="center">3</td>
+<td align="left">Cura</td>
+<td align="left"><code>1d8</code> PV (toque)</td>
+</tr>
+<tr>
+<td align="center">19</td>
+<td align="left"><strong>Chamado do Bicho</strong></td>
+<td align="center">3</td>
+<td align="left">Utilidade</td>
+<td align="left">Atrai/afasta animal pequeno</td>
+</tr>
+<tr>
+<td align="center">20</td>
+<td align="left"><strong>Lança de Tupã</strong></td>
+<td align="center">4</td>
+<td align="left">Ataque</td>
+<td align="left"><code>2d6</code> elétrico, linha 9m</td>
+</tr>
+<tr>
+<td align="center">21</td>
+<td align="left"><strong>Névoa do Sertão</strong></td>
+<td align="center">4</td>
+<td align="left">Controle</td>
+<td align="left">Névoa 6m, 1 min</td>
+</tr>
+<tr>
+<td align="center">22</td>
+<td align="left"><strong>Puxão do Boitatá</strong></td>
+<td align="center">4</td>
+<td align="left">Controle</td>
+<td align="left">Puxa 1 alvo 6m (<code>VIG CD 13</code>)</td>
+</tr>
+<tr>
+<td align="center">23</td>
+<td align="left"><strong>Sonho de Curandeiro</strong></td>
+<td align="center">4</td>
+<td align="left">Controle</td>
+<td align="left">Sono (<code>PRE CD 13</code>)</td>
+</tr>
+<tr>
+<td align="center">24</td>
+<td align="left"><strong>Fúria do Boitatá</strong></td>
+<td align="center">5</td>
+<td align="left">Ataque</td>
+<td align="left"><code>3d6</code> fogo, cone 6m</td>
+</tr>
+<tr>
+<td align="center">25</td>
+<td align="left"><strong>Pele de Pedra</strong></td>
+<td align="center">5</td>
+<td align="left">Defesa</td>
+<td align="left">Resistência física, 1 min</td>
+</tr>
+<tr>
+<td align="center">26</td>
+<td align="left"><strong>Círculo de Proteção</strong></td>
+<td align="center">5</td>
+<td align="left">Defesa</td>
+<td align="left"><code>+2</code> Defesa, área 3m, 1 min</td>
+</tr>
+<tr>
+<td align="center">27</td>
+<td align="left"><strong>Cura Completa</strong></td>
+<td align="center">5</td>
+<td align="left">Cura</td>
+<td align="left"><code>2d8</code> PV (toque)</td>
+</tr>
+<tr>
+<td align="center">28</td>
+<td align="left"><strong>Invocação Menor</strong></td>
+<td align="center">5</td>
+<td align="left">Utilidade</td>
+<td align="left">Espírito animal ajuda 1 cena</td>
+</tr>
+<tr>
+<td align="center">29</td>
+<td align="left"><strong>Desvio da Bruma</strong></td>
+<td align="center">1</td>
+<td align="left">Defesa (Reação)</td>
+<td align="left"><code>+3</code> na Defesa contra 1 ataque ou disparo iminente</td>
+</tr>
+<tr>
+<td align="center">30</td>
+<td align="left"><strong>Barreira de Seiva</strong></td>
+<td align="center">2</td>
+<td align="left">Defesa (Reação)</td>
+<td align="left">Reduz o dano de 1 ataque sofrido em <code>2d6 + ENG</code> (ou <code>PRE</code>)</td>
+</tr>
+<tr>
+<td align="center">31</td>
+<td align="left"><strong>Passo de Fumaça</strong></td>
+<td align="center">2</td>
+<td align="left">Defesa (Reação)</td>
+<td align="left">Ao ser atacado corpo a corpo, move-se 4,5m para longe sem provocar ataques</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>4. Grimório — Tier Média (Nível 3+ · 6–10 PM)</h2>
+<p><em>Exige teste (<code>1d20 + maior atributo</code> vs. <code>CD 10 + custo PM</code>) · Duração em horas ou concentração.</em></p>
+<div class="table-wide-wrapper"><table class="table-wide" data-cols="5">
+<thead>
+<tr>
+<th align="center">#</th>
+<th align="left">Magia</th>
+<th align="center">PM</th>
+<th align="left">Tipo</th>
+<th align="left">Efeito</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">32</td>
+<td align="left"><strong>Muralha de Cipós &amp; Espinhos</strong></td>
+<td align="center">6</td>
+<td align="left">Controle</td>
+<td align="left">Ergue barreira de 9m (<code>3m</code> altura) por 1h; atravessar causa <code>2d6</code> perfurante.</td>
+</tr>
+<tr>
+<td align="center">33</td>
+<td align="left"><strong>Canto da Iara</strong></td>
+<td align="center">6</td>
+<td align="left">Controle</td>
+<td align="left">Até 3 alvos a 18m fazem <code>PRE</code> vs. sua CD ou ficam fascinados por 1 min.</td>
+</tr>
+<tr>
+<td align="center">34</td>
+<td align="left"><strong>Passagem pelas Raízes</strong></td>
+<td align="center">6</td>
+<td align="left">Utilidade</td>
+<td align="left">O grupo (até 6 pessoas) caminha sem deixar rastro e ignora terreno difícil por 4h.</td>
+</tr>
+<tr>
+<td align="center">35</td>
+<td align="left"><strong>Benção da Chuva Mansa</strong></td>
+<td align="center">7</td>
+<td align="left">Cura</td>
+<td align="left">Até 5 aliados a 9m recuperam <code>2d8 + PRE</code> PV e removem 1 nível de Exaustão leve.</td>
+</tr>
+<tr>
+<td align="center">36</td>
+<td align="left"><strong>Corpo de Ferro Meteórico</strong></td>
+<td align="center">7</td>
+<td align="left">Defesa</td>
+<td align="left">Concede <code>+3</code> na Defesa e resistência a dano cortante/perfurante por 1 cena (concentração).</td>
+</tr>
+<tr>
+<td align="center">37</td>
+<td align="left"><strong>Chama do Boitatá</strong></td>
+<td align="center">8</td>
+<td align="left">Ataque</td>
+<td align="left">Esfera de fogo azul a 24m (raio 6m): <code>4d8</code> de fogo (<code>AGI</code> vs. sua CD reduz à metade).</td>
+</tr>
+<tr>
+<td align="center">38</td>
+<td align="left"><strong>Olhos de Gavião-Real</strong></td>
+<td align="center">8</td>
+<td align="left">Utilidade</td>
+<td align="left">Enxerga através da mente de uma ave por até 2 horas (alcance 3 km).</td>
+</tr>
+<tr>
+<td align="center">39</td>
+<td align="left"><strong>Quebra-Feitiço das Encruzilhadas</strong></td>
+<td align="center">9</td>
+<td align="left">Controle</td>
+<td align="left">Dissipa imediatamente uma magia, maldição ou encantamento ativo de Tier Simples/Média.</td>
+</tr>
+<tr>
+<td align="center">40</td>
+<td align="left"><strong>Raio de Tupã</strong></td>
+<td align="center">9</td>
+<td align="left">Ataque</td>
+<td align="left">Relâmpago cai do céu a 30m: <code>5d8</code> elétrico em alvo único (<code>AGI</code> metade).</td>
+</tr>
+<tr>
+<td align="center">41</td>
+<td align="left"><strong>Voz dos Ancestrais</strong></td>
+<td align="center">10</td>
+<td align="left">Utilidade</td>
+<td align="left">Convoca um espírito guia que responde a 3 perguntas diretas sobre a região ou ruína.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>5. Grimório — Tier Avançada (Nível 7+ · 11–20 PM)</h2>
+<p><em>Exige teste combinado (<code>1d20 + ENG + PRE</code> ou soma dos 2 atributos vs. <code>CD 15 + custo PM</code>) · Ritual (1h) · Impacto regional.</em></p>
+<div class="table-wide-wrapper"><table class="table-wide" data-cols="5">
+<thead>
+<tr>
+<th align="center">#</th>
+<th align="left">Magia</th>
+<th align="center">PM</th>
+<th align="left">Tipo</th>
+<th align="left">Efeito</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">42</td>
+<td align="left"><strong>Despertar da Floresta</strong></td>
+<td align="center">12</td>
+<td align="left">Controle</td>
+<td align="left">Árvores e cipós em 100m defendem a área por 24h, atacando invasores (<code>4d8</code> concussão/rodada).</td>
+</tr>
+<tr>
+<td align="center">43</td>
+<td align="left"><strong>Tempestade de Tupã</strong></td>
+<td align="center">14</td>
+<td align="left">Ataque</td>
+<td align="left">Chuva torrencial e raios por 1 hora em 1 km; apaga incêndios e causa <code>6d8</code> elétrico a alvos escolhidos.</td>
+</tr>
+<tr>
+<td align="center">44</td>
+<td align="left"><strong>Santuário Inviolável</strong></td>
+<td align="center">15</td>
+<td align="left">Defesa</td>
+<td align="left">Protege o Bastião por 7 dias: mortos-vivos, espectros e Infundidos não cruzam os limites.</td>
+</tr>
+<tr>
+<td align="center">45</td>
+<td align="left"><strong>Chamado do Rio Serpente</strong></td>
+<td align="center">16</td>
+<td align="left">Controle</td>
+<td align="left">Faz um rio próximo transbordar ou recuar por 6 horas, bloqueando marchas de cerco ou revelando o leito.</td>
+</tr>
+<tr>
+<td align="center">46</td>
+<td align="left"><strong>Ressurreição da Seiva</strong></td>
+<td align="center">18</td>
+<td align="left">Cura</td>
+<td align="left">Traz de volta à vida um aliado morto há menos de 24 horas (exige raiz rara + <code>100 pp</code> em ervas).</td>
+</tr>
+<tr>
+<td align="center">47</td>
+<td align="left"><strong>Pacto Soberano da Terra</strong></td>
+<td align="center">20</td>
+<td align="left">Utilidade</td>
+<td align="left">Abençoa permanentemente um marco ou santuário do Bastião (<code>+10 Moral</code> e <code>+2</code> em testes do Domínio por 1 estação).</td>
+</tr>
+</tbody></table></div>
+<hr>
+<header class="part-header"><h2 class="part-title">🌟 CAPÍTULO 2: CATÁLOGO COMPLETO DE FAÇANHAS &amp; PROGRESSÃO ÉPICA</h2></header>
+<ul>
+<li>Todo herói começa com <strong>2 Façanhas de Arquétipo</strong> no Nível 1 e ganha <strong>+1 Façanha</strong> a cada <strong>nível par</strong> (<code>2, 4, 6, 8, 10, 12, 14, 16, 18, 20</code>), totalizando <strong>12 Façanhas</strong> no Nível 20.</li>
+<li><strong>Escala de Fôlego &amp; Defesa:</strong> Ganha <strong><code>+1d6</code> de Fôlego Heroico</strong> e <strong><code>+1</code> na Defesa</strong> nos níveis <strong>5, 11 e 17</strong> (chegando a <code>7d6</code> — ou <code>8d6</code> para Humanos — no nível 20).</li>
+<li><strong>Limite:</strong> Máximo de <strong>6 Façanhas de Arquétipo</strong> e <strong>6 Façanhas de Fronteira</strong> no Nível 20.</li>
+<li><strong>Treino fora do nível:</strong> <code>50 pp</code> + 1 ciclo curto de Bastião (3 dias) com tutor ou prática narrativa (máx. 1 extra por nível).</li>
+</ul>
+<h2>1. Façanhas de Arquétipo (30)</h2>
+<h3>🛡️ Capitão de Armas (<code>VIG + PRE</code> · Marcial)</h3>
+<ol>
+<li><strong>C1 Voz de Comando</strong> <em>(—)</em>: 1×/cena, um aliado que você vê pode rerrolar um teste falho.</li>
+<li><strong>C2 Formação de Combate</strong> <em>(—)</em>: Aliados adjacentes a você ganham <code>+1</code> na Defesa.</li>
+<li><strong>C3 Grito de Guerra</strong> <em>(Nível 4)</em>: 1×/combate, gaste 1 dado de Fôlego: aliados a até 9m ganham <code>+1d4</code> de dano pela cena.</li>
+<li><strong>C4 Presença Inspiradora</strong> <em>(Nível 4)</em>: Moral do Bastião aumenta em <code>+1d4</code> por ciclo (cumulativo com alimentação).</li>
+<li><strong>C5 Última Linha</strong> <em>(Nível 8)</em>: Quando seus PV estiverem abaixo da metade, seus ataques causam <code>+2</code> de dano extra.</li>
+<li><strong>C6 Chamado à Ação</strong> <em>(Nível 12)</em>: 1×/cena, como ação bônus, um aliado que você vê se move metade do deslocamento sem provocar ataques.</li>
+</ol>
+<h3>🔨 Mestre de Obras (<code>VIG + ENG</code> · Marcial)</h3>
+<ol>
+<li><strong>M1 Mão do Artesão</strong> <em>(—)</em>: Repara 1 item danificado sem custo de <code>pp</code>, 1×/ciclo.</li>
+<li><strong>M2 Construção Rápida</strong> <em>(—)</em>: Reduz o tempo de construção de 1 marco ou obra do Bastião em 10% (mínimo 1 dia).</li>
+<li><strong>M3 Improvisar</strong> <em>(Nível 4)</em>: Teste de Engenhosidade (CD 12) para criar item simples com sucata em 10 minutos.</li>
+<li><strong>M4 Reforço</strong> <em>(Nível 4)</em>: 1 estrutura do Bastião ganha <code>+2</code> na Defesa por 1 dia (requer 1 dia de trabalho).</li>
+<li><strong>M5 Forja de Campo</strong> <em>(Nível 8)</em>: Cria uma arma simples em 1 hora (custo: <code>10 pp</code> em materiais).</li>
+<li><strong>M6 Avaliação</strong> <em>(Nível 12)</em>: Identifica valor, defeitos e propriedades de qualquer item ou estrutura automaticamente.</li>
+</ol>
+<h3>🏹 Mateiro / Caçador (<code>AGI + ENG</code> · Marcial)</h3>
+<ol>
+<li><strong>T1 Olho do Mateiro</strong> <em>(—)</em>: Vantagem em testes de Engenhosidade para rastrear e evitar emboscadas.</li>
+<li><strong>T2 Passo Silencioso</strong> <em>(—)</em>: Vantagem em testes de Agilidade para mover-se em silêncio em terreno natural.</li>
+<li><strong>T3 Rastreador Nato</strong> <em>(Nível 4)</em>: Segue rastros sem precisar de teste por 1 dia inteiro em condições normais.</li>
+<li><strong>T4 Conhecedor da Mata</strong> <em>(Nível 4)</em>: Encontra comida e água para o grupo automaticamente em 1 dia de viagem.</li>
+<li><strong>T5 Emboscada</strong> <em>(Nível 8)</em>: Gaste 1 dado de Fôlego para causar <code>+2d6</code> de dano contra alvo surpreso (1×/combate).</li>
+<li><strong>T6 Batedor Ágil</strong> <em>(Nível 12)</em>: <code>+3</code> metros de deslocamento e ignora terreno difícil natural.</li>
+</ol>
+<h3>🕊️ Emissário / Orador (<code>PRE + ENG</code> · Conjurador)</h3>
+<ol>
+<li><strong>E1 Língua de Prata</strong> <em>(—)</em>: Vantagem em testes de Presença para persuadir, negociar ou enganar.</li>
+<li><strong>E2 Bolsa do Mercador</strong> <em>(—)</em>: <code>+10%</code> no valor de venda em qualquer comércio (arredondado para cima).</li>
+<li><strong>E3 Leitura Fria</strong> <em>(Nível 4)</em>: Teste oposto de Engenhosidade para detectar mentiras e intenções ocultas (1×/cena).</li>
+<li><strong>E4 Rede de Contatos</strong> <em>(Nível 4)</em>: Encontra 1 contato útil em qualquer vila ou entreposto em <code>1d4</code> dias.</li>
+<li><strong>E5 Barganha</strong> <em>(Nível 8)</em>: <code>−20%</code> no preço de 1 compra importante, 1×/ciclo.</li>
+<li><strong>E6 Promessa Vinculante</strong> <em>(Nível 12)</em>: 1×/ciclo, um acordo selado por você ganha peso místico (quebrá-lo impõe <code>−2</code> em todos os testes por 1 ciclo).</li>
+</ol>
+<h3>🌿 Pajé / Benzedeiro (<code>ENG + PRE</code> · Conjurador)</h3>
+<ol>
+<li><strong>P1 Canalizar</strong> <em>(—)</em>: Recupera <code>+2 PM</code> adicionais em descansos curtos.</li>
+<li><strong>P2 Cura Ancestral</strong> <em>(—)</em>: Soma <code>+2 PV</code> por dado de cura em suas magias e unguentos curativos.</li>
+<li><strong>P3 Visão Espiritual</strong> <em>(Nível 4)</em>: Detecta magia, maldições e espíritos a até 18m (1×/cena, 1 min).</li>
+<li><strong>P4 Fala com Bichos</strong> <em>(Nível 4)</em>: Comunica-se com animais por 1 cena para obter informações simples.</li>
+<li><strong>P5 Ritual do Fogo</strong> <em>(Nível 8)</em>: 1×/ciclo, ganha <code>+1 PM</code> por morador participante do ritual (máx. <code>+5 PM</code>).</li>
+<li><strong>P6 Maldição</strong> <em>(Nível 12)</em>: 1×/cena, 1 alvo sofre Desvantagem no próximo teste (<code>Presença</code> contra sua CD nega).</li>
+</ol>
+<h2>2. Façanhas de Fronteira (12 Gerais)</h2>
+<div class="table-wide-wrapper"><table class="table-wide" data-cols="4">
+<thead>
+<tr>
+<th align="center">#</th>
+<th align="left">Façanha</th>
+<th align="center">Pré-req.</th>
+<th align="left">Efeito Mecânico</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center"><strong>F1</strong></td>
+<td align="left"><strong>Sobrevivente</strong></td>
+<td align="center">—</td>
+<td align="left">Vantagem em testes de Vigor contra fome, sede e doença.</td>
+</tr>
+<tr>
+<td align="center"><strong>F2</strong></td>
+<td align="left"><strong>Vigor Extra</strong></td>
+<td align="center">—</td>
+<td align="left"><code>+2 PV</code> por nível (retroativo ao nível 1).</td>
+</tr>
+<tr>
+<td align="center"><strong>F3</strong></td>
+<td align="left"><strong>Reflexos Rápidos</strong></td>
+<td align="center">—</td>
+<td align="left"><code>+2</code> em rolagens de Iniciativa.</td>
+</tr>
+<tr>
+<td align="center"><strong>F4</strong></td>
+<td align="left"><strong>Duro de Matar</strong></td>
+<td align="center">Nível 4</td>
+<td align="left">1×/ciclo, ao chegar a <code>0 PV</code>, permanece com <code>1 PV</code> em vez de cair.</td>
+</tr>
+<tr>
+<td align="center"><strong>F5</strong></td>
+<td align="left"><strong>Fôlego Extra</strong></td>
+<td align="center">Nível 4</td>
+<td align="left"><code>+1</code> dado de Fôlego Heroico (<code>d6</code>) na reserva máxima (ou <code>+2 PM</code> se optar por foco arcano).</td>
+</tr>
+<tr>
+<td align="center"><strong>F6</strong></td>
+<td align="left"><strong>Curandeiro de Campo</strong></td>
+<td align="center">Nível 4</td>
+<td align="left">Estabiliza automaticamente uma criatura morrendo sem teste (1×/cena).</td>
+</tr>
+<tr>
+<td align="center"><strong>F7</strong></td>
+<td align="left"><strong>Lobo Solitário</strong></td>
+<td align="center">Nível 8</td>
+<td align="left"><code>+1</code> em todos os testes quando não houver aliados a até 9m.</td>
+</tr>
+<tr>
+<td align="center"><strong>F8</strong></td>
+<td align="left"><strong>Trabalho em Equipe</strong></td>
+<td align="center">Nível 8</td>
+<td align="left"><code>+1</code> em testes quando adjacente a um aliado (não acumula com <em>Lobo Solitário</em>).</td>
+</tr>
+<tr>
+<td align="center"><strong>F9</strong></td>
+<td align="left"><strong>Pé na Estrada</strong></td>
+<td align="center">Nível 8</td>
+<td align="left"><code>+1</code> dia de viagem sem custo logístico (<code>20 pp</code>), 1×/expedição.</td>
+</tr>
+<tr>
+<td align="center"><strong>F10</strong></td>
+<td align="left"><strong>Sortudo</strong></td>
+<td align="center">Nível 12</td>
+<td align="left">1×/sessão, rerrola qualquer teste de <code>d20</code> (aceita o segundo resultado).</td>
+</tr>
+<tr>
+<td align="center"><strong>F11</strong></td>
+<td align="left"><strong>Persistente</strong></td>
+<td align="center">Nível 12</td>
+<td align="left">1×/ciclo, rerrola um teste falho fora de combate.</td>
+</tr>
+<tr>
+<td align="center"><strong>F12</strong></td>
+<td align="left"><strong>Construtor de Bastião</strong></td>
+<td align="center">Nível 12</td>
+<td align="left"><code>+1</code> na produção passiva do Bastião por ciclo (cumulativo).</td>
+</tr>
+</tbody></table></div>
+<h2>3. Progressão Épica, Lenta &amp; Infinita</h2>
+<ul>
+<li><strong>A cada 30 dias (Ciclo Longo):</strong> Todos os jogadores podem aprender <strong>1 habilidade simples nova</strong> ligada à vivência na comunidade (receita básica, truque, perícia de ofício ou técnica prática).</li>
+<li><strong>A cada 30.000 XP:</strong> Os heróis podem escolher <strong>1 Característica, Façanha ou Magia nova</strong>, garantindo evolução contínua e infinita após o Nível 20.</li>
+</ul>
+<hr>
+<header class="part-header"><h2 class="part-title">⚔️ CAPÍTULO 3: ARSENAL COMPLETO, ARMADURAS &amp; FORJA SOB MEDIDA</h2></header>
+<blockquote>
+<p><strong>Conversão Monetária:</strong> <code>10 Cobres = 1 Prata (pp)</code> · <code>100 pp = 1 Unidade de Ouro de Domínio</code>.</p>
+</blockquote>
+<h2>1. Armas Brancas</h2>
+<div class="table-wide-wrapper"><table class="table-wide" data-cols="4">
+<thead>
+<tr>
+<th align="left">Arma</th>
+<th align="center">Dano</th>
+<th align="left">Propriedades</th>
+<th align="center">Custo Típico</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Facão de Mato / Peixeira</strong></td>
+<td align="center"><strong>1d6 Cortante</strong></td>
+<td align="left">Leve (pode lutar com duas), Ágil (usa Vigor ou Agilidade).</td>
+<td align="center">2 pp</td>
+</tr>
+<tr>
+<td align="left"><strong>Lança de Caça / Ibirapema</strong></td>
+<td align="center"><strong>1d8 Perfurante</strong></td>
+<td align="left">Versátil (1d10 com duas mãos), Alcance longo.</td>
+<td align="center">3 pp</td>
+</tr>
+<tr>
+<td align="left"><strong>Machado de Lenhador</strong></td>
+<td align="center"><strong>1d10 Cortante</strong></td>
+<td align="left">Pesada, Duas mãos, Causa dano duplo em madeira.</td>
+<td align="center">5 pp</td>
+</tr>
+<tr>
+<td align="left"><strong>Bordão de Jatobá</strong></td>
+<td align="center"><strong>1d6 Concussão</strong></td>
+<td align="left">Versátil (1d8), pode ser usado como cajado de cura.</td>
+<td align="center">1 pp</td>
+</tr>
+<tr>
+<td align="left"><strong>Foice de Roça</strong></td>
+<td align="center"><strong>1d6 Cortante</strong></td>
+<td align="left">Pode derrubar montarias ou tripés com teste de Vigor.</td>
+<td align="center">2 pp</td>
+</tr>
+<tr>
+<td align="left"><strong>Porrete Cravejado</strong></td>
+<td align="center"><strong>1d8 Concussão</strong></td>
+<td align="left">Atordoa o alvo em caso de acerto crítico no d20.</td>
+<td align="center">2 pp</td>
+</tr>
+</tbody></table></div>
+<h2>2. Armas de Disparo &amp; Pólvora</h2>
+<div class="table-wide-wrapper"><table class="table-wide" data-cols="5">
+<thead>
+<tr>
+<th align="left">Arma</th>
+<th align="center">Dano</th>
+<th align="center">Alcance</th>
+<th align="left">Propriedades</th>
+<th align="center">Custo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Arco de Tucum / Jatobá</strong></td>
+<td align="center"><strong>1d8 Perfurante</strong></td>
+<td align="center">30 metros</td>
+<td align="left">Silencioso, munição recuperável na mata.</td>
+<td align="center">8 pp</td>
+</tr>
+<tr>
+<td align="left"><strong>Zarabatana com Curare</strong></td>
+<td align="center"><strong>1d4 + Veneno</strong></td>
+<td align="center">12 metros</td>
+<td align="left">Indetectável; alvo faz teste de Vigor CD 13 ou cai desacordado.</td>
+<td align="center">6 pp</td>
+</tr>
+<tr>
+<td align="left"><strong>Bacamarte de Pederneira</strong></td>
+<td align="center"><strong>2d6 Concussão</strong></td>
+<td align="center">9 metros</td>
+<td align="left">Disparo em cone curto; causa fumaça densa; recarga lenta (1 ação).</td>
+<td align="center">25 pp</td>
+</tr>
+<tr>
+<td align="left"><strong>Garrucha / Pistola Antiga</strong></td>
+<td align="center"><strong>1d8 Perfurante</strong></td>
+<td align="center">15 metros</td>
+<td align="left">Leve; barulhenta; exige pederneira seca.</td>
+<td align="center">15 pp</td>
+</tr>
+<tr>
+<td align="left"><strong>Espingarda de Caça</strong></td>
+<td align="center"><strong>1d10 Perfurante</strong></td>
+<td align="center">45 metros</td>
+<td align="left">Precisa; duas mãos; recarga de 1 ação.</td>
+<td align="center">30 pp</td>
+</tr>
+</tbody></table></div>
+<h2>3. Armaduras &amp; Proteções</h2>
+<ul>
+<li><strong>Sem Armadura:</strong> Defesa = <code>10 + Agilidade</code>.</li>
+<li><strong>Gibão de Couro de Anta / Onça:</strong> Defesa = <code>12 + Agilidade</code> (máximo +2 de Agilidade). Custo: <code>10 pp</code>.</li>
+<li><strong>Colete de Chapas de Ferro Batido:</strong> Defesa = <code>14 + Agilidade</code> (máximo +1). Custo: <code>30 pp</code>.</li>
+<li><strong>Escudo de Madeira de Lei (Trançado ou Tábua):</strong> <code>+2</code> na Defesa passiva (exige uma mão livre). Custo: <code>5 pp</code>.</li>
+</ul>
+<h2>4. As 15 Armas &amp; Equipamentos Sob Medida da Forja</h2>
+<ol>
+<li><strong>Facão de Aço Damasco em Óleo de Pequi:</strong> <code>+1</code> nos ataques; ignora cobertura leve e armaduras de couro fino.</li>
+<li><strong>Espingarda de Cano Raiado de Precisão:</strong> Alcance estendido para 60 metros; causa <code>+2</code> de dano em tiros mirados.</li>
+<li><strong>Bacamarte de Bronze Maritroante:</strong> Dispara em cone largo de 9 metros; alvos atingidos devem passar em teste de Vigor ou são derrubados.</li>
+<li><strong>Lança de Ibirapema com Ponta de Ferro Estelar:</strong> Causa dano dobrado contra mortos-vivos e assombrações.</li>
+<li><strong>Escudo de Braúna com Cravos de Ferro:</strong> <code>+3</code> na Defesa passiva; pode ser usado como arma secundária (<code>1d6</code> concussão).</li>
+<li><strong>Gibão de Anta Curtido com Salitre:</strong> Imune a queimaduras de fogo comum e óleo fervente.</li>
+<li><strong>Machado de Lenhador de Aço Carbono:</strong> Destrói escudos de madeira comuns com um único golpe crítico.</li>
+<li><strong>Arco de Tucum Duplamente Trançado:</strong> Permite somar o modificador de Vigor (em vez de Agilidade) no dano perfurante.</li>
+<li><strong>Colete de Chapas com Rebites de Cobre:</strong> Defesa 15; reduz o dano de balas de mosquete em 3 pontos.</li>
+<li><strong>Porrete de Pau-Ferro Maciço:</strong> Qualquer acerto com rolagem 15 ou mais no d20 atordoa o inimigo por 1 rodada.</li>
+<li><strong>Zarabatana de Taquara Imperial com Mira de Cobre:</strong> <code>+3</code> no ataque quando disparada furtivamente das copas.</li>
+<li><strong>Adaga de Caça com Canaleta de Veneno:</strong> Permite carregar duas doses de peçonha sem escorrer nas mãos.</li>
+<li><strong>Botas de Couro de Capivara Enceradas:</strong> Passos completamente inaudíveis sobre cascalho, folhas secas e lodo.</li>
+<li><strong>Cinta de Cartuchos de Saque Rápido:</strong> Recarregar um bacamarte ou espingarda passa a ser uma ação bônus.</li>
+<li><strong>Capa de Folhagens e Cipós Camuflada:</strong> Concede Vantagem permanente em testes de Agilidade (furtividade) em matas e capoeiras.</li>
+</ol>
+<hr>
+<header class="part-header"><h2 class="part-title">🧪 CAPÍTULO 4: GARRAFADAS, PATUÁS, PRECES &amp; ITENS MÁGICOS</h2></header>
+<h2>1. As 20 Garrafadas &amp; Elixires dos Curandeiros</h2>
+<p><em>Preparadas em garrafas escuras com cachaça de alambique, raízes maceradas e banhas animais. Duram até o próximo descanso longo.</em></p>
+<div class="table-wide-wrapper"><table class="table-wide" data-cols="4">
+<thead>
+<tr>
+<th align="center">1d20</th>
+<th align="left">Garrafada / Elixir</th>
+<th align="left">Efeito Mecânico na Mesa</th>
+<th align="left">Ingrediente Principal</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center"><strong>01</strong></td>
+<td align="left"><strong>Garrafada do Couro Curtido</strong></td>
+<td align="left">Subtrai <strong>3 pontos de dano</strong> de qualquer golpe físico sofrido.</td>
+<td align="left">Casca de barbatimão &amp; banha de capivara.</td>
+</tr>
+<tr>
+<td align="center"><strong>02</strong></td>
+<td align="left"><strong>Sumo do Olho de Gavião</strong></td>
+<td align="left">Uma vez por combate, <strong>rerrole 1 disparo</strong> de arco ou arma de fogo.</td>
+<td align="left">Flor de maracujá-do-mato &amp; semente de urucum.</td>
+</tr>
+<tr>
+<td align="center"><strong>03</strong></td>
+<td align="left"><strong>Óleo de Sucuri</strong></td>
+<td align="left">Escapa automaticamente de qualquer corda, laço ou manobra de agarrar.</td>
+<td align="left">Gordura purificada de Mboi-Açu.</td>
+</tr>
+<tr>
+<td align="center"><strong>04</strong></td>
+<td align="left"><strong>Tintura do Coração Valente</strong></td>
+<td align="left">Imunidade total a medo, pânico e abalos morais por 8 horas.</td>
+<td align="left">Raiz de guaraná silvestre &amp; cachaça envelhecida.</td>
+</tr>
+<tr>
+<td align="center"><strong>05</strong></td>
+<td align="left"><strong>Elixir do Fôlego de Onça</strong></td>
+<td align="left">Ganhe <strong>+10 Pontos de Vida Temporários</strong> como reserva de vitalidade.</td>
+<td align="left">Coração de anta &amp; pó de café verde.</td>
+</tr>
+<tr>
+<td align="center"><strong>06</strong></td>
+<td align="left"><strong>Destilado de Raiz Amarga</strong></td>
+<td align="left">Neutraliza qualquer veneno e cura enjoo e paralisia imediatamente.</td>
+<td align="left">Raiz de carqueja-amarga &amp; sumo de limão-cravo.</td>
+</tr>
+<tr>
+<td align="center"><strong>07</strong></td>
+<td align="left"><strong>Garrafada da Fúria Sertaneja</strong></td>
+<td align="left">+2 no dano corpo a corpo, mas sofre -1 na Defesa passiva por 1 hora.</td>
+<td align="left">Pimenta-malagueta macerada em aguardente.</td>
+</tr>
+<tr>
+<td align="center"><strong>08</strong></td>
+<td align="left"><strong>Sumo da Flor Noturna</strong></td>
+<td align="left">Concede <strong>visão no escuro perfeita</strong> por 8 horas (enxerga vultos na mata).</td>
+<td align="left">Pétalas de flor da lua &amp; orvalho da serra.</td>
+</tr>
+<tr>
+<td align="center"><strong>09</strong></td>
+<td align="left"><strong>Mel de Abelha Jataí Ungido</strong></td>
+<td align="left">Bebida suave que cura <strong>2d6 Pontos de Vida</strong> e alivia qualquer tosse.</td>
+<td align="left">Mel silvestre de jataí &amp; leite de amêndoa de coco.</td>
+</tr>
+<tr>
+<td align="center"><strong>10</strong></td>
+<td align="left"><strong>Óleo de Peçonha Concentrado</strong></td>
+<td align="left">Aplica em até 3 lâminas: o próximo acerto causa <strong>+1d6 de dano de veneno</strong>.</td>
+<td align="left">Seiva de sapo-pimenta &amp; fel de cascavel.</td>
+</tr>
+<tr>
+<td align="center"><strong>11</strong></td>
+<td align="left"><strong>Vinho de Catuaba Selvagem</strong></td>
+<td align="left">Vantagem em todos os testes de Vigor para marcha forçada por 1 dia inteiro.</td>
+<td align="left">Casca de catuaba roxa fervida em vinho de jabuticaba.</td>
+</tr>
+<tr>
+<td align="center"><strong>12</strong></td>
+<td align="left"><strong>Pó de Casca de Quina</strong></td>
+<td align="left">Cura febres malignas, malária e infecções de feridas em 24 horas.</td>
+<td align="left">Casca de árvore de quina desidratada.</td>
+</tr>
+<tr>
+<td align="center"><strong>13</strong></td>
+<td align="left"><strong>Destilado da Mente Férrea</strong></td>
+<td align="left">+3 de bônus em testes de Presença para resistir a ilusões e espíritos.</td>
+<td align="left">Folhas de alecrim-do-campo &amp; incenso de benjoim.</td>
+</tr>
+<tr>
+<td align="center"><strong>14</strong></td>
+<td align="left"><strong>Infusão de Tabaco Sagrado</strong></td>
+<td align="left">Fumar em cachimbo recupera <strong>1 dado de Fôlego gasto</strong> sem precisar descansar.</td>
+<td align="left">Folha de fumo crioulo benzida pelo Pajé.</td>
+</tr>
+<tr>
+<td align="center"><strong>15</strong></td>
+<td align="left"><strong>Banha de Peixe-Boi Balsâmica</strong></td>
+<td align="left">Protege o corpo contra hipotermia; ignora penalidades de frio e chuva.</td>
+<td align="left">Banha densa de peixe fluvial &amp; óleo de copaíba.</td>
+</tr>
+<tr>
+<td align="center"><strong>16</strong></td>
+<td align="left"><strong>Sumo de Mandacaru Concentrado</strong></td>
+<td align="left">Permite marchar por 3 dias inteiros sem necessidade de beber água.</td>
+<td align="left">Polpa de cacto mandacaru prensada em linho.</td>
+</tr>
+<tr>
+<td align="center"><strong>17</strong></td>
+<td align="left"><strong>Garrafada do Passo Ligeiro</strong></td>
+<td align="left">Adiciona <strong>+3 metros no deslocamento</strong> por 1 hora inteira de exploração.</td>
+<td align="left">Raiz de canela-de-velho &amp; cipó-alho.</td>
+</tr>
+<tr>
+<td align="center"><strong>18</strong></td>
+<td align="left"><strong>Tintura do Olhar Verdadeiro</strong></td>
+<td align="left">Detecta emboscadas ocultas e armadilhas de trilha a até 15 metros.</td>
+<td align="left">Colírio de folha de arruda &amp; água de nascente.</td>
+</tr>
+<tr>
+<td align="center"><strong>19</strong></td>
+<td align="left"><strong>Elixir da Pele de Pedra</strong></td>
+<td align="left">Concede resistência a dano cortante por 3 rodadas de combate intenso.</td>
+<td align="left">Pó de esteatita (pedra-sabão) &amp; resina de jatobá.</td>
+</tr>
+<tr>
+<td align="center"><strong>20</strong></td>
+<td align="left"><strong>Lágrima dos Ancestrais</strong></td>
+<td align="left">Se um golpe for reduzi-lo a 0 PV, <strong>fique com 1 PV</strong> em vez de cair inconsciente!</td>
+<td align="left">Resina sagrada de jequitibá milenar consagrada.</td>
+</tr>
+</tbody></table></div>
+<h2>2. Os 15 Patuás, Amuletos &amp; Sementes Sagradas</h2>
+<p><em>Pequenos talismãs que o herói amarra no cinto, no pescoço ou incrusta na coronha de suas armas durante o descanso curto.</em></p>
+<ol>
+<li><strong>Patuá de Olho-de-Cabra:</strong> Sementes vermelhas e pretas que desviam disparos (+1 Defesa contra projéteis).</li>
+<li><strong>Dente de Onça Calejado:</strong> Amarrado no punho do facão: concede <strong>+1 no dano</strong> de ataques corpo a corpo.</li>
+<li><strong>Figa de Guiné Entalhada:</strong> Protege contra feitiços coloniais e mau-olhado (Vantagem em testes de Presença).</li>
+<li><strong>Pedra-Estrela do Remanso:</strong> Quartzo brilhante que pulsa com calor suave quando monstros estão a menos de 30m.</li>
+<li><strong>Guizo de Cascavel da Sorte:</strong> Uma vez por descanso longo, transforme um resultado 1 natural do d20 em uma rolagem normal!</li>
+<li><strong>Cordão de Sementes de Jatobá:</strong> Aumenta a sua reserva máxima de Fôlego em <strong>+1 dado d6</strong>.</li>
+<li><strong>Escama de Sucuri Gravada:</strong> Permite prender a respiração debaixo d&#39;água por 10 minutos sem afogamento.</li>
+<li><strong>Pena de Arara-Canindé:</strong> Amarrada ao arco: aumenta o alcance eficaz de tiro em <code>+15</code> metros.</li>
+<li><strong>Chifre de Queixada de Guerra:</strong> Ao realizar uma investida, empurre o alvo 3 metros para trás se acertar o golpe.</li>
+<li><strong>Patuá de Areia da Encruzilhada:</strong> Gaste 1 dado de Fôlego ao fugir: você cria uma nuvem de poeira e desaparece na mata.</li>
+<li><strong>Pedaço de Raio Fóssil (Fulgurito):</strong> Encanta uma arma: seus golpes causam <code>+1d4</code> de faíscas elétricas por 3 rodadas.</li>
+<li><strong>Dente de Jacaré Prateado:</strong> Vantagem permanente em testes de natação e combate dentro da água ou lama.</li>
+<li><strong>Talismã da Raiz de Pau-Brasil:</strong> Concede <code>+2</code> em testes de Presença ao negociar com povos nativos e quilombos.</li>
+<li><strong>Nó de Pinho Sagrado:</strong> Absorve completamente o dano de um ataque crítico inimigo, partindo-se em dois após o uso.</li>
+<li><strong>Cachimbo de Barro dos Anciãos:</strong> Soprar fumaça benzida acalma feras territoriais não-mágicas (CD 13 de Presença).</li>
+</ol>
+<h2>3. As 12 Preces de Reação Rápida &amp; Fórmulas de Impulso</h2>
+<div class="table-wide-wrapper"><table class="table-wide" data-cols="4">
+<thead>
+<tr>
+<th align="center">1d12</th>
+<th align="left">Prece / Fórmula de Impulso</th>
+<th align="left">Momento de Uso &amp; Aplicação no d20</th>
+<th align="center">Preço</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center"><strong>1</strong></td>
+<td align="left"><strong>Prece da Pontaria Certeira</strong></td>
+<td align="left">Ação Bônus. Concede <strong>+3 de bônus imediato</strong> na próxima rolagem de ataque ou tiro.</td>
+<td align="center">3 pp</td>
+</tr>
+<tr>
+<td align="center"><strong>2</strong></td>
+<td align="left"><strong>Manto de Santo Antônio</strong></td>
+<td align="left">Reação. <strong>Anula completamente um acerto crítico inimigo</strong> contra você ou aliado adjacente.</td>
+<td align="center">6 pp</td>
+</tr>
+<tr>
+<td align="center"><strong>3</strong></td>
+<td align="left"><strong>Grito de Fúria dos Palmares</strong></td>
+<td align="left">Ação Livre. Dá <strong>+2 de dano em todos os ataques</strong>, mas impõe -1 na Defesa durante o combate.</td>
+<td align="center">4 pp</td>
+</tr>
+<tr>
+<td align="center"><strong>4</strong></td>
+<td align="left"><strong>Reza do Fôlego Imediato</strong></td>
+<td align="left">Ação Livre. Recupera <strong>2d8 PV</strong> instantaneamente no momento em que sofreria dano.</td>
+<td align="center">8 pp</td>
+</tr>
+<tr>
+<td align="center"><strong>5</strong></td>
+<td align="left"><strong>Passo do Saci (Vento Fantasma)</strong></td>
+<td align="left">Reação. Permite deslocar-se <strong>6 metros instantâneos</strong> sem provocar ataques de oportunidade.</td>
+<td align="center">5 pp</td>
+</tr>
+<tr>
+<td align="center"><strong>6</strong></td>
+<td align="left"><strong>Couro de Tatu (Casca Grossa)</strong></td>
+<td align="left">Reação. Concede <strong>+2 na Defesa e em testes de Vigor</strong> contra um ataque ou bafo iminente.</td>
+<td align="center">5 pp</td>
+</tr>
+<tr>
+<td align="center"><strong>7</strong></td>
+<td align="left"><strong>Sopro de Pólvora Viva</strong></td>
+<td align="left">Ação Bônus. Dispara uma garrucha ou bacamarte descarregado usando centelha mística (elétrico/fogo).</td>
+<td align="center">6 pp</td>
+</tr>
+<tr>
+<td align="center"><strong>8</strong></td>
+<td align="left"><strong>Fagulha do Boitatá</strong></td>
+<td align="left">Ação Bônus. O próximo ataque causa <strong>+1d8 de fogo</strong> e ilumina inimigos camuflados/invisíveis.</td>
+<td align="center">5 pp</td>
+</tr>
+<tr>
+<td align="center"><strong>9</strong></td>
+<td align="left"><strong>Olhar da Coruja da Mata</strong></td>
+<td align="left">Ação Livre. Concede <strong>Visão no Escuro total</strong> e anula penalidade de névoa/fumaça por 1 min.</td>
+<td align="center">4 pp</td>
+</tr>
+<tr>
+<td align="center"><strong>10</strong></td>
+<td align="left"><strong>Fio de Prata (Quebra-Cadeia)</strong></td>
+<td align="left">Reação. Rompe instantaneamente laços, correntes e efeitos de paralisia/imobilização.</td>
+<td align="center">6 pp</td>
+</tr>
+<tr>
+<td align="center"><strong>11</strong></td>
+<td align="left"><strong>Escudo de Farpas de Juazeiro</strong></td>
+<td align="left">Reação. Inimigos que acertarem você corpo a corpo sofrem <strong>1d6 perfurante</strong> das cascas espinhosas.</td>
+<td align="center">5 pp</td>
+</tr>
+<tr>
+<td align="center"><strong>12</strong></td>
+<td align="left"><strong>Oração do Retorno Seguro</strong></td>
+<td align="left">Fora de Combate. O grupo encontra a trilha direta de volta ao Bastião, ignorando tempestades.</td>
+<td align="center">4 pp</td>
+</tr>
+</tbody></table></div>
+<h2>4. Relíquias &amp; Itens Mágicos de Pindorama (Pessoais)</h2>
+<p><em>Artefatos raros forjados com ferro meteórico, escamas ancestrais e bênçãos do Cataclismo:</em></p>
+<ol>
+<li><strong>Lança de Ferro Meteórico dos Palmares</strong> <em>(Raro)</em>: <code>+2</code> no ataque e dano; brilha com fogo dourado contra opressores e causa <code>+1d8</code> radiante contra mortos-vivos e Infundidos.</li>
+<li><strong>Chapéu de Couro do Trovão</strong> <em>(Incomum)</em>: Concede resistência a dano elétrico e permite conjurar <em>Lança de Tupã</em> (<code>4 PM</code>) 1×/dia sem gastar <code>PM</code>.</li>
+<li><strong>Bacamarte do Boitatá</strong> <em>(Raro)</em>: Nunca precisa de pólvora; dispara cone de chamas azuis (<code>3d6</code> fogo) e incendeia estruturas de madeira inimigas.</li>
+<li><strong>Cocar da Visão Espiritual</strong> <em>(Raro)</em>: O usuário enxerga auras mágicas e espíritos a 18m e ganha <code>+2</code> em testes de <code>ENG</code> e <code>PRE</code> contra ilusões.</li>
+<li><strong>Manto de Algas da Senhora do Fundo</strong> <em>(Incomum)</em>: Permite respirar debaixo d&#39;água indefinidamente e concede <code>+2</code> na Defesa enquanto estiver molhado ou na chuva.</li>
+<li><strong>Anel de Raiz de Jequitibá</strong> <em>(Raro)</em>: Aumenta os <code>PM</code> máximos do portador em <code>+4</code> e recupera <code>1d4</code> PV ao iniciar cada descanso curto.</li>
+<li><strong>Viola de Dez Cordas Encantada</strong> <em>(Incomum)</em>: Ao tocar ao redor da fogueira, concede <code>+1d4</code> temporário em testes sociais e cura <code>1</code> ponto de Exaustão do grupo inteiro.</li>
+<li><strong>Gibão de Escamas de Mapinguari</strong> <em>(Lendário)</em>: Defesa <code>16 + AGI</code> (máx. +1), resistência a dano físico mundano e imunidade a medo.</li>
+</ol>
+<hr>
+<header class="part-header"><h2 class="part-title">🍲 CAPÍTULO 5: GASTRONOMIA DE FRONTEIRA &amp; SERVIÇOS DE RANCHO</h2></header>
+<h2>1. Cardápio da Fronteira &amp; Benefícios de Sustento</h2>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th align="left">Prato / Bebida Tradicional</th>
+<th align="center">Preço</th>
+<th align="left">Efeito Nutritivo para a Próxima Aventura</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Feijão Tropeiro com Toucinho &amp; Couve</strong></td>
+<td align="center">2 pp</td>
+<td align="left">Dá <strong>+3 PV Temporários</strong> e resiste à exaustão por marchas forçadas durante 24 horas.</td>
+</tr>
+<tr>
+<td align="left"><strong>Paçoca de Carne Seca no Pilão</strong></td>
+<td align="center">1 pp</td>
+<td align="left">Ração leve e imperecível. Recupera <strong>1 dado de Fôlego extra</strong> em descansos curtos na estrada.</td>
+</tr>
+<tr>
+<td align="left"><strong>Caldo de Mocotó Fervente com Farinha</strong></td>
+<td align="center">2 pp</td>
+<td align="left">Fortalece ossos e articulações; cura 1 nível de fadiga ou fraqueza muscular imediatamente.</td>
+</tr>
+<tr>
+<td align="left"><strong>Grolho de Farinha de Mandioca &amp; Rapadura</strong></td>
+<td align="center">5 Cobres</td>
+<td align="left">Alimento rápido de batedor. Evita fome por 12 horas inteiras sem pesar no bornal.</td>
+</tr>
+<tr>
+<td align="left"><strong>Galinha Caipira ao Molho Pardo</strong></td>
+<td align="center">3 pp</td>
+<td align="left">Comida de festa de arraial. Concede <strong>+1 em todos os testes de Vigor</strong> pelo dia seguinte.</td>
+</tr>
+<tr>
+<td align="left"><strong>Garapa Fresca com Limão-Cravo</strong></td>
+<td align="center">3 Cobres</td>
+<td align="left">Mata a sede ardente da canícula; remove desidratação e tontura de calor.</td>
+</tr>
+<tr>
+<td align="left"><strong>Trago de Cachaça da Serra Curtida em Ipê</strong></td>
+<td align="center">5 Cobres</td>
+<td align="left">Aquece o peito e alivia tremedeiras (+2 em testes de Presença contra assombrações).</td>
+</tr>
+</tbody></table></div>
+<h2>2. Serviços da Venda &amp; Rancho de Estrada</h2>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th align="left">Serviço de Povoado</th>
+<th align="center">Preço</th>
+<th align="left">Benefício Prático para o Grupo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Pernoite em Cama de Palha &amp; Galpão Seco</strong></td>
+<td align="center">1 pp</td>
+<td align="left">Descanso seguro livre de mosquitos e sereno; recupera todo o Fôlego e PM.</td>
+</tr>
+<tr>
+<td align="left"><strong>Banho de Tina Quente com Sabão de Cinza</strong></td>
+<td align="center">5 Cobres</td>
+<td align="left">Higiene completa; remove carrapatos, sanguessugas e cheiro de caça (-2 detecção por feras).</td>
+</tr>
+<tr>
+<td align="left"><strong>Ferrador de Tropas (4 Patas Ferradas)</strong></td>
+<td align="center">2 pp</td>
+<td align="left">Troca ferraduras gastas; a montaria ganha +2 léguas de velocidade por dia durante 1 mês.</td>
+</tr>
+<tr>
+<td align="left"><strong>Barbeiro-Sangrador (Extração de Peçonha)</strong></td>
+<td align="center">3 pp</td>
+<td align="left">Drena veneno de serpente, extrai dentes podres e limpa feridas com ferro quente.</td>
+</tr>
+<tr>
+<td align="left"><strong>Reza Forte com Ramo de Arruda (Rezadeira)</strong></td>
+<td align="center">Doação</td>
+<td align="left">Afasta quebranto e mau-olhado; concede <strong>1 Dado de Sorte (1d4)</strong> para qualquer teste do dia.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<p><em>Compêndio de Magias, Façanhas &amp; Arsenal — Os TerraTenentes · Pela Terra, Pelo Povo, Pela Liberdade.</em></p>
+
+    </div>
+  </div>
+  <script>
+    function toggleColumns() {
+      const container = document.getElementById('bookContainer');
+      const btn = document.getElementById('colBtn');
+      container.classList.toggle('one-column-mode');
+      btn.textContent = container.classList.contains('one-column-mode') ? 'Modo: 1 Coluna (Clique p/ 2)' : 'Modo: 2 Colunas (Clique p/ 1)';
+    }
+    function setFontSize(val) {
+      document.documentElement.style.setProperty('--font-base', val);
+    }
+  </script>
+</body>
+</html>

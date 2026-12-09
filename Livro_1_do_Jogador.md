@@ -38,10 +38,10 @@ Uma campanha de **Os TerraTenentes** nunca engessa o grupo dentro dos muros do f
 
 1. **⚔️ As Aventuras Narradas (80% da Mesa):** São as sessões presenciais de RPG clássico. O Mestre apresenta ameaças e os heróis partem em expedições para caçar feras míticas, resgatar colonos encurralados, socorrer fazendeiros aliados e desarmar capitães-do-mato. Toda vitória traz **saques, novos moradores, alianças e segurança**.
 2. **⛺ O Entre-Aventuras (Downtime Traduzido — Foco no Indivíduo):** O respiro de descanso entre uma aventura e outra. Os heróis curam ferimentos graves, recuperam o Fôlego, forjam e calibram armas, destilam garrafadas no caldeirão, rezam com a comunidade e pesquisam fraquezas de monstros em velhos acervos.
-3. **🏰 O Turno do Bastião (Foco no Coletivo — Presencial ou À Distância):** A gestão do domínio não depende da presença física dos heróis! Comandados pessoalmente ou à distância (via pombos-correio, falcões mensageiros, ginetes velozes ou sinais de fumaça), o feudo opera em **três escalas temporais**:
-   * **Ciclo Curto (3 Dias):** Ações e eventos pequenos (reparos rápidos, rondas rotineiras, resolução de boatos locais).
-   * **Ciclo Médio (6 Dias / 1 Semana de Fronteira):** Ações e eventos médios (comboios de troca, produção de ferramentas na forja, envio de batedores, pequenas rixas de rancho).
-   * **Ciclo Longo (30 Dias / 1 Mês de Fronteira):** Grandes obras e eventos capitais (conclusão de Instalações Especiais, colheita e receita de tributos/ouro, virada de estação climática e avanço de relógios de invasão).
+3. **🏰 O Turno do Bastião (Foco no Coletivo — Presencial ou À Distância):** A gestão do domínio não depende da presença física dos heróis! Comandados pessoalmente ou à distância (via pombos-correio, falcões mensageiros, ginetes velozes ou sinais de fumaça), o feudo opera em torno de um **Ciclo Principal** e duas marcações secundárias:
+   * **Ciclo Principal (6 Dias / 1 Semana de Fronteira):** O coração econômico do Bastião. É nele que ocorrem a **receita de dividendos, cobrança de tributos e impostos, produção das oficinas e os lucros e recursos das rotas comerciais**, além de envio de batedores e avanço de relógios.
+   * **Ciclo Secundário Curto (3 Dias):** Marcações táticas rápidas (reparos emergenciais, rondas rotineiras e resolução de boatos locais).
+   * **Ciclo Secundário Longo (30 Dias / 1 Mês de Fronteira):** Marcações de grande impacto (conclusão de Grandes Instalações, virada de estação climática, cercos militares e **aprendizado de 1 habilidade simples** pelos heróis).
 
 ---
 
@@ -63,15 +63,22 @@ Você só rola os dados quando tenta realizar uma ação cujo resultado seja **i
 | **Difícil** | **16** | Quebrar um portão de madeira pesada; resistir ao veneno da serpente colossal; acalmar uma revolta popular. |
 | **Quase Impossível** | **20** | Enfrentar uma fera lendária mano a mano; convencer um lorde tirano com palavras; sobreviver a uma queda de abismo. |
 
+### 2A. Bônus de Maestria & CD dos Poderes
+O **Bônus de Maestria** representa o amadurecimento técnico do herói e soma-se às **Rolagens de Ataque** e à **CD dos Poderes e Façanhas**. Além disso, nos níveis **5, 11 e 17**, o herói recebe **`+1` na Defesa** por reflexo de combate (`+3` total no nível 20).
+
+$$\mathbf{CD\ do\ Herói} = 10 + \mathbf{Atributo\ Pertinente} + \mathbf{Bônus\ de\ Maestria}$$
+
+* **Bônus de Maestria por Nível:** `+0` (Níveis 1–4) · `+1` (Níveis 5–8) · `+2` (Níveis 9–12) · `+3` (Níveis 13–16) · `+4` (Níveis 17–20).
+
 ### 3. Vantagem e Desvantagem
 * **Vantagem:** Quando a situação é muito favorável (você está escondido na mata escura ou em posição mais alta), role **dois d20** e escolha o **maior resultado**.
 * **Desvantagem:** Quando a situação é terrível (lama até os joelhos ou cegado por fumaça), role **dois d20** e fique com o **menor resultado**.
 
-### 4. O Dado de Fôlego & Bravura (O Recurso Heroico)
-Todo herói possui uma reserva de **Fôlego & Bravura (4 dados d6)** por descanso. Você pode gastar 1 dado de Fôlego para:
+### 4. O Dado de Fôlego Heroico (`4d6`) vs. Pontos Mágicos (`PM`)
+Todo herói possui uma reserva de **Fôlego & Bravura (4 dados d6)** por descanso longo. Ele é o seu recurso de **esforço físico, garra e sobrevivência** — **não confunda com Pontos Mágicos (`PM`)**, que são um recurso separado usado exclusivamente para conjurar magias e rituais. Você pode gastar 1 dado de Fôlego para:
 1. **Esforço Heroico:** Somar $+1d6$ ao resultado de qualquer teste de d20 após ver o resultado.
 2. **Aparar Golpe:** Reduzir o dano de um ataque sofrido em $1d6 + \text{Vigor}$.
-3. **Ativar Façanha:** Alimentar poderes lendários do seu arquétipo.
+3. **Ativar Façanha:** Alimentar poderes marciais ou comunitários do seu arquétipo.
 
 ---
 
@@ -96,9 +103,9 @@ Criar um TerraTenente leva apenas 5 minutos. Siga os passos:
 ## 1. Os Quatro Atributos Essenciais
 Esqueça dezenas de subtotais. Seu personagem é definido por quatro pilares:
 
-* **VIGOR (VIG):** Força física bruta, musculatura, constituição, natação contra correntezas e resistência contra pragas e exaustão.
+* **VIGOR (VIG):** Combina **Força física e Constituição** em um único atributo — musculatura, dano corporal, carga, empurrar, resistência a impactos, natação contra correntezas e resistência contra pragas e exaustão.
 * **AGILIDADE (AGI):** Reflexos, coordenação motora, passos silenciosos nas folhas secas, pontaria com arcos e bacamartes e velocidade de fuga.
-* **ASTÚCIA (AST):** Conhecimento de ervas medicinais, engenharia de pontes e paliçadas, orientação pelas estrelas, táticas de guerrilha e ofícios manuais.
+* **ENGENHOSIDADE (ENG):** Conhecimento de ervas medicinais, engenharia de pontes e paliçadas, orientação pelas estrelas, táticas de guerrilha e ofícios manuais.
 * **PRESENÇA (PRE):** Liderança, coragem espiritual, moral comunitária, fé nos ancestrais, rezas de proteção e lábia com mercadores e inimigos.
 
 > **Distribuição Padrão:** Escolha um atributo para receber **+3**, outro para **+2**, outro para **+1** e o último para **+0**.
@@ -129,7 +136,7 @@ Após o Cataclismo, a magia arcana vazou e fundiu-se à terra, aos rios e à car
 
 ### 2. 🐺 Os Capelobos (Povo Feral & Licantropos das Brenhas)
 *Guerreiros de feições lupinas e garras duras como ferro, com pelagem curta e sentidos sobrenaturais. Combatentes leais de vanguarda contra os Infundidos.*
-* **Vantagem Natural (*Couro de Fera & Faro Ancestral*):** Ganham **+1 natural na Defesa (CA)** sem necessidade de armadura pesada e têm **Vantagem em testes de Astúcia para rastrear** e notar emboscadas pelo cheiro a até 100m.
+* **Vantagem Natural (*Couro de Fera & Faro Ancestral*):** Ganham **+1 natural na Defesa (CA)** sem necessidade de armadura pesada e têm **Vantagem em testes de Engenhosidade para rastrear** e notar emboscadas pelo cheiro a até 100m.
 * **Línguas:** *Uivo das Matas* e *Língua Geral*.
 * **Equipamento:** Faca de descarne de aço bruto (1d6 cortante), gibão de couro reforçado com tendões de anta e cantil de aguardente.
 
@@ -153,139 +160,212 @@ Após o Cataclismo, a magia arcana vazou e fundiu-se à terra, aos rios e à car
 
 ### 6. 👤 Os Humanos da Resistência (Filhos da Aliança)
 *A espinha dorsal de Pindorama: Quilombolas de ferro e tambor, Originários mestres do arco de tucum, Bastiões dissidentes da coroa e Mascates de rotas livres.*
-* **Vantagem Natural (*Determinação Indomável*):** Começam a campanha com **1 Proeza de Herói adicional** à sua escolha e ganham **+1 Dado de Fôlego extra (começam com 5d6 de Fôlego)**.
+* **Vantagem Natural (*Determinação Indomável*):** Começam a campanha com **1 Façanha de Fronteira adicional** à sua escolha e ganham **+1 Dado de Fôlego extra (começam com 5d6 de Fôlego)**.
 * **Línguas:** *Língua Geral Brasílica* e *Comum dos Bastiões*.
 * **Equipamento:** 1 Arma marcial à escolha (lança, bacamarte ou facão de ponta), ferramenta de ofício, rolo de fumo de corda e pederneira com algodão.
 
 ---
 
-# ⚔️ CAPÍTULO 4: OS 5 ARQUÉTIPOS DE FRONTEIRA
+# ⚔️ CAPÍTULO 4: OS 5 ARQUÉTIPOS DE FRONTEIRA, PROGRESSÃO & FAÇANHAS
 
-Escolha o papel marcial e comunitário do seu personagem. Cada arquétipo fornece Pontos de Vida, dados de ataque e acesso a **Façanhas Exclusivas**.
+Cada arquétipo é definido por **dois atributos** e uma **Vocação** (*Marcial* ou *Conjurador*). No Nível 1, escolha qual dos dois atributos é o seu **Atributo Principal** (define seus Pontos de Vida de forma fixa; em caso de empate, o jogador escolhe).
+
+| Arquétipo | Atributos | Vocação | Bônus PV (Nv. 1) | Multiplicador de PV | Contribuição ao Domínio |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **1. Capitão de Armas** | `VIG + PRE` | Marcial | `+4` | `VIG ×3` (+12/nv) | `+2` Vigor (Trabalho, Guerra & Muralhas) |
+| **2. Mestre de Obras** | `VIG + ENG` | Marcial | `+4` | `VIG ×3` (+12/nv) | `+2` Engenhosidade (Engenharia & Forja) |
+| **3. Mateiro / Caçador** | `AGI + ENG` | Marcial | `+2` | `AGI ×2` (+8/nv) | `+2` Agilidade (Logística & Batedores) |
+| **4. Emissário / Orador** | `PRE + ENG` | Conjurador | `+2` | `PRE ×1` (+4/nv) | `+2` Presença (Moral Social & Diplomacia) |
+| **5. Pajé / Benzedeiro** | `ENG + PRE` | Conjurador | `+0` | `ENG ×1` (+4/nv) | `+2` Presença (Espiritualidade, Ervas & Fé) |
+
+> **Fórmula de Pontos de Vida (PV):**
+> $$\text{PV}_1 = 10 + (\text{Atributo Principal} \times \text{Multiplicador}) + \text{Bônus de Arquétipo}$$
+> $$\text{PV por Nível (2–20)} = +4 \times \text{Multiplicador}\ (\text{VIG } +12 \cdot \text{AGI } +8 \cdot \text{ENG/PRE } +4)$$
 
 ---
 
-## 1. O CAPITÃO DE ARMAS (O Guerreiro Protetor)
+## 1. O CAPITÃO DE ARMAS (O Guerreiro Protetor — `VIG + PRE` · Marcial)
 *O esteio das muralhas, mestre da lança, do facão e do escudo de jatobá. Quando o inimigo cerca a vila, é ele quem se posta diante dos portões.*
 
-* **Pontos de Vida Iniciais:** $14 + \text{Vigor}$.
-* **Bônus de Armas:** Lanças, facões, machados, porretes e escudos pesados.
-* **Contribuição ao Domínio:** $+2$ em Força (Trabalho & Guerra).
-
-### Façanhas do Capitão (Escolha 2 no Nível 1):
-1. **Muralha Viva:** Quando um aliado adjacente for atacado, você pode gastar 1 dado de Fôlego para interceptar o ataque e receber o dano em seu lugar, reduzindo-o com o seu escudo.
-2. **Grito de Investida:** Gaste 1 dado de Fôlego ao iniciar o combate. Todos os aliados a até 9 metros ganham $+2$ metros de deslocamento e Vantagem na primeira rolagem de ataque da rodada.
-3. **Golpe de Rompimento:** Ao acertar um ataque corpo a corpo com arma pesada, gaste 1 dado de Fôlego. O alvo é derrubado no chão e sofre $+1d6$ de dano extra.
-4. **Vigília Inabalável:** Você nunca sofre penalidades em testes de percepção enquanto estiver de sentinela em muralhas ou postos de vigia.
-
----
-
-## 2. O MATEIRO / CAÇADOR (O Olho Invisível)
-*Rastreador silencioso, arqueiro letal e mestre das armadilhas. Ele anda pelas sombras da mata sem fazer estalar uma folha seca.*
-
-* **Pontos de Vida Iniciais:** $10 + \text{Vigor}$.
-* **Bônus de Armas:** Arcos de tucum, zarabatanas com dardos venenosos, facas de caça e espingardas leves.
-* **Contribuição ao Domínio:** $+2$ em Destreza (Logística & Batedores).
-
-### Façanhas do Mateiro (Escolha 2 no Nível 1):
-1. **Tocaia Letal:** Se atacar um inimigo que não tenha notado sua presença, gaste 1 dado de Fôlego para causar $+2d6$ de dano imediato.
-2. **Caminho dos Espíritos:** Você pode guiar até 10 aliados por mata fechada em silêncio absoluto. O grupo não pode ser rastreado por cães ou patrulhas sem o auxílio de magia.
-3. **Disparo Certeiro:** Ignore cobertura leve ou média de galhos e paliçadas ao disparar com arco ou arma de tiro.
-4. **Armadilha de Trilha:** Com 10 minutos de trabalho e ramos secos, você prepara uma armadilha de laço ou estacas. Quem pisar nela faz teste de Agilidade (CD 13) ou fica preso e sofre $2d6$ de dano.
+* **Armas & Equipamento:** Lanças, facões, machados, porretes e escudos pesados.
+* **Façanhas do Capitão (Escolha 2 no Nível 1; máx. 6 do Arquétipo até o Nível 20):**
+  1. **Voz de Comando** *(—)*: 1×/cena, um aliado que você vê pode rerrolar um teste falho.
+  2. **Formação de Combate** *(—)*: Aliados adjacentes a você ganham `+1` na Defesa.
+  3. **Grito de Guerra** *(Nível 4)*: 1×/combate, gaste 1 dado de Fôlego: aliados a até 9m ganham `+1d4` de dano pela cena.
+  4. **Presença Inspiradora** *(Nível 4)*: Moral do Bastião aumenta em `+1d4` por ciclo (cumulativo com alimentação).
+  5. **Última Linha** *(Nível 8)*: Quando seus PV estiverem abaixo da metade, seus ataques causam `+2` de dano extra.
+  6. **Chamado à Ação** *(Nível 12)*: 1×/cena, como ação bônus, um aliado que você vê se move metade do deslocamento sem provocar ataques.
 
 ---
 
-## 3. O PAJÉ / BENZEDEIRO (O Curandeiro Sagrado)
-*Aquele que conhece as rezas antigas, as raízes secretas da terra e as vontades dos espíritos ancestrais. Onde há dor, ele traz alívio.*
+## 2. O MESTRE DE OBRAS (O Arquiteto Prático — `VIG + ENG` · Marcial)
+*O artífice da forja, da alvenaria e dos trapiches. Sabe o peso que uma tora suporta, como misturar cal com óleo e como fundir ferro nas chamas.*
 
-* **Pontos de Vida Iniciais:** $8 + \text{Vigor}$.
-* **Bônus de Armas:** Bordões de madeira nobre, adagas rituais, fundas e arcos leves.
-* **Contribuição ao Domínio:** $+2$ em Sabedoria (Ervas, Rituais & Colheita).
-
-### Façanhas do Pajé (Escolha 2 no Nível 1):
-1. **Unguento das Matas:** Gaste 1 dado de Fôlego e toque um aliado ferido. Ele recupera imediatamente $1d6 + \text{Astúcia}$ Pontos de Vida e remove a condição *Envenenado*.
-2. **Reza Forte:** Erguendo amuletos de sementes e ossos, gaste 1 dado de Fôlego. Uma criatura espectral, morto-vivo ou demônio a até 9 metros deve fazer um teste de Presença contra sua CD ou fugirá em pavor por 1 minuto.
-3. **Fumaça Roteadora:** Queimando ervas sagradas em um cachimbo ou braseiro, você entra em transe e pergunta ao Mestre uma revelação sobre a região (onde encontrar água limpa, a direção de um ninho de bestas ou a presença de invasores).
-4. **Bênção do Plantio:** Se você liderar o trabalho nas roças do assentamento durante o descanso, o feudo produz $+2$ Unidades de Víveres extras nesta estação.
-
----
-
-## 4. O MESTRE DE ENGENHO / OBRAS (O Arquiteto Prático)
-*O homem da forja, da alvenaria e dos trapiches. Ele sabe o peso que uma tora suporta, como misturar cal com óleo e como fundir ferro nas chamas.*
-
-* **Pontos de Vida Iniciais:** $12 + \text{Vigor}$.
-* **Bônus de Armas:** Martelos pesados, machadinhas, malhos de obra e bacamartes de cano curto.
-* **Contribuição ao Domínio:** $+2$ em Inteligência (Engenharia & Forja).
-
-### Façanhas do Mestre de Obras (Escolha 2 no Nível 1):
-1. **Fortificação de Trincheira:** Em 1 hora de trabalho com seus homens, ergue uma barricada de troncos ou fosso que concede Cobertura Pesada (+4 na Defesa) para quem estiver atrás dela.
-2. **Ferreiro de Batalha:** Gaste 1 dado de Fôlego e trabalhe numa forja por uma tarde: você remove qualquer amassado ou ferrugem de armas e concede $+1$ no dano daquela arma até o próximo descanso.
-3. **Golpe de Aríete:** Seus golpes contra portas, muralhas, grades e estruturas causam dano duplo.
-4. **Engenho Econômico:** Reduz o custo de madeira e pedra de qualquer edificação construída sob sua supervisão em 1 unidade de recurso.
+* **Armas & Equipamento:** Martelos pesados, machadinhas, malhos de obra e bacamartes de cano curto.
+* **Façanhas do Mestre de Obras (Escolha 2 no Nível 1; máx. 6 do Arquétipo até o Nível 20):**
+  1. **Mão do Artesão** *(—)*: Repara 1 item danificado sem custo de material/prata, 1×/ciclo.
+  2. **Construção Rápida** *(—)*: Reduz o tempo de construção de 1 marco ou obra do Bastião em 10% (mínimo 1 dia).
+  3. **Improvisar** *(Nível 4)*: Teste de Engenhosidade (CD 12) para criar item simples com sucata em 10 minutos.
+  4. **Reforço** *(Nível 4)*: 1 estrutura do Bastião ganha `+2` na Defesa por 1 dia (requer 1 dia de trabalho).
+  5. **Forja de Campo** *(Nível 8)*: Cria uma arma simples em 1 hora (custo reduzido de materiais).
+  6. **Avaliação** *(Nível 12)*: Identifica valor, defeitos e propriedades de qualquer item ou estrutura automaticamente.
 
 ---
 
-## 5. O EMISSÁRIO / ORADOR (A Voz do Povo)
-*Aquele que acalma motins com uma frase, negocia tréguas na ponta da língua e enche os corações dos oprimidos com o fogo da coragem.*
+## 3. O MATEIRO / CAÇADOR (O Olho Invisível — `AGI + ENG` · Marcial)
+*Rastreador silencioso, arqueiro letal e mestre das armadilhas. Anda pelas sombras da mata sem fazer estalar uma folha seca.*
 
-* **Pontos de Vida Iniciais:** $10 + \text{Vigor}$.
-* **Bônus de Armas:** Sabres, espadas curtas, pistolas de pederneira e chicotes.
-* **Contribuição ao Domínio:** $+2$ em Carisma (Moral Social & Diplomacia).
-
-### Façanhas do Emissário (Escolha 2 no Nível 1):
-1. **Voz Que Ecoa:** Gaste 1 dado de Fôlego em combate para dar uma ordem a um aliado a até 9 metros. Ele pode realizar imediatamente um ataque extra ou mover-se metade do deslocamento sem provocar ataques de oportunidade.
-2. **Discurso Inflamado:** Fale aos aldeões do seu assentamento reunidos no terreiro central. Faça um teste de Presença (CD 13). No sucesso, o domínio ganha $+10$ pontos de Moral imediatos!
-3. **Pacto de Sangue:** Ao negociar com bandos rivais, mercadores ou caciques nativos, você garante uma trégua temporária ou desconto de 20% em trocas comerciais.
-4. **Provocação Ácida:** Gaste 1 dado de Fôlego e xingue um inimigo a até 9 metros. Ele deve fazer teste de Presença contra sua CD ou será obrigado a focar todos os seus ataques exclusivamente em você na próxima rodada, ignorando aliados feridos.
-
----
-
-# 🎒 CAPÍTULO 5: ARSENAL & EQUIPAMENTO DE FRONTEIRA
-
-Na fronteira do sertão e das matas, o ferro é caro e a pólvora é preciosa. O equipamento combina materiais nativos com espólios coloniais.
-
-### Tabela de Armas Brancas
-
-| Arma | Dano | Propriedades | Custo Típico |
-| :--- | :---: | :--- | :---: |
-| **Facão de Mato / Peixeira** | **1d6 Cortante** | Leve (pode lutar com duas), Ágil (usa Vigor ou Agilidade). | 2 Pratas |
-| **Lança de Caça / Ibirapema** | **1d8 Perfurante** | Versátil (1d10 com duas mãos), Alcance longo. | 3 Pratas |
-| **Machado de Lenhador** | **1d10 Cortante** | Pesada, Duas mãos, Causa dano duplo em madeira. | 5 Pratas |
-| **Bordão de Jatobá** | **1d6 Concussão** | Versátil (1d8), pode ser usado como cajado de cura. | 1 Prata |
-| **Foice de Roça** | **1d6 Cortante** | Pode derrubar montarias ou tripés com teste de Vigor. | 2 Pratas |
-| **Porrete Cravejado** | **1d8 Concussão** | Atordoa o alvo em caso de acerto crítico no d20. | 2 Pratas |
-
-### Tabela de Armas de Disparo & Pólvora
-
-| Arma | Dano | Alcance | Propriedades | Custo |
-| :--- | :---: | :---: | :--- | :---: |
-| **Arco de Tucum / Jatobá** | **1d8 Perfurante** | 30 metros | Silencioso, munição recuperável na mata. | 8 Pratas |
-| **Zarabatana com Curare** | **1d4 + Veneno** | 12 metros | Indetectável; alvo faz teste de Vigor CD 13 ou cai desacordado. | 6 Pratas |
-| **Bacamarte de Pederneira** | **2d8 Concussão** | 9 metros | Disparo em cone curto; causa fumaça densa; recarga lenta (1 ação). | 25 Pratas |
-| **Garrucha / Pistola Antiga** | **1d10 Perfurante** | 15 metros | Leve; barulhenta; exige pederneira seca. | 15 Pratas |
-| **Espingarda de Caça** | **1d12 Perfurante** | 45 metros | Precisa; duas mãos; recarga de 1 ação. | 30 Pratas |
+* **Armas & Equipamento:** Arcos de tucum, zarabatanas com dardos venenosos, facas de caça e espingardas leves.
+* **Façanhas do Mateiro (Escolha 2 no Nível 1; máx. 6 do Arquétipo até o Nível 20):**
+  1. **Olho do Mateiro** *(—)*: Vantagem em testes de Engenhosidade para rastrear e evitar emboscadas.
+  2. **Passo Silencioso** *(—)*: Vantagem em testes de Agilidade para mover-se em silêncio em terreno natural.
+  3. **Rastreador Nato** *(Nível 4)*: Segue rastros sem precisar de teste por 1 dia inteiro em condições normais.
+  4. **Conhecedor da Mata** *(Nível 4)*: Encontra comida e água para o grupo automaticamente em 1 dia de viagem.
+  5. **Emboscada** *(Nível 8)*: Gaste 1 dado de Fôlego para causar `+2d6` de dano contra alvo surpreso (1×/combate).
+  6. **Batedor Ágil** *(Nível 12)*: `+3` metros de deslocamento e ignora terreno difícil natural.
 
 ---
 
-### Armaduras e Proteções
+## 4. O EMISSÁRIO / ORADOR (A Voz do Povo — `PRE + ENG` · Conjurador)
+*Aquele que acalma motins com uma frase, negocia tréguas na ponta da língua e enche os corações dos oprimidos com coragem. Partilha a vocação mágica plena com o Pajé, mas com foco social e diplomático.*
 
-* **Sem Armadura:** Defesa = $10 + \text{Agilidade}$.
-* **Gibão de Couro de Anta / Onça:** Defesa = $12 + \text{Agilidade}$ (máximo +2 de Agilidade). Custo: 10 Pratas.
-* **Colete de Chapas de Ferro Batido:** Defesa = $14 + \text{Agilidade}$ (máximo +1). Custo: 30 Pratas.
-* **Escudo de Madeira de Lei (Trançado ou Tábua):** $+2$ na Defesa passiva (exige uma mão livre). Custo: 5 Pratas.
+* **Armas & Equipamento:** Sabres, espadas curtas, pistolas de pederneira e chicotes.
+* **Façanhas do Emissário (Escolha 2 no Nível 1; máx. 6 do Arquétipo até o Nível 20):**
+  1. **Língua de Prata** *(—)*: Vantagem em testes de Presença para persuadir, negociar ou enganar.
+  2. **Bolsa do Mercador** *(—)*: `+10%` no valor de venda em qualquer comércio (arredondado para cima).
+  3. **Leitura Fria** *(Nível 4)*: Teste oposto de Engenhosidade para detectar mentiras e intenções ocultas (1×/cena).
+  4. **Rede de Contatos** *(Nível 4)*: Encontra 1 contato útil em qualquer vila ou entreposto em `1d4` dias.
+  5. **Barganha** *(Nível 8)*: `−20%` no preço de 1 compra importante, 1×/ciclo.
+  6. **Promessa Vinculante** *(Nível 12)*: 1×/ciclo, um acordo selado por você ganha peso místico (quebrá-lo impõe `−2` em todos os testes por 1 ciclo).
+
+---
+
+## 5. O PAJÉ / BENZEDEIRO (O Curandeiro Sagrado — `ENG + PRE` · Conjurador)
+*Aquele que conhece as rezas antigas, as raízes secretas da terra e as vontades dos espíritos ancestrais. Onde há dor, traz alívio.*
+
+* **Armas & Equipamento:** Bordões de madeira nobre, adagas rituais, fundas e arcos leves.
+* **Façanhas do Pajé (Escolha 2 no Nível 1; máx. 6 do Arquétipo até o Nível 20):**
+  1. **Canalizar** *(—)*: Recupera `+2 PM` adicionais em descansos curtos.
+  2. **Cura Ancestral** *(—)*: Soma `+2 PV` por dado de cura em suas magias e unguentos curativos.
+  3. **Visão Espiritual** *(Nível 4)*: Detecta magia, maldições e espíritos a até 18m (1×/cena, 1 min).
+  4. **Fala com Bichos** *(Nível 4)*: Comunica-se com animais por 1 cena para obter informações simples.
+  5. **Ritual do Fogo** *(Nível 8)*: 1×/ciclo, ganha `+1 PM` por morador participante do ritual (máx. `+5 PM`).
+  6. **Maldição** *(Nível 12)*: 1×/cena, 1 alvo sofre Desvantagem no próximo teste (`Presença` contra sua CD nega).
+
+---
+
+## 6. Façanhas de Fronteira (Lista Geral — 12 Opções)
+Acessíveis a **qualquer Arquétipo** nos níveis pares (máx. **6** de Fronteira no nível 20, totalizando **12 Façanhas** com as 6 de Arquétipo):
+
+| # | Façanha | Pré-requisito | Efeito Mecânico |
+| :---: | :--- | :---: | :--- |
+| **F1** | **Sobrevivente** | — | Vantagem em testes de Vigor contra fome, sede e doença. |
+| **F2** | **Vigor Extra** | — | `+2 PV` por nível (retroativo ao nível 1). |
+| **F3** | **Reflexos Rápidos** | — | `+2` em rolagens de Iniciativa. |
+| **F4** | **Duro de Matar** | Nível 4 | 1×/ciclo, ao chegar a `0 PV`, permanece com `1 PV` em vez de cair. |
+| **F5** | **Fôlego Extra** | Nível 4 | `+1` dado de Fôlego Heroico (`d6`) na sua reserva máxima (ou `+2 PM` se optar por foco arcano). |
+| **F6** | **Curandeiro de Campo** | Nível 4 | Estabiliza automaticamente uma criatura morrendo sem teste (1×/cena). |
+| **F7** | **Lobo Solitário** | Nível 8 | `+1` em todos os testes quando não houver aliados a até 9m. |
+| **F8** | **Trabalho em Equipe** | Nível 8 | `+1` em testes quando adjacente a um aliado (não acumula com *Lobo Solitário*). |
+| **F9** | **Pé na Estrada** | Nível 8 | `+1` dia de viagem sem custo logístico (`20 pp`), 1×/expedição. |
+| **F10** | **Sortudo** | Nível 12 | 1×/sessão, rerrola qualquer teste de `d20` (deve aceitar o segundo resultado). |
+| **F11** | **Persistente** | Nível 12 | 1×/ciclo, rerrola um teste falho fora de combate. |
+| **F12** | **Construtor de Bastião** | Nível 12 | `+1` na produção passiva do Bastião por ciclo (cumulativo). |
+
+---
+
+## 7. Tabela de Progressão dos Heróis (Níveis 1 ao 20)
+
+* **Aumento de Atributo:** `+1` ponto nos níveis **4, 8, 12, 16 e 20** (teto natural de `+5` por atributo).
+* **Fôlego Heroico & Defesa:** Todos começam com `4d6` de Fôlego (Humanos `5d6`) e ganham **`+1d6` de Fôlego Heroico** e **`+1` na Defesa** nos níveis **5, 11 e 17** (chegando a `7d6` — ou `8d6` para Humanos — no nível 20).
+* **Façanhas:** 2 iniciais do Arquétipo no Nível 1 + 1 nova a cada **nível par** (`2, 4, 6, 8, 10, 12, 14, 16, 18, 20`).
+* **Treino fora do nível:** `50 pp` (ou `5 Pratas`) + 1 ciclo curto de Bastião (3 dias) com tutor; máx. 1 extra por nível.
+
+| Nível | Atributo | Façanha | Tier de Magia | PV (VIG/Cap) | PV (AGI/Mat) | PV (ENG/Pajé) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1** | `+3/+2/+1/+0` | 2 (Arquétipo) | Simples | 23 | 18 | 13 |
+| **2** | — | +1 | — | 35 | 26 | 17 |
+| **3** | — | — | Média | 47 | 34 | 21 |
+| **4** | +1 | +1 | — | 59 | 42 | 25 |
+| **5** | — | — | — | 71 | 50 | 29 |
+| **6** | — | +1 | — | 83 | 58 | 33 |
+| **7** | — | — | Avançada | 95 | 66 | 37 |
+| **8** | +1 | +1 | — | 107 | 74 | 41 |
+| **9** | — | — | — | 119 | 82 | 45 |
+| **10** | — | +1 | — | 131 | 90 | 49 |
+| **11** | — | — | — | 143 | 98 | 53 |
+| **12** | +1 | +1 | — | 155 | 106 | 57 |
+| **13** | — | — | — | 167 | 114 | 61 |
+| **14** | — | +1 | — | 179 | 122 | 65 |
+| **15** | — | — | — | 191 | 130 | 69 |
+| **16** | +1 | +1 | — | 203 | 138 | 73 |
+| **17** | — | — | — | 215 | 146 | 77 |
+| **18** | — | +1 | — | 227 | 154 | 81 |
+| **19** | — | — | — | 239 | 162 | 85 |
+| **20** | +1 (ou Façanha) | +1 | — | 251 | 170 | 89 |
+
+### Progressão Épica, Lenta & Infinita (Pós-Nível 20 e Ciclos Longos)
+Para campanhas longas onde o mundo continua vivo além dos marcos tradicionais de nível:
+* **Aprendizado Contínuo (A cada 30 Dias):** A cada **Ciclo Longo de 30 dias** no calendário da fronteira, todos os jogadores podem aprender **1 habilidade simples nova** ligada à vivência na comunidade (uma receita básica, truque, perícia de ofício, idioma regional ou técnica prática aprovada pelo Mestre).
+* **Marcos Épicos (A cada 30.000 XP):** Ao atingir o Nível 20 (ou em jornadas lendárias), a cada **30.000 XP** acumulados o herói pode escolher **1 Característica, Façanha ou Magia nova**, permitindo uma progressão lenta, orgânica e infinita sem quebrar o teto dos atributos.
+
+---
+
+# ✨ CAPÍTULO 4B: SISTEMA DE MAGIA, PONTOS MÁGICOS (PM) & RITUAIS
+
+Em **Os TerraTenentes**, a magia nasce da **Bruma do Cataclismo**, das rezas ancestrais e das alianças com os espíritos da terra. Todo herói possui acesso a ela em algum grau, mas com papéis bem distintos:
+
+> **Fôlego Heroico (`4d6`) vs. Pontos Mágicos (`PM`):** São **dois recursos separados**. O **Fôlego Heroico (`4d6`)** alimenta *Esforço Heroico*, *Aparar Golpe* e *Façanhas*; os **Pontos Mágicos (`PM`)** alimentam **exclusivamente magias e rituais**.
+
+### 1. Vocação Mágica & Fórmulas
+* **Conjurador (`ENG + PRE` — Pajé e Emissário):**
+  $$\text{Magias Conhecidas} = \frac{(\text{ENG} + \text{PRE}) \times \text{Nível}}{2} \qquad \text{PM Máximos} = \text{mesmo valor}$$
+* **Marcial (qualquer par com `VIG` ou `AGI` — Capitão, Mestre de Obras, Mateiro):**
+  $$\text{Magias Conhecidas} = \frac{(\text{Atr}_1 + \text{Atr}_2) \times \text{Nível}}{4}\ (\text{mínimo } 2) \qquad \text{PM Máximos} = \text{mesmo valor}$$
+* **Sem preparo obrigatório:** Magia conhecida é magia conjurável a qualquer momento (arredonde frações **para cima**). Ao subir de nível, aprende-se a diferença entre o novo total e o anterior.
+
+### 2. Regeneração & Tiers de Magia
+* **Descanso Curto (1h / 1 cena):** Recupera `1d4 + Nível` PM (máximo 2 descansos curtos entre longos).
+* **Descanso Longo (8h / 1 ciclo de Bastião):** Recupera **todo o PM** (exige alimento e sono).
+
+| Tier | Custo | Gate de Nível | Alcance / Duração | Teste de Conjuração |
+| :--- | :---: | :---: | :--- | :--- |
+| **Simples** | `1–5 PM` | **Nível 1+** | Segundos a minutos; curto | Nenhum (automática) |
+| **Média** | `6–10 PM` | **Nível 3+** | Horas; metros; concentração | `1d20 + maior atributo` vs. `CD 10 + custo PM` |
+| **Avançada** | `11–20 PM` | **Nível 7+** | Dias/permanente; km; ritual (1h) | `1d20 + soma dos 2 atributos` vs. `CD 15 + custo PM` |
+
+* *Falha em Média/Avançada:* Gasta metade do PM sem efeito; falha por `5+` gera efeito colateral narrativo.
+* **Compensação Mágica (Conjurar sem PM):** Você pode conjurar pagando **`(5 + Nível) PV = 1 PM`** (ex.: `6 PV` no Nv. 1, `15 PV` no Nv. 10, `25 PV` no Nv. 20; não pode reduzir PV a `0`) ou sofrendo **Exaustão** (`1 Exaustão = 2 PM`, impondo `−1` em todos os testes por ponto, máx. `−5`).
+* **Truques (Opcional):** Efeitos mínimos (faísca, luz fraca, som) custam `0 PM`, 1×/cena.
+
+### 3. Grimório & Lista de Magias
+As **47 magias completas** (31 de *Tier Simples*, 10 de *Tier Média* e 6 rituais de *Tier Avançada*) estão catalogadas para consulta rápida no **Capítulo 1 do Livro IV** (*Compêndio de Magias, Façanhas & Arsenal*).
+
+---
+
+# 🎒 CAPÍTULO 5: MOEDA & EQUIPAMENTO INICIAL
+
+> **Moeda & Conversão Unificada:** `10 Cobres = 1 Prata (pp)` · `100 Pratas (100 pp) = 1 Unidade de Ouro de Domínio`. A **Peça de Prata (`pp`)** é a moeda padrão para itens pessoais, serviços de NPCs e para a *Regra de Velocidade* do Bastião; já domínios grandes (Escala II+) podem contabilizar grandes obras em **Unidades de Ouro**.
+
+Na criação de personagem, todo TerraTenente começa com:
+* **1 Arma Principal** (Facão `1d6`, Lança `1d8`, Machado `1d10`, Bordão `1d6`, Arco `1d8` ou Garrucha `1d8`).
+* **1 Arma Leve Reserva** (Peixeira ou Adaga) e **1 Proteção Inicial** (Gibão de Couro `Defesa 12 + AGI [máx +2]` ou Escudo `+2`).
+* **Mochila de Fronteira:** Pederneira, corda de tucum, cantil, 4 rações secas e `10 pp`.
+
+> **Arsenal Completo & Forja Sob Medida:** As tabelas completas de Armas Brancas, Armas de Pólvora, Armaduras, **15 Armas Sob Medida**, **20 Garrafadas**, **15 Patuás**, **12 Preces** e **Relíquias Mágicas** ficam nos **Capítulos 3 e 4 do Livro IV**.
 
 ---
 
 # ⏳ CAPÍTULO 6: O DOWNTIME — A VIDA NA SUA TERRA
 
 Entre uma missão e outra nos ermos, passam-se semanas ou meses no calendário da campanha. É o tempo de **Downtime**.  
-Cada TerraTenente tem direito a **2 Ações Pessoais** por estação do ano. Veja o que você pode declarar ao Mestre:
+Cada TerraTenente tem direito a **2 Ações Pessoais** por **Ciclo Principal (6 dias)**. Veja o que você pode declarar ao Mestre:
 
-1. **Supervisionar Obras:** Trabalhe lado a lado com os carpinteiros para erguer a paliçada, moinho ou forja. Reduz o tempo de entrega em 1 mês ou reduz 1 custo de material.
+1. **Supervisionar Obras:** Trabalhe lado a lado com os carpinteiros para erguer a paliçada, moinho ou forja. Reduz o tempo de entrega em **1 ciclo (6 dias)** ou reduz 1 custo de material.
 2. **Treinar a Milícia:** Vá para o terreiro instruir homens e mulheres no arco e lança. A guarnição da vila ganha $+1$ em combate no próximo cerco.
-3. **Trabalhar a Roça e o Forrageio:** Cace na mata ou cuide das sementes de milho e mandioca. Faça teste de Astúcia (CD 12): sucesso rende $+2$ Unidades de Víveres para os celeiros.
+3. **Trabalhar a Roça e o Forrageio:** Cace na mata ou cuide das sementes de milho e mandioca. Faça teste de Engenhosidade (CD 12): sucesso rende $+2$ Unidades de Víveres para os celeiros.
 4. **Forjar Armas & Armadilhas:** Gaste metal e lenha para fabricar armaduras ou 3 estacas de defesa para os portões.
-5. **Preparar Garrafadas & Unguentos:** O curandeiro ou mateiro colhe raízes e prepara **2 Poções de Cura** gratuitas para a próxima expedição.
+5. **Preparar Garrafadas & Unguentos:** O curandeiro ou mateiro colhe raízes e prepara **2 Garrafadas de Cura** gratuitas para a próxima expedição.
 6. **Festejar & Dança Comunitária:** Organize uma fogueira com música de viola, tambores e comida farta. Faça teste de Presença (CD 12) para curar **2d10 pontos de Moral** do povo!
 7. **Explorar os Limites:** Cavalgue ou caminhe pelas redondezas com batedores. O Mestre revela 1 ponto de interesse no mapa (um veio mineral, uma ruína misteriosa ou pegadas de monstros).
 
@@ -296,8 +376,8 @@ Cada TerraTenente tem direito a **2 Ações Pessoais** por estação do ano. Vej
 ### 1. Como Funciona a Rodada de Combate
 O combate é dividido em rodadas de cerca de 6 segundos:
 1. **Iniciativa:** Todos os jogadores rolam **1d20 + Agilidade**. Quem tirar mais alto que os monstros age primeiro.
-2. **Seu Turno:** Você pode se mover até **9 metros** e realizar **1 Ação** (Atacar, Correr, Usar Item, Ajudar um Aliado ou Ativar uma Façanha).
-3. **Ataque:** Role $1d20 + \text{Vigor ou Agilidade}$ contra a Defesa do alvo. Se empatar ou superar, role o dado de dano da sua arma!
+2. **Seu Turno:** Você pode se mover até **9 metros**, realizar **1 Ação Principal** (Atacar, Correr, Usar Item, Ajudar um Aliado ou Ativar uma Façanha), **1 Ação Bônus** (se alguma Façanha, item ou Prece permitir) e até **1 Reação** por rodada (fora do seu turno, quando um gatilho ocorrer).
+3. **Ataque:** Role $1d20 + \text{Vigor ou Agilidade} + \text{Bônus de Maestria}$ contra a Defesa do alvo. Se empatar ou superar, role o dado de dano da sua arma!
 
 ### 2. O que Acontece ao Chegar a 0 PV?
 Você cai inconsciente no chão, sangrando na terra. A cada rodada que começar com 0 PV, faça um **Teste contra a Morte (1d20 seco, sem bônus)**:
@@ -307,7 +387,7 @@ Você cai inconsciente no chão, sangrando na terra. A cada rodada que começar 
 * **1 Natural:** Conta como duas falhas imediatas!
 
 ### 3. Descanso e Recuperação
-* **Descanso Curto (1 hora de pausa na trilha):** Beba água fresca de cantil, faça curativos rápidos e recupere **metade dos seus PV máximos**. Você só pode fazer um descanso curto por dia de aventura.
+* **Descanso Curto (1 hora de pausa na trilha):** Beba água fresca de cantil, faça curativos rápidos e recupere **metade dos seus PV máximos** e `1d4 + Nível` PM (máximo de **2 descansos curtos** entre descansos longos).
 * **Descanso Longo (1 noite segura no Assentamento):** Dormir sob teto acolhedor com comida quente recupera **todos os PV**, todos os **dados de Fôlego** e cura doenças leves. Além disso, as instalações da vila fornecem seus bônus especiais para a próxima jornada!
 
 ---
@@ -319,11 +399,11 @@ Em **Os TerraTenentes**, você não depende de mascates distantes para ter itens
 ### 1. O Ciclo de Criação em 3 Passos
 1. **Coleta de Materiais:** Extraia carcaças de monstros, raízes medicinais, madeiras de lei e ferro de minas nas suas expedições.
 2. **Instalação Adequada:** Utilize a oficina certa da sua vila (Forja para armas e armaduras; Oca/Laboratório para garrafadas; Curtume para couros).
-3. **Teste de Ofício:** Role **1d20 + Astúcia** contra a CD da receita. Um sucesso cria o item; uma falha gasta metade dos materiais sem completar a obra.
+3. **Teste de Ofício:** Role **1d20 + Engenhosidade** contra a CD da receita. Um sucesso cria o item; uma falha gasta metade dos materiais sem completar a obra.
 
 ### 2. Tabela de Dificuldade & Tempo de Fabricação
 
-| Raridade do Item | CD de Astúcia | Tempo de Trabalho | Ajudantes Úteis | Exemplo |
+| Raridade do Item | CD de Engenhosidade | Tempo de Trabalho | Ajudantes Úteis | Exemplo |
 | :--- | :---: | :---: | :---: | :--- |
 | **Comum** | **CD 10** | 1 dia | 0 | Facão de mato, tochas, corda de tucum, garrafada básica. |
 | **Incomum** | **CD 13** | 3 dias | 1 aprendiz | Bacamarte de pederneira, gibão de couro reforçado, patuá da sorte. |
@@ -334,96 +414,9 @@ Em **Os TerraTenentes**, você não depende de mascates distantes para ter itens
 
 ---
 
-# 🧪 CAPÍTULO 9: O ARSENAL DE FRONTEIRA
+# 🧪 CAPÍTULO 9: ARSENAL AVANÇADO, GARRAFADAS & RELÍQUIAS (LIVRO IV)
 
----
-
-## 1. As 20 Garrafadas & Elixires dos Curandeiros
-*Preparadas em garrafas escuras com cachaça de alambique, raízes maceradas e banhas animais. Duram até o próximo descanso longo.*
-
-| 1d20 | Garrafada / Elixir | Efeito Mecânico na Mesa | Ingrediente Principal |
-| :---: | :--- | :--- | :--- |
-| **01** | **Garrafada do Couro Curtido** | Subtrai **3 pontos de dano** de qualquer golpe físico sofrido. | Casca de barbatimão & banha de capivara. |
-| **02** | **Sumo do Olho de Gavião** | Uma vez por combate, **rerrole 1 disparo** de arco ou arma de fogo. | Flor de maracujá-do-mato & semente de urucum. |
-| **03** | **Óleo de Sucuri** | Escapa automaticamente de qualquer corda, laço ou manobra de agarrar. | Gordura purificada de Mboi-Açu. |
-| **04** | **Tintura do Coração Valente** | Imunidade total a medo, pânico e abalos morais por 8 horas. | Raiz de guaraná silvestre & cachaça envelhecida. |
-| **05** | **Elixir do Fôlego de Onça** | Ganhe **+10 Pontos de Vida Temporários** como reserva de vitalidade. | Coração de anta & pó de café verde. |
-| **06** | **Destilado de Raiz Amarga** | Neutraliza qualquer veneno e cura enjoo e paralisia imediatamente. | Raiz de carqueja-amarga & sumo de limão-cravo. |
-| **07** | **Garrafada da Fúria Sertaneja** | +2 no dano corpo a corpo, mas sofre -1 na Defesa passiva por 1 hora. | Pimenta-malagueta macerada em aguardente. |
-| **08** | **Sumo da Flor Noturna** | Concede **visão no escuro perfeita** por 8 horas (enxerga vultos na mata). | Pétalas de flor da lua & orvalho da serra. |
-| **09** | **Mel de Abelha Jataí Ungido** | Bebida suave que cura **2d6 Pontos de Vida** e alivia qualquer tosse. | Mel silvestre de jataí & leite de amêndoa de coco. |
-| **10** | **Óleo de Peçonha Concentrado** | Aplica em até 3 lâminas: o próximo acerto causa **+1d6 de dano de veneno**. | Seiva de sapo-pimenta & fel de cascavel. |
-| **11** | **Vinho de Catuaba Selvagem** | Vantagem em todos os testes de Vigor para marcha forçada por 1 dia inteiro. | Casca de catuaba roxa fervida em vinho de jabuticaba. |
-| **12** | **Pó de Casca de Quina** | Cura febres malignas, malária e infecções de feridas em 24 horas. | Casca de árvore de quina desidratada. |
-| **13** | **Destilado da Mente Férrea** | +3 de bônus em testes de Presença para resistir a ilusões e espíritos. | Folhas de alecrim-do-campo & incenso de benjoim. |
-| **14** | **Infusão de Tabaco Sagrado** | Fumar em cachimbo recupera **1 dado de Fôlego gasto** sem precisar descansar. | Folha de fumo crioulo benzida pelo Pajé. |
-| **15** | **Banha de Peixe-Boi Balsâmica** | Protege o corpo contra hipotermia; ignora penalidades de frio e chuva. | Banha densa de peixe fluvial & óleo de copaíba. |
-| **16** | **Sumo de Mandacaru Concentrado** | Permite marchar por 3 dias inteiros sem necessidade de beber água. | Polpa de cacto mandacaru prensada em linho. |
-| **17** | **Garrafada do Passo Ligeiro** | Adiciona **+3 metros no deslocamento** por 1 hora inteira de exploração. | Raiz de canela-de-velho & cipó-alho. |
-| **18** | **Tintura do Olhar Verdadeiro** | Detecta emboscadas ocultas e armadilhas de trilha a até 15 metros. | Colírio de folha de arruda & água de nascente. |
-| **19** | **Elixir da Pele de Pedra** | Concede resistência a dano cortante por 3 rodadas de combate intenso. | Pó de esteatita (pedra-sabão) & resina de jatobá. |
-| **20** | **Lágrima dos Ancestrais** | Se um golpe for reduzi-lo a 0 PV, **fique com 1 PV** em vez de cair inconsciente! | Resina sagrada de jequitibá milenar consagrada. |
-
----
-
-## 2. Os 15 Patuás, Amuletos & Sementes Sagradas
-*Pequenos talismãs que o herói amarra no cinto, no pescoço ou incrusta na coronha de suas armas durante o descanso curto.*
-
-1. **Patuá de Olho-de-Cabra:** Sementes vermelhas e pretas que desviam disparos (+1 Defesa contra projéteis).
-2. **Dente de Onça Calejado:** Amarrado no punho do facão: concede **+1 no dano** de ataques corpo a corpo.
-3. **Figa de Guiné Entalhada:** Protege contra feitiços coloniais e mau-olhado (Vantagem em testes de Presença).
-4. **Pedra-Estrela do Remanso:** Quartzo brilhante que pulsa com calor suave quando monstros estão a menos de 30m.
-5. **Guizo de Cascavel da Sorte:** Uma vez por descanso longo, transforme um resultado 1 natural do d20 em uma rolagem normal!
-6. **Cordão de Sementes de Jatobá:** Aumenta a sua reserva máxima de Fôlego em **+1 dado d6**.
-7. **Escama de Sucuri Gravada:** Permite prender a respiração debaixo d'água por 10 minutos sem afogamento.
-8. **Pena de Arara-Canindé:** Amarrada ao arco: aumenta o alcance eficaz de tiro em $+15$ metros.
-9. **Chifre de Queixada de Guerra:** Ao realizar uma investida, empurre o alvo 3 metros para trás se acertar o golpe.
-10. **Patuá de Areia da Encruzilhada:** Gaste 1 dado de Fôlego ao fugir: você cria uma nuvem de poeira e desaparece na mata.
-11. **Pedaço de Raio Fóssil (Fulgurito):** Encanta uma arma: seus golpes causam $+1d4$ de faíscas elétricas por 3 rodadas.
-12. **Dente de Jacaré Prateado:** Vantagem permanente em testes de natação e combate dentro da água ou lama.
-13. **Talismã da Raiz de Pau-Brasil:** Concede $+2$ em testes de Carisma ao negociar com povos nativos e quilombos.
-14. **Nó de Pinho Sagrado:** Absorve completamente o dano de um ataque crítico inimigo, partindo-se em dois após o uso.
-15. **Cachimbo de Barro dos Anciãos:** Soprar fumaça benzida acalma feras territoriais não-mágicas (CD 13 de Presença).
-
----
-
-## 3. As 15 Armas & Equipamentos Sob Medida da Forja
-
-1. **Facão de Aço Damasco em Óleo de Pequi:** $+1$ nos ataques; ignora cobertura leve e armaduras de couro fino.
-2. **Espingarda de Cano Raiado de Precisão:** Alcance estendido para 60 metros; causa $+2$ de dano em tiros mirados.
-3. **Bacamarte de Bronze Maritroante:** Dispara em cone largo de 9 metros; alvos atingidos devem passar em teste de Vigor ou são derrubados.
-4. **Lança de Ibirapema com Ponta de Ferro Estelar:** Causa dano dobrado contra mortos-vivos e assombrações.
-5. **Escudo de Braúna com Cravos de Ferro:** $+3$ na Defesa passiva; pode ser usado como arma secundária (1d6 concussão).
-6. **Gibão de Anta Curtido com Salitre:** Imune a queimaduras de fogo comum e óleo fervente.
-7. **Machado de Lenhador de Aço Carbono:** Destrói escudos de madeira comuns com um único golpe crítico.
-8. **Arco de Tucum Duplamente Trançado:** Permite somar o modificador de Vigor (em vez de Agilidade) no dano perfurante.
-9. **Colete de Chapas com Rebites de Cobre:** Defesa 15; reduz o dano de balas de mosquete em 3 pontos.
-10. **Porrete de Pau-Ferro Maciço:** Qualquer acerto com rolagem 15 ou mais no d20 atordoa o inimigo por 1 rodada.
-11. **Zarabatana de Taquara Imperial com Mira de Cobre:** $+3$ no ataque quando disparada furtivamente das copas.
-12. **Adaga de Caça com Canaleta de Veneno:** Permite carregar duas doses de peçonha sem escorrer nas mãos.
-13. **Botas de Couro de Capivara Enceradas:** Passos completamente inaudíveis sobre cascalho, folhas secas e lodo.
-14. **Cinta de Cartuchos de Saque Rápido:** Recarregar um bacamarte ou espingarda passa a ser uma ação bônus.
-15. **Capa de Folhagens e Cipós Camuflada:** Concede Vantagem permanente em testes de furtividade em matas e capoeiras.
-
----
-
-### 4. As 12 Preces de Reação Rápida & Fórmulas de Impulso
-*Orações rápidas, rezas de terço e fumaças alquímicas que manipulam o d20 no calor do combate:*
-
-| 1d12 | Prece / Fórmula de Impulso | Momento de Uso & Aplicação no d20 | Preço Estimado |
-| :---: | :--- | :--- | :---: |
-| **1** | **Prece da Pontaria Certeira** | Ação Bônus. Concede **+3 de bônus imediato** na sua próxima rolagem de ataque ou tiro. | 3 Pratas |
-| **2** | **Manto de Santo Antônio** | Reação. **Anula completamente um acerto crítico inimigo** desferido contra você ou aliado adjacente. | 6 Pratas |
-| **3** | **Grito de Fúria dos Palmares** | Ação Livre. Dá **+2 de dano em todos os ataques**, mas impõe -1 na sua Defesa durante o combate. | 4 Pratas |
-| **4** | **Reza do Fôlego Imediato** | Ação Livre. Recupera **2d8 Pontos de Vida** instantaneamente no momento em que sofreria dano. | 8 Pratas |
-| **5** | **Passo do Saci (Vento Fantasma)** | Reação. Permite deslocar-se **6 metros instantâneos** sem provocar ataques de oportunidade de inimigos. | 5 Pratas |
-| **6** | **Couro de Tatu (Casca Grossa)** | Reação. Concede **+2 na Defesa e em testes de Vigor** contra um ataque ou bafo de monstro iminente. | 5 Pratas |
-| **7** | **Sopro de Pólvora Viva** | Ação Bônus. Dispara uma garrucha ou bacamarte descarregado usando apenas centelha mística (dano elétrico/fogo). | 6 Pratas |
-| **8** | **Fagulha do Boitatá** | Ação Bônus. O próximo ataque causa **+1d8 de dano de fogo** e ilumina inimigos camuflados ou invisíveis. | 5 Pratas |
-| **9** | **Olhar da Coruja da Mata** | Ação Livre. Concede **Visão no Escuro total** e anula qualquer penalidade de névoa ou fumaça por 1 minuto. | 4 Pratas |
-| **10**| **Fio de Prata (Quebra-Cadeia)** | Reação. Rompe instantaneamente laços de corda, correntes de ferro ou efeitos de paralisia e imobilização. | 6 Pratas |
-| **11**| **Escudo de Farpas de Juazeiro** | Reação. Inimigos que te acertarem corpo a corpo sofrem **1d6 de dano perfurante** das cascas espinhosas. | 5 Pratas |
-| **12**| **Oração do Retorno Seguro** | Fora de Combate. O grupo encontra a trilha direta de volta ao assentamento, ignorando tempestades ou perdição. | 4 Pratas |
+Todo o catálogo estendido de **Garrafadas & Elixires (`1d20`)**, **Patuás & Sementes Sagradas**, **Armas Sob Medida da Forja**, **12 Preces de Reação Rápida** e **Relíquias Mágicas Pessoais** foi movido para o **Livro IV: Compêndio de Magias, Façanhas & Arsenal** para consulta rápida sem sobrecarregar o guia básico.
 
 ---
 
@@ -447,7 +440,7 @@ Assim como cada herói escolhe um arquétipo marcial, a comunidade escolhe em co
 ## 1. CLASSE: O QUILOMBO SOBERANO (Liberdade & Resistência)
 *Comunidade forjada no fogo da resistência. Seus habitantes valorizam a autonomia acima da própria vida e conhecem os segredos da mata melhor do que qualquer perseguidor.*
 
-* **Atributo Primário:** Destreza & Carisma.
+* **Atributo Primário:** Agilidade & Presença.
 * **Poder Central:** *Vontade de Aço.* O quilombo começa com **Moral 85** (em vez de 50) e recupera $+1d6$ de Moral extra em qualquer festival comunitário.
 
 ### Escolha sua Subclasse:
@@ -467,7 +460,7 @@ Assim como cada herói escolhe um arquétipo marcial, a comunidade escolhe em co
 ## 2. CLASSE: A ALDEIA ANCESTRAL (Simbiose & Tradição)
 *Comunidade milenar erguida sob a copa das árvores centenárias e às margens de rios sagrados. O solo, a água e os animais protegem o povo.*
 
-* **Atributo Primário:** Sabedoria & Constituição.
+* **Atributo Primário:** Presença & Vigor.
 * **Poder Central:** *Bênção da Terra.* O assentamento produz $+2$ Unidades de Víveres extras em todas as estações de colheita e tem Vantagem para resistir a epidemias.
 
 ### Escolha sua Subclasse:
@@ -487,7 +480,7 @@ Assim como cada herói escolhe um arquétipo marcial, a comunidade escolhe em co
 ## 3. CLASSE: O FORTE DE FRONTEIRA (Ordem & Engenho Militar)
 *Assentamento planejado com disciplina militar, fossos geométricos e chaminés de ferraria. Aqui, a lei é mantida na ponta da baioneta e no estalar da pólvora.*
 
-* **Atributo Primário:** Força & Inteligência.
+* **Atributo Primário:** Vigor & Engenhosidade.
 * **Poder Central:** *Estrutura Blindada.* Todas as muralhas e paliçadas começam com $+2$ natural na Defesa e suportam 50% mais dano de cerco.
 
 ### Escolha sua Subclasse:
@@ -604,40 +597,16 @@ Quando o assentamento constrói um **Arquivo de Mapas**, uma **Biblioteca de Man
 3. **Tradução de Pergaminhos Arcanos:** Permite aos conjuradores aprenderem novas magias ou criarem receitas inéditas de Garrafadas e Patuás.
 4. **Genealogias & Chantagens Políticas:** Encontra podres e dívidas de governadores, barões e magistrados, concedendo **+3 em testes de Diplomacia e Coerção** durante negociações de trégua.
 
-### 2. Teste de Pesquisa (Astúcia + Escala da Biblioteca):
+### 2. Teste de Pesquisa (Engenhosidade + Escala da Biblioteca):
 * **Resultado 10–14:** Conhecimento vago, lendas orais e rumores contraditórios.
 * **Resultado 15–19:** Conhecimento preciso com localização geográfica exata e detalhes das defesas.
 * **Resultado 20+:** Revelação magistral! O herói descobre não apenas a fraqueza do inimigo, mas a localização exata de um artefato capaz de subjugá-lo imediatamente!
 
 ---
 
-# 🍲 CAPÍTULO 14: SERVIÇOS DE RANCHO, VENDA & GASTRONOMIA DE FRONTEIRA
+# 🍲 CAPÍTULO 14: GASTRONOMIA & SERVIÇOS DE RANCHO (LIVRO IV)
 
-Na vastidão do sertão e das florestas, uma boa refeição quente e um rancho seco valem mais do que ouro em pó. Ao passar por vilas, feitorias e ranchos tropeiros, os heróis podem gastar moedas de prata para saborear pratos típicos que concedem **Bônus de Vigor**:
-
-### 1. Cardápio da Fronteira & Benefícios de Sustento:
-
-| Prato / Bebida Tradicional | Preço | Efeito Nutritivo para a Próxima Aventura |
-| :--- | :---: | :--- |
-| **Feijão Tropeiro com Toucinho & Couve** | 2 Pratas | Dá **+3 Pontos de Vida Temporários** e resiste à exaustão por marchas forçadas durante 24 horas. |
-| **Paçoca de Carne Seca no Pilão** | 1 Prata | Ração leve e imperecível para viagem. Recupera **1 dado de Fôlego extra** durante descansos curtos na estrada. |
-| **Caldo de Mocotó Fervente com Farinha** | 2 Pratas | Fortalece ossos e articulações; cura 1 nível de fadiga ou fraqueza muscular imediatamente. |
-| **Grolho de Farinha de Mandioca & Rapadura** | 5 Cobres | Alimento rápido de batedor. Evita fome por 12 horas inteiras sem pesar no bornal. |
-| **Galinha Caipira ao Molho Pardo** | 3 Pratas | Comida de festa de arraial. Concede **+1 em todos os testes de Vigor** pelo dia seguinte. |
-| **Garapa Fresca com Limão-Cravo** | 3 Cobres | Mata a sede ardente da canícula; remove desidratação e tontura de calor. |
-| **Trago de Cachaça da Serra Curtida em Ipê** | 5 Cobres | Aquece o peito e alivia tremedeiras de medo (+2 em testes de Moral contra assombrações). |
-
----
-
-### 2. Serviços da Venda & Rancho de Estrada:
-
-| Serviço de Povoado | Preço | Benefício Prático para o Grupo |
-| :--- | :---: | :--- |
-| **Pernoite em Cama de Palha & Galpão Seco** | 1 Prata | Descanso seguro livre de mosquitos e sereno da noite; recupera todo o Fôlego. |
-| **Banho de Tina Quente com Sabão de Cinza** | 5 Cobres | Higiene completa; remove carrapatos, sanguessugas e cheiro de caça (-2 na detecção por feras). |
-| **Ferrador de Tropas (4 Patas Ferradas)** | 2 Pratas | Troca ferraduras gastas; a montaria ganha +2 léguas de velocidade por dia durante 1 mês. |
-| **Barbeiro-Sangrador (Extração de Peçonha)** | 3 Pratas | Drena veneno de serpente, extrai dentes podres e limpa feridas gangrenadas com ferro quente. |
-| **Reza Forte com Ramo de Arruda (Rezadeira)** | Doação | Afasta quebranto e mau-olhado; concede **1 Dado de Sorte (1d4)** para rolar em qualquer teste do dia. |
+As tabelas completas do **Cardápio da Fronteira** (pratos típicos com bônus temporários) e **Serviços da Venda & Rancho de Estrada** estão no **Capítulo 5 do Livro IV**.
 
 ---
 

@@ -51,7 +51,7 @@ Erguendo-se como uma espinha dorsal de granito negro e quartzo incandescente que
 O Cataclismo abriu **fendas colossais** na rocha viva, revelando um abismo de túneis e galerias subterrâneas que parecem não ter fim. É o ventre do Pindorama:
 * **Veios de Ouro Bruto & Diamantes Estelares:** Nas paredes das cavernas, o ouro corre como veias expostas, e geodos gigantescos de ametistas e diamantes emitem uma fosforescência azulada e esmeralda que ilumina os salões sem necessidade de tochas.
 * **Minérios Raros & Ferro Meteórico:** Sob as camadas de basalto, dormem jazidas de ferro negro imantado e pedras mágicas capazes de armazenar calor e energia mágica pura — a matéria-prima mais disputada do continente para forjar armas capazes de cortar a carne dos Infundidos.
-* **Civilizações do Subsolo Secreto:** Longe da vista dos impérios e da luz do sol, antigas comunidades de anões de axé, eremitas do povo Boitá e dissidentes fugitivos dos Bastiões construíram **cidades encravadas nas fendas**. Eles aproveitam o calor geotérmico para alimentar forjas perpétuas, cultivam cogumelos gigantescos em terraços subterrâneos e navegam em rios de águas termais cristalinas.
+* **Civilizações do Subsolo Secreto:** Longe da vista dos impérios e da luz do sol, antigas comunidades de artífices humanos de axé, eremitas do povo Boitá e dissidentes fugitivos dos Bastiões construíram **cidades encravadas nas fendas**. Eles aproveitam o calor geotérmico para alimentar forjas perpétuas, cultivam cogumelos gigantescos em terraços subterrâneos e navegam em rios de águas termais cristalinas.
 
 Mas a ganância ali cobra um preço de sangue. No fundo dos túneis mais escuros, onde nem os povos subterrâneos ousam cavar, dormem os **Infundidos de Pedra e Ferro** — abominações com carapaças rochosas indestrutíveis que devoram os mineiros incautos que ousam perturbar o sono da montanha.
 
@@ -99,7 +99,7 @@ O Pampa é a região menos afetada pelo Cataclismo. A magia chegou ali mais frac
 
 ### Os Bastiões — A Muralha de Ferro
 
-Os Bastiões coroam os morros como coroas de pedra bruta. São fortalezas construídas por humanos de origem europeia, draconatos de escamas reluzentes e pequeninos de olhos curiosos — povos que, um dia, vieram de terras distantes em busca de riqueza e poder, e que o Cataclismo forçou a **escolher um lado**. Quando os impérios que os enviaram caíram, eles ficaram. Quando as correntes foram rompidas, eles tiveram que decidir se lutavam para restaurar a ordem antiga ou se aceitavam a nova.
+Os Bastiões coroam os morros como coroas de pedra bruta. São fortalezas construídas por humanos dissidentes de origem colonial, Boitás de escamas de obsidiana e navegadores Iariênses — povos que, um dia, serviram a impérios distantes ou rotas mercantis, e que o Cataclismo forçou a **escolher um lado**. Quando os impérios que os enviaram caíram, eles ficaram. Quando as correntes foram rompidas, eles tiveram que decidir se lutavam para restaurar a ordem antiga ou se aceitavam a nova.
 
 A maioria escolheu **ficar**.
 
@@ -107,17 +107,17 @@ As muralhas dos Bastiões são gravadas com **runas incandescentes** — símbol
 
 Dentro das muralhas, a vida é **organizada**. Há celeiros, poços, enfermarias, capelas. Há uma hierarquia clara: o Comandante, os oficiais, os soldados, os civis. Há leis, há impostos, há deveres. Os Bastiões são refúgios de **ordem** em um mundo que perdeu o sentido. Mas também são lugares de **tensão**. Nem todos aceitam a autoridade dos Comandantes. Nem todos confiam nos refugiados que chegam pedindo abrigo. Nem todos acreditam que a cooperação com as Aldeias e os Quilombos seja possível.
 
-**Líder: Comandante Aldric Voss, o Draco de Ferro**
+**Líder: Comandante Aldric Voss, o Boitá de Ferro**
 
-Aldric Voss é um draconato de escamas cor de bronze envelhecido, com cicatrizes que contam histórias de batalhas que poucos sobreviveram. Ele tem quase dois metros e meio de altura, e sua voz é grave como o ranger de uma porta de ferro. Voss nasceu em um Bastião que já não existe — foi destruído por uma Colônia Infundida quando ele era jovem. Ele lutou na Guerra das Correntes, quando os povos escravizados se levantaram, e viu de perto o que a liberdade custa.
+Aldric Voss é um guerreiro Boitá de escamas cor de bronze envelhecido, com cicatrizes que contam histórias de batalhas que poucos sobreviveram. Ele tem quase dois metros e meio de altura, e sua voz é grave como o ranger de uma porta de ferro. Voss nasceu em um Bastião que já não existe — foi destruído por uma Colônia Infundida quando ele era jovem. Ele lutou na Guerra das Correntes, quando os povos escravizados se levantaram, e viu de perto o que a liberdade custa.
 
-Voss não confia nas Aldeias. Ele as respeita, reconhece sua força, mas não confia. "Eles falam com espíritos", ele diz. "E espíritos não assinam tratados." Ele também desconfia dos Quilombos, embora reconheça que os anões e golias que vivem lá são os melhores ferreiros do continente. Voss é um homem de **ação**, não de palavras. Ele prefere resolver problemas com uma lâmina na mão e um plano na cabeça. Mas há algo nele que os mais próximos conhecem: **medo**. Ele teme que, se os Bastiões se abrirem demais, se confiarem demais, tudo o que ele construiu desmorone. Ele teme que a liberdade que ele ajudou a conquistar seja apenas uma pausa antes da próxima corrente.
+Voss não confia nas Aldeias. Ele as respeita, reconhece sua força, mas não confia. "Eles falam com espíritos", ele diz. "E espíritos não assinam tratados." Ele também desconfia dos Quilombos, embora reconheça que os Capelobos e humanos forjadores que vivem lá são os melhores ferreiros do continente. Voss é um homem de **ação**, não de palavras. Ele prefere resolver problemas com uma lâmina na mão e um plano na cabeça. Mas há algo nele que os mais próximos conhecem: **medo**. Ele teme que, se os Bastiões se abrirem demais, se confiarem demais, tudo o que ele construiu desmorone. Ele teme que a liberdade que ele ajudou a conquistar seja apenas uma pausa antes da próxima corrente.
 
 ---
 
 ### As Aldeias — A Voz da Floresta
 
-As Aldeias escondem-se no coração das matas, protegidas por ilusões tecidas por gnomos e por espíritos da natureza que atendem ao chamado dos xamãs. São comunidades de humanos indígenas, elfos de pele morena e olhos de âmbar, e gnomos de cabelos coloridos como flores. Seus povos entoam canções mais velhas que qualquer reino, e a própria terra responde: espinheiros se erguem como paliçadas, feras gigantes patrulham as fronteiras, e os rios desviam seu curso para confundir invasores.
+As Aldeias escondem-se no coração das matas, protegidas por ilusões tecidas por Caiporianos e por espíritos da natureza que atendem ao chamado dos xamãs. São comunidades de humanos indígenas, Caiporianos de cabelos de brasa e pés invertidos, e Virrégios de flores vivas e seiva curativa. Seus povos entoam canções mais velhas que qualquer reino, e a própria terra responde: espinheiros se erguem como paliçadas, feras gigantes patrulham as fronteiras, e os rios desviam seu curso para confundir invasores.
 
 As Aldeias não têm muralhas de pedra. Elas têm **raízes**. As casas são construídas em torno de árvores vivas, com telhados de palha que se misturam ao dossel. As praças são clareiras onde o sol chega filtrado, e o chão é coberto de folhas que nunca apodrecem. Há hortas de mandioca, açaí e cacau. Há fogueiras que queimam sem consumir lenha. Há música — sempre há música.
 
@@ -137,17 +137,17 @@ Mas Anhangá-Mirim carrega uma **tristeza** profunda. Ele viu o Cataclismo chega
 
 ### Os Quilombos — O Tambor de Guerra
 
-Os Quilombos resistem nas fronteiras do mapa, em cidadelas de madeira sagrada e paliçadas rúnicas. São comunidades de humanos afro-brasileiros de pele escura e sorriso largo, anões de barbas trançadas com contas coloridas, e golias de estatura imponente e coração gentil. Seus povos são herdeiros de quem lutou pela própria liberdade — nas senzalas, nas fugas, nas guerras. Eles não esqueceram. Eles **nunca esquecem**.
+Os Quilombos resistem nas fronteiras do mapa, em cidadelas de madeira sagrada e paliçadas rúnicas. São comunidades de humanos da resistência afro-brasileira de pele escura e sorriso largo, Capelobos guerreiros de garras duras como ferro e Virrégios curandeiros. Seus povos são herdeiros de quem lutou pela própria liberdade — nas senzalas, nas fugas, nas guerras. Eles não esqueceram. Eles **nunca esquecem**.
 
-Os Quilombos fundem segredos milenares do metal com o **axé da terra**. Suas forjas são templos, onde o fogo é alimentado com ervas sagradas e o martelo bate no ritmo dos tambores. As lâminas que saem dali **cortam o tecido da magia** — não no sentido literal, mas no sentido de que são capazes de ferir Infundidos de formas que armas comuns não conseguem. Os anões trouxeram o conhecimento da metalurgia; os humanos afro-brasileiros trouxeram a conexão com os orixás, com os ancestrais, com a terra. Juntos, criaram algo novo.
+Os Quilombos fundem segredos milenares do metal com o **axé da terra**. Suas forjas são templos, onde o fogo é alimentado com ervas sagradas e o martelo bate no ritmo dos tambores. As lâminas que saem dali **cortam o tecido da magia** — não no sentido literal, mas no sentido de que são capazes de ferir Infundidos de formas que armas comuns não conseguem. Os Capelobos e antigos mestres trouxeram a força bruta e a metalurgia; os humanos afro-brasileiros trouxeram a conexão com os orixás, com os ancestrais, com a terra. Juntos, criaram algo novo.
 
 Entre as muralhas dos Quilombos, vive uma cultura vibrante. Há **mestres de capoeira** que lutam como quem dança, seus movimentos fluidos e imprevisíveis, seus pés descalços marcando o ritmo no chão de terra batida. Há **conjuradores** que comandam ventos, tempestades e caminhos — herdeiros de tradições que atravessaram o oceano em navios negreiros e floresceram em solo brasileiro. Há **cozinheiras** que preparam feijoada e acarajé, e o cheiro de dendê e pimenta impregna o ar. Há **tambores**. Sempre há tambores. O som viaja pela floresta como um chamado, como um aviso, como uma promessa: **nós estamos aqui. Nós resistimos.**
 
 Os Quilombos são **autossuficientes**. Eles plantam, caçam, pescam, forjam. Eles comerciam com as Aldeias — trocam metal por ervas, armas por alimentos. Mas não confiam nos Bastiões. Eles lembram das correntes. Lembram dos navios. Lembram dos senhores que diziam ser civilizados enquanto vendiam crianças. A desconfiança é um muro que eles ergueram **por dentro**, e derrubá-lo exige mais do que palavras.
 
-**Líder: Mestre Bento do Rosário, o Anão de Ferro e Fogo**
+**Líder: Mestre Bento do Rosário, o Velho de Ferro e Fogo**
 
-Mestre Bento é um anão de barba grisalha trançada com contas de madeira e ossos, ombros largos como uma bigorna, mãos calejadas que já forjaram mil lâminas. Ele tem quase um metro e meio de altura, mas sua presença preenche qualquer sala. Sua voz é grave e pausada, como se cada palavra fosse martelada antes de sair. Ele é o **Ferreiro-Mor** dos Quilombos, o guardião das forjas sagradas, o homem que descobriu como fundir metal com axé.
+Mestre Bento é um veterano humano da resistência de barba grisalha trançada com contas de madeira e ossos, ombros largos como uma bigorna, mãos calejadas que já forjaram mil lâminas. Sua presença preenche qualquer sala e sua voz é grave e pausada, como se cada palavra fosse martelada antes de sair. Ele é o **Ferreiro-Mor** dos Quilombos, o guardião das forjas sagradas, o homem que descobriu como fundir metal com axé.
 
 Bento nasceu em um Quilombo que já não existe — foi destruído por um ataque de Infundidos quando ele era jovem. Ele sobreviveu porque estava na forja, martelando uma lâmina. Quando os sobreviventes se reuniram para decidir o que fazer, ele não chorou. Ele **trabalhou**. Ele reconstruiu a forja, reuniu os ferreiros, e começou a experimentar. Foi ele quem descobriu que o metal imerso em água de ervas sagradas ficava mais forte contra a magia. Foi ele quem ensinou os capoeiristas a lutar com lâminas curtas forjadas especialmente para seus movimentos.
 
@@ -312,7 +312,7 @@ Quando a magia do Cataclismo se rompeu e vazou para o mundo, ela não apenas tra
 * **Equipamento Inicial:** Faca de descarne de aço bruto (1d6 cortante), gibão de couro reforçado com tendões de anta, colar de presas de queixada e cantil de aguardente forte.
 * **Vantagem Natural (*Couro de Fera & Faro Ancestral*):** 
   * Possuem **+1 natural na Defesa (CA)** devido ao couro grosso e musculatura densa.
-  * Têm **Vantagem em testes de Astúcia (Percepção e Rastreamento)** para detectar qualquer criatura pelo cheiro a até 100 metros de distância.
+  * Têm **Vantagem em testes de Engenhosidade (rastreio e alerta)** para detectar qualquer criatura pelo cheiro a até 100 metros de distância.
 
 ---
 

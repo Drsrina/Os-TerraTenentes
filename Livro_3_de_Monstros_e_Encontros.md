@@ -32,13 +32,24 @@ Derrotar uma criatura na fronteira não rende apenas moedas. Cada carcaça forne
 
 Cada ficha é apresentada de forma limpa e direta:
 
-* **Nível de Ameaça (NA 1 a 8):** Dá a escala de perigo (NA 1 desafia colonos armados; NA 5 desafia grupos veteranos; NA 8+ é uma calamidade regional).
+* **Nível de Ameaça (NA 1 a 20):** Indica o nível de grupo recomendado para o encontro (NA 1 desafia heróis recém-saídos da vila; NA 5–7 desafia veteranos; NA 10–15 exige heróis de fronteira consolidados; NA 16–20+ são calamidades épicas).
 * **Defesa (DEF) & Pontos de Vida (PV):** A dificuldade para acertar e o dano que a besta suporta.
 * **Deslocamento:** Quantos metros se move por rodada.
-* **Atributos:** Vigor, Agilidade, Astúcia e Presença.
+* **Atributos:** Vigor, Agilidade, Engenhosidade e Presença.
 * **Ataques & Ações:** A rolagem de ataque e o dano provocado.
 * **Traço Territorial:** O que a fera faz se alcançar a sua vila ou lavouras.
 * **Colheita de Espólios:** Os recursos de domínio obtidos ao carnear a criatura.
+
+### Tabela de Escala para Níveis Altos & Épicos (NA 1 ao 20+)
+Como os TerraTenentes evoluem até `89–251 PV` no Nível 20 (e continuam em progressão épica), o Mestre pode escalar qualquer criatura ou chefe do bestiário usando esta referência:
+
+| Faixa de NA | Nível do Grupo | PV Típico (Lacaio / Chefe) | Ataque | Dano Médio/Golpe | DEF Típica |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **NA 1–2** | 1º – 2º | `14–28` / `45–70` | `+3 a +4` | `1d6+2` a `2d6` | `11–13` |
+| **NA 3–5** | 3º – 5º | `35–60` / `85–130` | `+5 a +6` | `1d10+3` a `2d8+2` | `14–16` |
+| **NA 6–10** | 6º – 10º | `70–120` / `150–240` | `+7 a +9` | `2d10+4` a `3d8+4` | `16–18` |
+| **NA 11–15** | 11º – 15º | `130–190` / `260–380` | `+10 a +12` | `3d10+5` a `4d8+6` | `18–20` |
+| **NA 16–20+** | 16º – 20º+ | `200–280` / `400–600+` | `+13 a +15` | `4d10+7` a `5d10+8` | `20–22` |
 
 ---
 
@@ -49,8 +60,8 @@ Cada ficha é apresentada de forma limpa e direta:
 ### 1. ONÇA-PINTADA TITÂNICA (Maracajá-Açu)
 *A soberana das copas e brenhas. Do tamanho de um touro reprodutor, sua pelagem camufla-se perfeitamente entre os raios de sol e a folhagem úmida. Ataca em silêncio mortal.*
 
-* **Nível de Ameaça:** 3 | **DEF:** 14 | **PV:** 38 | **Deslocamento:** 12 metros (escala árvores).
-* **Atributos:** Vigor +3, Agilidade +4, Astúcia +2, Presença +2.
+* **Nível de Ameaça:** 3 | **DEF:** 14 | **PV:** 42 | **Deslocamento:** 12 metros (escala árvores).
+* **Atributos:** Vigor +3, Agilidade +4, Engenhosidade +2, Presença +2.
 * **Ataques:**
   * **Mordida de Mandíbula de Ferro:** $+5$ para acertar, dano **1d10 + 3 Perfurante**. Se acertar, o alvo é agarrado e puxado para o chão.
   * **Bote das Sombras:** Se atacar com Vantagem estando escondida, causa $+2d6$ de dano extra.
@@ -64,8 +75,8 @@ Cada ficha é apresentada de forma limpa e direta:
 ### 2. SUCURI DAS ÁGUAS PROFUNDAS (Mboi-Açu)
 *Uma serpente monstruosa com mais de quinze metros de comprimento, que repousa nas lagoas escuras e remansos de rios. Capaz de engolir bezerros e virar canoas de pesca.*
 
-* **Nível de Ameaça:** 4 | **DEF:** 13 | **PV:** 52 | **Deslocamento:** 6 metros em terra, 15 metros na água.
-* **Atributos:** Vigor +4, Agilidade +2, Astúcia +1, Presença +1.
+* **Nível de Ameaça:** 4 | **DEF:** 13 | **PV:** 58 | **Deslocamento:** 6 metros em terra, 15 metros na água.
+* **Atributos:** Vigor +4, Agilidade +2, Engenhosidade +1, Presença +1.
 * **Ataques:**
   * **Bote Aquático:** $+6$ para acertar, alcance 3 metros, dano **1d8 + 4 Perfurante**.
   * **Constrição Asfixiante:** Alvo atingido fica preso (escapar exige teste de Vigor CD 14). No início de cada turno preso, sofre **2d6 + 4 de Concussão** automática e não consegue respirar.
@@ -80,7 +91,7 @@ Cada ficha é apresentada de forma limpa e direta:
 *Dezenas de porcos selvagens com presas afiadas como lâminas, que se movem em massa rangendo os dentes. Quando invadem uma roça de milho ou mandioca, deixam apenas terra batida para trás.*
 
 * **Nível de Ameaça:** 2 (Enxame de Feras) | **DEF:** 11 | **PV:** 30 | **Deslocamento:** 9 metros.
-* **Atributos:** Vigor +2, Agilidade +2, Astúcia -1, Presença +0.
+* **Atributos:** Vigor +2, Agilidade +2, Engenhosidade -1, Presença +0.
 * **Ataques:**
   * **Estouro da Manada:** $+4$ para acertar, dano **2d6 + 2 Cortante**. Se o alvo for de tamanho médio ou menor, deve passar em teste de Vigor CD 12 ou será pisoteado e derrubado.
 * **Traço Territorial (Praga de Roça):** Se entrar nas plantações, consome **2 Unidades de Víveres** por noite de ataque!
@@ -92,8 +103,8 @@ Cada ficha é apresentada de forma limpa e direta:
 ### 4. O MAPINGUARI DOS MORROS (O Titã Peludo)
 *Uma abominação ancestral de quase quatro metros de altura, coberta por pelos espessos e avermelhados impenetráveis a flechas comuns. Possui uma bocarra canibal no ventre e um cheiro pútrido que atordoa homens e cavalos.*
 
-* **Nível de Ameaça:** 6 | **DEF:** 15 | **PV:** 95 | **Deslocamento:** 9 metros.
-* **Atributos:** Vigor +5, Agilidade +0, Astúcia +1, Presença +3.
+* **Nível de Ameaça:** 6 | **DEF:** 15 | **PV:** 115 | **Deslocamento:** 9 metros.
+* **Atributos:** Vigor +5, Agilidade +0, Engenhosidade +1, Presença +3.
 * **Habilidades Especiais:**
   * **Pele de Couro Blindado:** Resistência a dano cortante e perfurante de armas normais.
   * **Catinga Nauseante:** Criaturas a até 3 metros devem passar em teste de Vigor CD 13 ou ficam envenenadas (desvantagem em ataques) enquanto estiverem perto dele.
@@ -111,8 +122,8 @@ Cada ficha é apresentada de forma limpa e direta:
 ### 5. O BOITATÁ DA MATA ESCURA (A Serpente de Chamas)
 *Um espírito primordial da floresta em forma de serpente gigante coberta por dezenas de olhos incandescentes. Não caça por fome: pune com labaredas quem invade matas sagradas ou incendeia as árvores.*
 
-* **Nível de Ameaça:** 7 | **DEF:** 16 | **PV:** 110 | **Deslocamento:** 15 metros.
-* **Atributos:** Vigor +4, Agilidade +5, Astúcia +3, Presença +4.
+* **Nível de Ameaça:** 7 | **DEF:** 16 | **PV:** 140 | **Deslocamento:** 15 metros.
+* **Atributos:** Vigor +4, Agilidade +5, Engenhosidade +3, Presença +4.
 * **Habilidades Especiais:**
   * **Corpo Incandescente:** Quem atingir o Boitatá em combate corpo a corpo sofre **1d6 de Fogo**.
   * **Olhar dos Cem Olhos:** Aqueles que olharem nos olhos da fera devem fazer teste de Presença CD 15 ou ficam cegos e paralisados de terror por 1 rodada.
@@ -121,6 +132,66 @@ Cada ficha é apresentada de forma limpa e direta:
 * **Colheita de Espólios:**
   * *Chamas Eternas Engarrafadas:* Rende **2 Unidades de Materiais Místicos** para o Templo ou Torre Arcana.
   * *Olhos de Brasa:* Permitem criar um amuleto que concede visão no escuro perfeita.
+
+---
+
+### 6. CURUPIRA & CAIPORA (Espíritos Guardiões das Matas)
+*Protetores ancestrais das florestas. O Curupira possui cabelos de fogo e pés voltados para trás para enganar rastreadores; a Caipora cavalga um queixada gigante e comanda os bichos da mata.*
+
+* **Nível de Ameaça:** 4 | **DEF:** 15 | **PV:** 54 | **Deslocamento:** 12 metros.
+* **Atributos:** Vigor +2, Agilidade +4, Engenhosidade +3, Presença +4.
+* **Habilidades Especiais:**
+  * **Rastro Invertido:** Testes para rastreá-lo ou persegui-lo têm Desvantagem automática.
+  * **Assobio Desorientador:** Alvos a até 18m fazem teste de Engenhosidade CD 14 ou perdem o senso de direção por 1 cena.
+* **Ataques:**
+  * **Rajada de Cipós & Espinhos:** $+6$ para acertar, alcance 12m, dano **2d6 + 3 Perfurante** e imobiliza (`VIG CD 13`).
+  * **Chamado da Alcateia:** Convoca `1d4` feras locais para defender a clareira.
+* **Fraqueza Cultural:** Oferendas respeitosas de fumo de rolo, cachaça e mel apaziguam o espírito sem combate.
+
+---
+
+### 7. IARA (A Senhora das Águas Doces)
+*Entidade encantadora de voz hipnótica que habita remansos profundos e cachoeiras. Atrai invasores gananciosos para o fundo do rio.*
+
+* **Nível de Ameaça:** 5 | **DEF:** 14 | **PV:** 68 | **Deslocamento:** 6m em terra, 18m na água.
+* **Atributos:** Vigor +2, Agilidade +3, Engenhosidade +3, Presença +5.
+* **Ataques:**
+  * **Canto das Profundezas:** Todos a até 18m fazem teste de Presença CD 15 ou caminham em direção à água enfeitiçados por 1 minuto.
+  * **Golpe de Correnteza:** $+6$ para acertar, dano **2d8 + 3 Concussão** e empurra 4,5 metros.
+* **Fraqueza Cultural:** Espelhos e oferendas de flores brancas e pentes quebram ou acalmam o encanto.
+
+---
+
+### 8. SACI-PERERÊ (Fada do Redemoinho)
+*Pequeno ser travesso de gorro vermelho que viaja em redemoinhos de poeira e folhas secas, pregando peças em sentinelas e tropeiros.*
+
+* **Nível de Ameaça:** 2 | **DEF:** 14 | **PV:** 24 | **Deslocamento:** 12m (ou voo em redemoinho).
+* **Atributos:** Vigor +0, Agilidade +4, Engenhosidade +3, Presença +3.
+* **Ataques:**
+  * **Redemoinho de Poeira:** $+4$ para acertar, cone 6m, dano **1d6 Concussão** e cega por 1 rodada (`VIG CD 12`).
+  * **Nó em Crina & Pólvora Molhada:** Como ação bônus, sabota uma arma de fogo ou amarra os arreios de montarias próximas.
+* **Fraqueza Cultural:** Jogar uma **peneira** no caminho ou capturar seu gorro vermelho subjuga o Saci.
+
+---
+
+### 9. JACARÉ-AÇU & IPUPIARA (Predadores Fluviais)
+*Bestas colossais dos rios e mangues: o Jacaré-Açu arrasta bois inteiros para o fundo; o Ipupiara é um humanoide anfíbio de garras curvas que afoga pescadores.*
+
+* **Nível de Ameaça:** 4 | **DEF:** 14 | **PV:** 62 | **Deslocamento:** 6m terra, 15m água.
+* **Atributos:** Vigor +4, Agilidade +2, Engenhosidade +0, Presença +1.
+* **Ataques:**
+  * **Mandíbula / Garras de Aço:** $+6$ para acertar, dano **2d8 + 4 Perfurante** e agarra (`VIG CD 14` para escapar).
+  * **Giro da Morte (na água):** Contra alvo agarrado, causa **2d10 de dano** e força teste de fôlego.
+* **Colheita de Espólios:** Couro escamoso reforçado (`+1` Defesa em escudos/gibões) e `+2 Víveres` em carne.
+
+---
+
+### 10. PORAQUÊ GIGANTE (Enguia Elétrica dos Igarapés)
+*Serpente aquática de dois metros que descarrega raios submersos capazes de paralisar canoas inteiras.*
+
+* **Nível de Ameaça:** 3 | **DEF:** 13 | **PV:** 40 | **Deslocamento:** 15m na água.
+* **Ataques:**
+  * **Descarga Elétrica (Recarrega 5–6):** Todas as criaturas na água a até 6m fazem `VIG CD 13` ou sofrem **3d6 Elétrico** e ficam paralisadas por 1 rodada.
 
 ---
 
@@ -133,10 +204,10 @@ Nem todo monstro tem presas e garras. Os inimigos mais cruéis andam em duas per
 ### 1. CAPITÃO-DO-MATO VETERANO
 *Caçador implacável a soldo da Coroa ou de barões de engenho. Conhece as brenhas, anda com cães de ataque e usa correntes e redes para capturar combatentes vivos.*
 
-* **Nível de Ameaça:** 3 | **DEF:** 14 (Colete de couro e chapéu de vaqueiro) | **PV:** 42 | **Deslocamento:** 9 metros.
-* **Atributos:** Vigor +3, Agilidade +3, Astúcia +2, Presença +2.
+* **Nível de Ameaça:** 3 | **DEF:** 14 (Colete de couro e chapéu de vaqueiro) | **PV:** 45 | **Deslocamento:** 9 metros.
+* **Atributos:** Vigor +3, Agilidade +3, Engenhosidade +2, Presença +2.
 * **Ataques:**
-  * **Tiro de Bacamarte:** $+5$ para acertar, cone de 6 metros, dano **2d8 Concussão**.
+  * **Tiro de Bacamarte:** $+5$ para acertar, cone de 6 metros, dano **2d6 + 2 Concussão**.
   * **Facão de Arrastão:** $+5$ para acertar, dano **1d8 + 3 Cortante**.
   * **Lançamento de Laço de Couro:** $+4$ para acertar, alcance 6 metros. O alvo fica imobilizado no chão até se soltar (teste de Vigor ou Agil CD 13).
 * **Companheiros:** Geralmente lidera uma matilha de **3 Cães de Fila** farejadores.
@@ -147,8 +218,8 @@ Nem todo monstro tem presas e garras. Os inimigos mais cruéis andam em duas per
 ### 2. JAGUNÇO DE EMBOSCADA (Infantaria Mercenária)
 *Homens rudes recrutados em tabernas portuárias, pagos com aguardente e moedas de prata para incendiar plantações e matar sentinelas nas paliçadas.*
 
-* **Nível de Ameaça:** 1 | **DEF:** 12 | **PV:** 18 | **Deslocamento:** 9 metros.
-* **Atributos:** Vigor +2, Agilidade +1, Astúcia +0, Presença +0.
+* **Nível de Ameaça:** 1 | **DEF:** 12 | **PV:** 16 | **Deslocamento:** 9 metros.
+* **Atributos:** Vigor +2, Agilidade +1, Engenhosidade +0, Presença +0.
 * **Ataques:**
   * **Espingarda de Pederneira:** $+3$ para acertar, alcance 30 metros, dano **1d10 Perfurante**.
   * **Foice de Roça ou Peixeira:** $+4$ para acertar, dano **1d6 + 2 Cortante**.
@@ -159,11 +230,11 @@ Nem todo monstro tem presas e garras. Os inimigos mais cruéis andam em duas per
 ### 3. O CORONEL DA COROA (Comandante da Expedição)
 *Nobre oficial que lidera expedições de repressão. Frio, arrogante e protegido por guarda-costas de elite. Cavalga um alazão de guerra e dá ordens de cerco com tambores e cornetas.*
 
-* **Nível de Ameaça:** 5 | **DEF:** 16 (Armadura de placas peitorais e espada de duelo) | **PV:** 65 | **Deslocamento:** 9 metros (18 metros a cavalo).
-* **Atributos:** Vigor +2, Agilidade +3, Astúcia +3, Presença +4.
+* **Nível de Ameaça:** 5 | **DEF:** 16 (Armadura de placas peitorais e espada de duelo) | **PV:** 75 | **Deslocamento:** 9 metros (18 metros a cavalo).
+* **Atributos:** Vigor +2, Agilidade +3, Engenhosidade +3, Presença +4.
 * **Ações:**
   * **Sabre de Oficial de Aço Nobre:** $+6$ para acertar, dano **1d8 + 3 Cortante**. Se errar, pode realizar um segundo ataque imediato.
-  * **Pistola Dupla de Prata:** $+5$ para acertar, alcance 15 metros, dano **1d10 + 2 Perfurante**.
+  * **Pistola Dupla de Prata:** $+5$ para acertar, alcance 15 metros, dano **1d8 + 3 Perfurante**.
   * **Ordem de Fogo! (Recarrega 4–6):** Grita para seus mosqueteiros. Até 3 soldados aliados realizam um ataque de tiro imediato fora de seus turnos!
 * **Espólios:** Carta de Patente Real assinada pelo Governador, 80 Moedas de Ouro puras e uma espada obra-prima (+1 no ataque).
 
@@ -176,8 +247,8 @@ Nem todo monstro tem presas e garras. Os inimigos mais cruéis andam em duas per
 ### 1. CORPO-SECO (O Amaldiçoado da Cripta)
 *O cadáver mumificado de um homem tão cruel e perverso que nem a terra aceitou abrigá-lo. Levanta-se de túmulos rasos na caatinga com garras secas como galhos ressequidos, sugando a vida de quem passar pela estrada.*
 
-* **Nível de Ameaça:** 3 | **DEF:** 12 | **PV:** 32 | **Deslocamento:** 9 metros.
-* **Atributos:** Vigor +3, Agilidade +1, Astúcia -1, Presença +2.
+* **Nível de Ameaça:** 3 | **DEF:** 12 | **PV:** 38 | **Deslocamento:** 9 metros.
+* **Atributos:** Vigor +3, Agilidade +1, Engenhosidade -1, Presença +2.
 * **Habilidades Especiais:**
   * **Toque Parasita:** O dano que ele causa em combate cura os seus próprios Pontos de Vida na mesma quantidade!
   * **Terror dos Ossos:** Quem for atingido pelo Corpo-Seco deve passar em teste de Presença CD 12 ou sofrerá 1 nível de exaustão temporária por fadiga espiritual.
@@ -190,12 +261,91 @@ Nem todo monstro tem presas e garras. Os inimigos mais cruéis andam em duas per
 ### 2. APARIÇÃO DAS CORRENTES (Espírito Vingador)
 *A alma atormentada de um guerreiro que morreu em ferros nos porões coloniais. Flutua no ar como névoa escura agitando grilhões pesados que ecoam pelo vale.*
 
-* **Nível de Ameaça:** 4 | **DEF:** 13 | **PV:** 45 | **Deslocamento:** Voo 12 metros (atravessa paredes e paliçadas).
+* **Nível de Ameaça:** 4 | **DEF:** 13 | **PV:** 50 | **Deslocamento:** Voo 12 metros (atravessa paredes e paliçadas).
 * **Habilidades:**
   * **Imaterial:** Resistência a armas normais que não sejam de prata, madeira consagrada ou fogo sagrado.
   * **Uivo de Agonia:** Uma vez por combate, emite um grito estarrecedor. Todos a até 9 metros fazem teste de Presença CD 13 ou largam suas armas e caem de joelhos chorando de terror por 1 rodada.
 * **Ataques:**
   * **Correntes Espectrais:** $+5$ para acertar, alcance 4,5 metros, dano **2d6 de Frio Espiritual**.
+
+---
+
+### 3. MULA SEM CABEÇA (Maldição Flamejante)
+*Corcel negro sem cabeça que galopa nas noites de quinta para sexta soltando labaredas contínuas pelo pescoço decepado, atropelando quem cruza encruzilhadas.*
+
+* **Nível de Ameaça:** 5 | **DEF:** 14 | **PV:** 72 | **Deslocamento:** 18 metros.
+* **Atributos:** Vigor +4, Agilidade +3, Engenhosidade +0, Presença +3.
+* **Ataques:**
+  * **Coice de Ferro em Brasa:** $+6$ para acertar, dano **2d8 + 4 Concussão** mais **1d6 Fogo**.
+  * **Galope Incendiário:** Se mover 6m em linha reta antes de atacar, derruba o alvo (`VIG CD 14`) e ateia fogo em madeira seca.
+* **Fraqueza Cultural:** Arrancar o freio de ferro ou feri-la com aço benzido dissipa a maldição até a próxima lua.
+
+---
+
+### 4. LOBISOMEM DA FRONTEIRA (Metamorfo da Lua Cheia)
+*Homem ou mulher amaldiçoado que se transforma em besta lupina descomunal nas noites de lua cheia, caçando gado e viajantes.*
+
+* **Nível de Ameaça:** 5 | **DEF:** 14 | **PV:** 68 (Regenera `5 PV`/rodada) | **Deslocamento:** 12 metros.
+* **Atributos:** Vigor +4, Agilidade +3, Engenhosidade +1, Presença +2.
+* **Ataques:**
+  * **Garras & Mordida Dupla:** Dois ataques por turno (`+6`), dano **1d8 + 4 Cortante** cada.
+* **Fraqueza Cultural:** Armas ou balas de **prata** anulam sua regeneração naquela rodada.
+
+---
+
+### 5. PISADEIRA & CÃO PRETO (Terrores da Madrugada)
+*A Pisadeira é uma megera esquelética que pisa no peito de quem dorme de barriga cheia, causando paralisia; o Cão Preto é um mastim espectral de olhos vermelhos.*
+
+* **Nível de Ameaça:** 3 | **DEF:** 13 | **PV:** 36 | **Deslocamento:** 12 metros.
+* **Ataques:**
+  * **Peso da Paralisia (Pisadeira):** Alvo dormindo ou assustado faz `PRE CD 13` ou fica paralisado e sofre **2d6 Psíquico** por rodada.
+  * **Mordida Sombria (Cão Preto):** $+5$ para acertar, dano **1d8 + 3 Perfurante** e impõe Desvantagem em testes de medo.
+
+---
+
+### 6. A CUCA DA GRUTA (Bruxa Ancestral)
+*Velha feiticeira de rosto jacarezeado e garras longas que rapta desavisados para seus caldeirões nas cavernas do sertão.*
+
+* **Nível de Ameaça:** 8 | **DEF:** 16 | **PV:** 135 | **Deslocamento:** 9 metros.
+* **Atributos:** Vigor +3, Agilidade +2, Engenhosidade +5, Presença +4.
+* **Ataques:**
+  * **Garras Venenosas:** $+7$ para acertar, dano **2d8 + 3 Cortante** + `2d6` Veneno.
+  * **Cantiga do Sono Eterno (Recarrega 5–6):** Cone 9m; alvos fazem `PRE CD 16` ou caem em sono mágico profundo por 1 minuto.
+* **Colheita de Espólios:** **3 Materiais Místicos** e o *Caldeirão de Ervas da Cuca* (garante `+1` dose extra ao destilar garrafadas).
+
+---
+
+# 🐝 CAPÍTULO 5B: ENXAMES, PLANTAS CARNÍVORAS & CONSTRUCTOS
+
+| Criatura / Ameaça | NA | DEF | PV | Ataque / Efeito Principal |
+| :--- | :---: | :---: | :---: | :--- |
+| **Cardume de Piranhas / Candirus** | 1 | 12 | 20 | `+4` (`2d4` cortante); causa sangramento contínuo (`1d4`/turno) na água. |
+| **Enxame de Marimbondos / Abelhas** | 1 | 13 | 18 | Área 3m; `+4` (`1d8` veneno); fogo ou fumaça dispersam o enxame. |
+| **Espantalho Amaldiçoado / Boneco de Mandioca** | 2 | 12 | 28 | `+4` (`1d8+2`); aura de medo (`PRE CD 12`); vulnerável a fogo. |
+| **Vitória-Régia Gigante / Cipó-Vivo** | 3 | 12 | 46 | Agarra presas na água/mata (`VIG CD 13`) e esmaga por `2d6`/rodada. |
+| **Guardião de Pedra do Cerrado** | 6 | 17 | 110 | Constructo telúrico; `+7` (`2d10+5` concussão); **Dano de Cerco**; lento (`6m`). |
+
+---
+
+# 🌋 CAPÍTULO 5C: CHEFES LENDÁRIOS (NA 10–18+) & ENTIDADES PATRONAS
+
+## 1. Chefes Lendários (Escala Épica — Níveis 10 a 20+)
+*Para confrontos de clímax nacional, cercos épicos e expedições de Nível 10 ao 20+:*
+
+| Chefe Lendário | NA | DEF | PV | Poderes Principais & Impacto Regional |
+| :--- | :---: | :---: | :---: | :--- |
+| **Mula de Sete Cabeças** | 10 | 17 | 220 | 3 ataques de mordida/fogo por turno (`+9`, `2d8+5`); bafo em cone 12m (`5d8` fogo). |
+| **Boiúna Ancestral (Cobra Grande)** | 12 | 18 | 280 | **Dano de Cerco**; constrição colossal (`4d8+6`); inunda vales e afunda embarcações. |
+| **Boitatá Primevo** | 15 | 19 | 360 | Aura de calor (`2d6` fogo a 6m); Sopro Azul (`6d8` fogo, `AGI CD 18`); cega exércitos. |
+| **Mapinguari Titã** | 16 | 20 | 420 | Imune a armas não-mágicas; patada sísmica (`+13`, `4d10+7`); derruba muralhas em 2 golpes. |
+| **Senhor das Tempestades** | 18 | 21 | 500 | Elemental dos céus; voa 24m; invoca raios (`6d10` elétrico, `AGI CD 20`) e vendavais. |
+
+## 2. Entidades Patronas & Avatares (Não-Monstros)
+> **Regra de Ambientação:** Separe o **sagrado** do **monstruoso**. Orixás, encantados e espíritos protetores não devem ser tratados como monstros comuns de bestiário, mas como **Patronos, Oráculos e Avatares da Terra** que testam a honra dos heróis, oferecem missões e concedem bênçãos ao Bastião.
+
+* **Divindades & Forças da Terra:** *Tupã* (Trovão), *Jaci* (Lua), *Guaraci* (Sol), *Rudá* (Amor e Destino).
+* **Orixás & Patronos de Axé:** *Iemanjá* (Águas Salgadas), *Oxum* (Águas Doces e Ouro), *Oxóssi* (Caça e Matas), *Ogum* (Guerra e Ferro), *Xangô* (Justiça e Pedreiras), *Iansã* (Ventos e Tempestades), *Nanã* (Águas Paradas e Sabedoria) e *Exu* (Encruzilhadas e Caminhos).
+* **Encantados & Guias Populares:** *Negrinho do Pastoreio* (encontra o que foi perdido), *Caboclos*, *Pretos-Velhos* (conselho e cura), *Boiadeiros* e *Marinheiros*.
 
 ---
 
@@ -240,6 +390,24 @@ Role **1d12** sempre que os TerraTenentes realizarem a ação de *Explorar os Li
 * **9–10:** O Corpo-Seco rastejando de um cemitério de beira de estrada.
 * **11:** O Grande Mapinguari descendo as ravinas em busca de sal e caça!
 * **12:** Uma mina antiga de prata revelada por desmoronamento recente (+4 Minério)!
+
+### 3. Pantanal & Águas Vivas
+* **1–2:** Cardume de piranhas ou candirus agitando o vau do rio.
+* **3–4:** Poraquê gigante soltando faíscas azuis sob os aguapés.
+* **5–6:** Bote de pescadores ribeirinhos trocando peixe salgado por ferro.
+* **7–8:** Jacaré-Açu emboscando na lama escura da margem.
+* **9–10:** Ipupiara espreitando sob palafitas abandonadas ao entardecer.
+* **11:** Vitória-Régia gigante tentando puxar uma canoa inteira para o fundo.
+* **12:** A Iara canta sobre uma pedra bioluminescente, testando o coração do grupo.
+
+### 4. Mata Atlântica dos Mortos & Pampa
+* **1–2:** Enxame de marimbondos-caboclos ou espantalho amaldiçoado em roça abandonada.
+* **3–4:** Cão Preto uivando na neblina fria da madrugada.
+* **5–6:** Tropeiro ou gaúcho perdido guiado pelo *Negrinho do Pastoreio*.
+* **7–8:** Lobisomem da Fronteira caçando nas noites de lua cheia.
+* **9–10:** Aparição das Correntes ou Pisadeira rondando uma capela em ruínas.
+* **11:** Mula sem Cabeça cruzando a estrada real em galope flamejante!
+* **12:** Cuca da Gruta ou Espírito do Garimpo guardando um tesouro antigo.
 
 ---
 
@@ -309,7 +477,7 @@ Sempre que os heróis realizarem a ação de *Forrageio*, *Caçada* ou vasculhar
 
 | 1d100 | Descoberta Subterrânea | Benefício para o Herói & Assentamento |
 | :---: | :--- | :--- |
-| **01–10** | **Bolsão de Gás Inflamável & Morcegos** | Perigo que exige teste de Astúcia CD 12 para não explodir com tochas; afasta predadores. |
+| **01–10** | **Bolsão de Gás Inflamável & Morcegos** | Perigo que exige teste de Engenhosidade CD 12 para não explodir com tochas; afasta predadores. |
 | **11–20** | **Ferramentas de Mineração Esquecidas** | Pás de ferro forjado, picaretas cegas e alavancas de aço (**+2 Metal** para a forja). |
 | **21–30** | **Veio de Carvão Mineral Fóssil (Antracito)** | Combustível denso de alta temperatura que dobra o rendimento de forjas de ferro (+1 Reserva). |
 | **31–40** | **Lago Subterrâneo de Água Cristalina** | Água mineral puríssima filtrada por quartzo; sacia a sede de até 100 homens em cerco. |
@@ -377,9 +545,9 @@ Matar uma criatura mítica na fronteira é apenas metade do trabalho: um bom mat
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
-### 1. Regra de Campo (Teste de Astúcia ou Sobrevivência):
+### 1. Regra de Campo (Teste de Engenhosidade ou Sobrevivência):
 * O caçador deve gastar **1 hora de trabalho** sobre a carcaça fresca com facas de desossa afiadas.
-* Faça um teste de **Astúcia (Sobrevivência) CD 13** (ou CD 15 para Chefes em 3 Fases).
+* Faça um teste de **Engenhosidade (Sobrevivência) CD 13** (ou CD 15 para Chefes em 3 Fases).
 * **Sucesso:** Extrai o componente intacto listado na tabela.
 * **Falha:** O material é rasgado ou perfurado, rendendo apenas metade do rendimento em seiva/couro.
 * **Falha Crítica (1 natural):** Bolsa de veneno ou glândula fétida rompe, envenenando o caçador!
